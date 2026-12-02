@@ -1,0 +1,2548 @@
+[
+ {
+  "id": "G460",
+  "ref": 460,
+  "label_zh": "类前缀：后—、亲—",
+  "title": {
+   "it": "Prefissi: 后, 亲",
+   "en": "Prefixes: 后, 亲"
+  },
+  "explanation": {
+   "it": "后 = post- (后疫情 = post-pandemia); 亲 = di persona, con le proprie mani (亲手, 亲眼).",
+   "en": "后 = post- (后疫情 post-pandemic); 亲 = in person, with one's own hands (亲手, 亲眼)."
+  },
+  "example": {
+   "zh": "这是我亲眼看到的。",
+   "pinyin": "Zhè shì wǒ qīnyǎn kàndào de.",
+   "it": "L'ho visto con i miei occhi.",
+   "en": "I saw it with my own eyes."
+  }
+ },
+ {
+  "id": "G461",
+  "ref": 461,
+  "label_zh": "类后缀：—观、—鬼、—界、—然、—坛、—为、—制",
+  "title": {
+   "it": "Suffissi: 观, 鬼, 界, 然, 坛, 为, 制",
+   "en": "Suffixes: 观, 鬼, 界, 然, 坛, 为, 制"
+  },
+  "explanation": {
+   "it": "观 = visione (价值观); 鬼 = persona che… (小气鬼 = tirchio); 界 = mondo, ambiente (学术界); 然 = -mente (显然); 坛 = mondo di (体坛); 为 forma verbi (广为); 制 = sistema (所有制).",
+   "en": "观 = view (价值观 values); 鬼 = sb who… (小气鬼 miser); 界 = circles (学术界 academia); 然 = -ly (显然); 坛 = world of (体坛 sports world); 为 forms verbs (广为); 制 = system (所有制)."
+  },
+  "example": {
+   "zh": "每个人的价值观都不一样。",
+   "pinyin": "Měi gè rén de jiàzhíguān dōu bù yíyàng.",
+   "it": "Ognuno ha i propri valori.",
+   "en": "Everyone has different values."
+  }
+ },
+ {
+  "id": "G462",
+  "ref": 462,
+  "label_zh": "动词：巴不得、并非、除外、犯不着、犯得着、恨不得、可否、可谓、免不了、所谓、有所、予以",
+  "title": {
+   "it": "Verbi: 巴不得, 并非, 恨不得, 可谓, 有所, 予以…",
+   "en": "Verbs: 巴不得, 并非, 恨不得, 可谓, 有所, 予以…"
+  },
+  "explanation": {
+   "it": "巴不得 / 恨不得 = non vedere l'ora di; 并非 = non è affatto; 可谓 = si può dire; 免不了 = inevitabile; 有所 + verbo = un certo (有所提高); 予以 + verbo = dare, concedere (formale).",
+   "en": "巴不得 / 恨不得 = to be dying to; 并非 = is not at all; 可谓 = can be called; 免不了 = unavoidable; 有所 + verb = to some extent (有所提高); 予以 + verb = to give (formal)."
+  },
+  "example": {
+   "zh": "他巴不得马上回家。",
+   "pinyin": "Tā bābudé mǎshàng huí jiā.",
+   "it": "Non vede l'ora di tornare a casa.",
+   "en": "He can't wait to go home."
+  }
+ },
+ {
+  "id": "G463",
+  "ref": 463,
+  "label_zh": "人称代词：我",
+  "title": {
+   "it": "我 = il nostro (formale)",
+   "en": "我 = our (formal)"
+  },
+  "explanation": {
+   "it": "Nello stile formale 我 davanti a un nome significa «il nostro / la nostra»: 我校 = la nostra scuola, 我公司 = la nostra azienda.",
+   "en": "In formal style 我 before a noun means 'our': 我校 = our school, 我公司 = our company."
+  },
+  "example": {
+   "zh": "我公司有两千名员工。",
+   "pinyin": "Wǒ gōngsī yǒu liǎngqiān míng yuángōng.",
+   "it": "La nostra azienda ha duemila dipendenti.",
+   "en": "Our company has two thousand employees."
+  }
+ },
+ {
+  "id": "G464",
+  "ref": 464,
+  "label_zh": "指示代词：彼、这么着、兹",
+  "title": {
+   "it": "Dimostrativi: 彼, 这么着, 兹",
+   "en": "Demonstratives: 彼, 这么着, 兹"
+  },
+  "explanation": {
+   "it": "彼 = quello, l'altro (lett.: 知己知彼); 这么着 = così, facciamo così (parlato); 兹 = con la presente (documenti ufficiali).",
+   "en": "彼 = that, the other (literary: 知己知彼); 这么着 = like this, let's do this (spoken); 兹 = hereby (official documents)."
+  },
+  "example": {
+   "zh": "这么着吧，我陪你一起去。",
+   "pinyin": "Zhèmezhe ba, wǒ péi nǐ yìqǐ qù.",
+   "it": "Facciamo così: vengo con te.",
+   "en": "Tell you what, I'll go with you."
+  }
+ },
+ {
+  "id": "G465",
+  "ref": 465,
+  "label_zh": "疑问代词：何、怎么着",
+  "title": {
+   "it": "Interrogativi: 何, 怎么着",
+   "en": "Question words: 何, 怎么着"
+  },
+  "explanation": {
+   "it": "何 = che, quale (scritto: 何时 = quando, 何地 = dove); 怎么着 = come, che fare (parlato).",
+   "en": "何 = what, which (written: 何时 when, 何地 where); 怎么着 = how, what to do (spoken)."
+  },
+  "example": {
+   "zh": "你打算何时出发？",
+   "pinyin": "Nǐ dǎsuàn hé shí chūfā?",
+   "it": "Quando pensi di partire?",
+   "en": "When do you plan to set off?"
+  }
+ },
+ {
+  "id": "G466",
+  "ref": 466,
+  "label_zh": "数量代词：若干",
+  "title": {
+   "it": "若干 = alcuni, un certo numero",
+   "en": "若干 = some, a number of"
+  },
+  "explanation": {
+   "it": "若干 indica una quantità non precisata, in stile formale: 若干问题 = alcuni problemi.",
+   "en": "若干 refers to an unspecified number, in formal style: 若干问题 = a number of questions."
+  },
+  "example": {
+   "zh": "会上讨论了若干问题。",
+   "pinyin": "Huì shang tǎolùn le ruògān wèntí.",
+   "it": "Alla riunione si sono discussi alcuni problemi.",
+   "en": "A number of issues were discussed at the meeting."
+  }
+ },
+ {
+  "id": "G467",
+  "ref": 467,
+  "label_zh": "名量词：重、截、缕、码、枚、摊、丸、则、幢、宗",
+  "title": {
+   "it": "Classificatori: 截, 缕, 枚, 则, 幢, 宗…",
+   "en": "Measure words: 截, 缕, 枚, 则, 幢, 宗…"
+  },
+  "explanation": {
+   "it": "重 = strato; 截 = pezzo; 缕 = filo, ciocca; 码 = faccenda; 枚 = oggetti piccoli (monete, medaglie); 摊 = mucchio; 丸 = pillola; 则 = notizia, articolo; 幢 = edifici; 宗 = affari, casi.",
+   "en": "重 layer; 截 section; 缕 wisp; 码 matter; 枚 small objects (coins, medals); 摊 pile; 丸 pill; 则 item of news; 幢 buildings; 宗 deals, cases."
+  },
+  "example": {
+   "zh": "他一共获得了五枚奖牌。",
+   "pinyin": "Tā yígòng huòdé le wǔ méi jiǎngpái.",
+   "it": "Ha vinto in tutto cinque medaglie.",
+   "en": "He won five medals in all."
+  }
+ },
+ {
+  "id": "G468",
+  "ref": 468,
+  "label_zh": "动量词：通",
+  "title": {
+   "it": "通: classificatore verbale",
+   "en": "通: verbal measure word"
+  },
+  "explanation": {
+   "it": "通 conta un'azione fatta tutta di fila, spesso parlare o rimproverare: 批评了一通 = fare una bella ramanzina.",
+   "en": "通 counts an action done in one go, often talking or scolding: 批评了一通 = to give a good telling-off."
+  },
+  "example": {
+   "zh": "老板把他批评了一通。",
+   "pinyin": "Lǎobǎn bǎ tā pīpíng le yí tòng.",
+   "it": "Il capo gli ha fatto una bella ramanzina.",
+   "en": "The boss gave him a good telling-off."
+  }
+ },
+ {
+  "id": "G469",
+  "ref": 469,
+  "label_zh": "复合量词：人次",
+  "title": {
+   "it": "人次 = presenze",
+   "en": "人次 = person-times"
+  },
+  "explanation": {
+   "it": "人次 conta le persone per ogni volta (visite, ingressi): una persona che viene tre volte = 3 人次.",
+   "en": "人次 counts people per occurrence (visits, entries): one person coming three times = 3 人次."
+  },
+  "example": {
+   "zh": "今年博物馆接待了十万人次。",
+   "pinyin": "Jīnnián bówùguǎn jiēdài le shí wàn réncì.",
+   "it": "Quest'anno il museo ha avuto centomila visite.",
+   "en": "The museum received 100,000 visits this year."
+  }
+ },
+ {
+  "id": "G470",
+  "ref": 470,
+  "label_zh": "程度副词：大为、分外、何等、极度、极力、略、略微、颇、稍稍、万分、微、尤为、愈加、越发",
+  "title": {
+   "it": "Avverbi di grado: 颇, 略, 尤为, 越发…",
+   "en": "Degree adverbs: 颇, 略, 尤为, 越发…"
+  },
+  "explanation": {
+   "it": "Molto: 大为, 分外, 极度, 万分, 尤为 (soprattutto); un po': 略, 略微, 稍稍, 微; piuttosto: 颇; sempre più: 愈加, 越发; 何等 = quanto!",
+   "en": "Very: 大为, 分外, 极度, 万分, 尤为 (especially); a little: 略, 略微, 稍稍, 微; quite: 颇; more and more: 愈加, 越发; 何等 = how (exclamation)!"
+  },
+  "example": {
+   "zh": "这家饭馆颇受欢迎。",
+   "pinyin": "Zhè jiā fànguǎn pō shòu huānyíng.",
+   "it": "Questo ristorante è piuttosto apprezzato.",
+   "en": "This restaurant is quite popular."
+  }
+ },
+ {
+  "id": "G471",
+  "ref": 471,
+  "label_zh": "范围副词：大体、概、皆、尽、均、通通、统统、唯、唯独、唯有、无非、一概",
+  "title": {
+   "it": "Avverbi di ambito: 皆, 均, 一概, 唯独…",
+   "en": "Scope adverbs: 皆, 均, 一概, 唯独…"
+  },
+  "explanation": {
+   "it": "Tutti: 皆, 均, 尽, 通通, 统统, 一概, 概 (senza eccezione); solo: 唯, 唯独, 唯有; 无非 = non è altro che; 大体 = in generale.",
+   "en": "All: 皆, 均, 尽, 通通, 统统, 一概, 概 (without exception); only: 唯, 唯独, 唯有; 无非 = nothing but; 大体 = on the whole."
+  },
+  "example": {
+   "zh": "大家都走了，唯独他还在工作。",
+   "pinyin": "Dàjiā dōu zǒu le, wéidú tā hái zài gōngzuò.",
+   "it": "Sono andati via tutti, solo lui sta ancora lavorando.",
+   "en": "Everyone has left; only he is still working."
+  }
+ },
+ {
+  "id": "G472",
+  "ref": 472,
+  "label_zh": "时间副词：姑且、即、即时、届时、尽早、就此、历来、尚、随即、向来、一经、暂且、早日",
+  "title": {
+   "it": "Avverbi di tempo: 即, 届时, 随即, 向来, 尚…",
+   "en": "Time adverbs: 即, 届时, 随即, 向来, 尚…"
+  },
+  "explanation": {
+   "it": "即 = subito; 届时 = a quel momento; 随即 = subito dopo; 向来 / 历来 = da sempre; 尚 = ancora; 姑且 / 暂且 = per ora; 一经 = non appena; 早日 / 尽早 = presto.",
+   "en": "即 = at once; 届时 = when the time comes; 随即 = right after; 向来 / 历来 = always; 尚 = still; 姑且 / 暂且 = for now; 一经 = once; 早日 / 尽早 = soon."
+  },
+  "example": {
+   "zh": "他向来不喜欢热闹。",
+   "pinyin": "Tā xiànglái bù xǐhuan rènao.",
+   "it": "Non ha mai amato la confusione.",
+   "en": "He has never liked crowds."
+  }
+ },
+ {
+  "id": "G473",
+  "ref": 473,
+  "label_zh": "频率副词：连连、屡次、屡屡、频、时而、时时、相继、一个劲（儿）、一连、再度",
+  "title": {
+   "it": "Avverbi di frequenza: 屡次, 连连, 时而, 再度…",
+   "en": "Frequency adverbs: 屡次, 连连, 时而, 再度…"
+  },
+  "explanation": {
+   "it": "Ripetutamente: 连连, 屡次, 屡屡, 频; a volte: 时而; sempre: 时时; uno dopo l'altro: 相继; senza sosta: 一个劲儿; di fila: 一连; di nuovo: 再度.",
+   "en": "Repeatedly: 连连, 屡次, 屡屡, 频; sometimes: 时而; constantly: 时时; one after another: 相继; non-stop: 一个劲儿; in a row: 一连; again: 再度."
+  },
+  "example": {
+   "zh": "他一连三天没有来上班。",
+   "pinyin": "Tā yìlián sān tiān méiyǒu lái shàngbān.",
+   "it": "Per tre giorni di fila non è venuto al lavoro.",
+   "en": "He didn't come to work for three days in a row."
+  }
+ },
+ {
+  "id": "G474",
+  "ref": 474,
+  "label_zh": "方式副词：按理、按说、百般、不由得、趁机、趁早、大肆、断然、公然、火速、截然、竭力、尽情、就近、刻意、拼命、强行、任意、日趋、如期、擅自、私自、特此、瞎、一并、一举、一手、毅然、有意、照常、照例、照样、执意、骤然、逐一、专程",
+  "title": {
+   "it": "Avverbi di modo: 按说, 趁机, 如期, 擅自, 照常…",
+   "en": "Manner adverbs: 按说, 趁机, 如期, 擅自, 照常…"
+  },
+  "explanation": {
+   "it": "Descrivono come si fa qualcosa: 按说 = di regola; 趁机 = approfittando; 如期 = nei tempi; 擅自 / 私自 = senza permesso; 照常 / 照样 = come al solito; 专程 = apposta; 逐一 = uno per uno; 毅然 = risolutamente.",
+   "en": "They say how something is done: 按说 = normally; 趁机 = taking the chance; 如期 = on schedule; 擅自 / 私自 = without permission; 照常 / 照样 = as usual; 专程 = specially; 逐一 = one by one; 毅然 = resolutely."
+  },
+  "example": {
+   "zh": "比赛将如期举行。",
+   "pinyin": "Bǐsài jiāng rúqī jǔxíng.",
+   "it": "La gara si terrà come previsto.",
+   "en": "The match will be held as scheduled."
+  }
+ },
+ {
+  "id": "G475",
+  "ref": 475,
+  "label_zh": "否定副词：不见得、绝不、无从、无须、无可、勿",
+  "title": {
+   "it": "Avverbi negativi: 不见得, 无须, 勿…",
+   "en": "Negative adverbs: 不见得, 无须, 勿…"
+  },
+  "explanation": {
+   "it": "不见得 = non è detto; 绝不 = mai e poi mai; 无从 = non c'è modo di; 无须 = non serve; 无可 = non c'è da; 勿 = non (divieti scritti: 请勿吸烟).",
+   "en": "不见得 = not necessarily; 绝不 = never; 无从 = no way to; 无须 = no need; 无可 = nothing to; 勿 = do not (written bans: 请勿吸烟)."
+  },
+  "example": {
+   "zh": "贵的东西不见得好。",
+   "pinyin": "Guì de dōngxi bújiàndé hǎo.",
+   "it": "Le cose care non sono per forza buone.",
+   "en": "Expensive things are not necessarily good."
+  }
+ },
+ {
+  "id": "G476",
+  "ref": 476,
+  "label_zh": "语气副词：必定、必将、不妨、不免、反倒、非得、分明、怪不得、果真、好在、何必、竟、愣、莫非、难怪、宁可、宁愿、碰巧、偏偏、恰巧、切、情愿、势必、索性、万万、未免、务必、幸好、幸亏、终究、何不、何尝、何苦",
+  "title": {
+   "it": "Avverbi modali: 不妨, 何必, 偏偏, 索性, 未免…",
+   "en": "Modal adverbs: 不妨, 何必, 偏偏, 索性, 未免…"
+  },
+  "explanation": {
+   "it": "Esprimono l'atteggiamento di chi parla: 不妨 = puoi benissimo; 何必 / 何苦 = che bisogno c'è; 偏偏 = proprio (contro le attese); 索性 = tanto vale; 未免 = un po' troppo; 务必 = assolutamente; 莫非 = forse che…?",
+   "en": "They show the speaker's attitude: 不妨 = might as well; 何必 / 何苦 = why bother; 偏偏 = of all things; 索性 = might as well just; 未免 = rather too; 务必 = be sure to; 莫非 = could it be…?"
+  },
+  "example": {
+   "zh": "你不妨再试一次。",
+   "pinyin": "Nǐ bùfáng zài shì yí cì.",
+   "it": "Puoi benissimo riprovare.",
+   "en": "You might as well try again."
+  }
+ },
+ {
+  "id": "G477",
+  "ref": 477,
+  "label_zh": "判断副词：乃",
+  "title": {
+   "it": "乃 = è, è proprio",
+   "en": "乃 = is, is indeed"
+  },
+  "explanation": {
+   "it": "乃 è un 是 letterario e solenne: 失败乃成功之母 = il fallimento è la madre del successo.",
+   "en": "乃 is a literary, solemn 是: 失败乃成功之母 = failure is the mother of success."
+  },
+  "example": {
+   "zh": "失败乃成功之母。",
+   "pinyin": "Shībài nǎi chénggōng zhī mǔ.",
+   "it": "Il fallimento è la madre del successo.",
+   "en": "Failure is the mother of success."
+  }
+ },
+ {
+  "id": "G478",
+  "ref": 478,
+  "label_zh": "介词：打（引出时间、处所）",
+  "title": {
+   "it": "打 = da (tempo, luogo)",
+   "en": "打 = from (time, place)"
+  },
+  "explanation": {
+   "it": "Nel parlato 打 equivale a 从: 打小 = fin da piccolo, 打哪儿来 = da dove vieni.",
+   "en": "In speech 打 means 从: 打小 = since childhood, 打哪儿来 = where from."
+  },
+  "example": {
+   "zh": "我们俩打小就认识。",
+   "pinyin": "Wǒmen liǎ dǎ xiǎo jiù rènshi.",
+   "it": "Noi due ci conosciamo fin da piccoli.",
+   "en": "We two have known each other since we were small."
+  }
+ },
+ {
+  "id": "G479",
+  "ref": 479,
+  "label_zh": "介词：当着、就（引出对象）",
+  "title": {
+   "it": "当着, 就: davanti a, riguardo a",
+   "en": "当着, 就: in front of, regarding"
+  },
+  "explanation": {
+   "it": "当着 + persona = in presenza di (当着大家的面); 就 + argomento = riguardo a (就这个问题).",
+   "en": "当着 + person = in front of (当着大家的面); 就 + topic = regarding (就这个问题)."
+  },
+  "example": {
+   "zh": "他当着大家的面向我道歉。",
+   "pinyin": "Tā dāngzhe dàjiā de miàn xiàng wǒ dàoqiàn.",
+   "it": "Si è scusato con me davanti a tutti.",
+   "en": "He apologized to me in front of everyone."
+  }
+ },
+ {
+  "id": "G480",
+  "ref": 480,
+  "label_zh": "介词：本着、基于、鉴于、经、依（引出凭借、依据）",
+  "title": {
+   "it": "本着, 基于, 鉴于, 经, 依: in base a",
+   "en": "本着, 基于, 鉴于, 经, 依: based on"
+  },
+  "explanation": {
+   "it": "本着 = secondo (un principio); 基于 = sulla base di; 鉴于 = considerato; 经 = dopo, attraverso (经调查); 依 = secondo (依法).",
+   "en": "本着 = in line with (a principle); 基于 = based on; 鉴于 = in view of; 经 = after, through (经调查); 依 = according to (依法)."
+  },
+  "example": {
+   "zh": "经调查，事故原因已经查明。",
+   "pinyin": "Jīng diàochá, shìgù yuányīn yǐjīng chámíng.",
+   "it": "Dopo l'indagine, la causa dell'incidente è stata accertata.",
+   "en": "After investigation, the cause of the accident has been found."
+  }
+ },
+ {
+  "id": "G481",
+  "ref": 481,
+  "label_zh": "连词：鉴于、况且、免得、若、倘若、以防（连接分句或句子）",
+  "title": {
+   "it": "Congiunzioni: 况且, 免得, 倘若, 以防…",
+   "en": "Conjunctions: 况且, 免得, 倘若, 以防…"
+  },
+  "explanation": {
+   "it": "鉴于 = considerato che; 况且 = e poi, inoltre; 免得 = per non; 若 / 倘若 = se; 以防 = per evitare che.",
+   "en": "鉴于 = given that; 况且 = besides; 免得 = so as not to; 若 / 倘若 = if; 以防 = in case."
+  },
+  "example": {
+   "zh": "多穿一点衣服，免得感冒。",
+   "pinyin": "Duō chuān yìdiǎn yīfu, miǎnde gǎnmào.",
+   "it": "Vestiti di più, così non ti raffreddi.",
+   "en": "Put on more clothes so you don't catch a cold."
+  }
+ },
+ {
+  "id": "G482",
+  "ref": 482,
+  "label_zh": "连词：加之、乃至、且",
+  "title": {
+   "it": "加之, 乃至, 且: inoltre, persino",
+   "en": "加之, 乃至, 且: moreover, even"
+  },
+  "explanation": {
+   "it": "加之 = in più, per giunta; 乃至 = e persino; 且 = e anche (且……且…… = mentre…).",
+   "en": "加之 = in addition; 乃至 = and even; 且 = and also (且……且…… = while…)."
+  },
+  "example": {
+   "zh": "这件事影响了全国乃至全世界。",
+   "pinyin": "Zhè jiàn shì yǐngxiǎng le quánguó nǎizhì quán shìjiè.",
+   "it": "La cosa ha colpito tutto il paese e persino il mondo intero.",
+   "en": "This affected the whole country and even the whole world."
+  }
+ },
+ {
+  "id": "G483",
+  "ref": 483,
+  "label_zh": "语气助词：罢了、也罢、矣",
+  "title": {
+   "it": "Particelle: 罢了, 也罢, 矣",
+   "en": "Particles: 罢了, 也罢, 矣"
+  },
+  "explanation": {
+   "it": "罢了 = e basta, niente di più (minimizza); 也罢 = va bene, pazienza; 矣 = 了 letterario.",
+   "en": "罢了 = that's all (plays something down); 也罢 = all right, never mind; 矣 = literary 了."
+  },
+  "example": {
+   "zh": "我只是开个玩笑罢了。",
+   "pinyin": "Wǒ zhǐshì kāi ge wánxiào bàle.",
+   "it": "Stavo solo scherzando.",
+   "en": "I was only joking."
+  }
+ },
+ {
+  "id": "G484",
+  "ref": 484,
+  "label_zh": "四字格：爱A不A",
+  "title": {
+   "it": "爱A不A: fai come vuoi",
+   "en": "爱A不A: take it or leave it"
+  },
+  "explanation": {
+   "it": "爱 + verbo + 不 + verbo: a chi parla non importa se l'altro lo fa o no (爱去不去).",
+   "en": "爱 + verb + 不 + verb: the speaker doesn't care whether the other does it (爱去不去)."
+  },
+  "example": {
+   "zh": "你爱去不去，我不管了。",
+   "pinyin": "Nǐ ài qù bú qù, wǒ bù guǎn le.",
+   "it": "Vai o non vai, fai come vuoi: non mi interessa più.",
+   "en": "Go or don't go, I don't care any more."
+  }
+ },
+ {
+  "id": "G485",
+  "ref": 485,
+  "label_zh": "四字格：半A半B",
+  "title": {
+   "it": "半A半B: metà e metà",
+   "en": "半A半B: half… half…"
+  },
+  "explanation": {
+   "it": "Due cose a metà o contrarie insieme: 半信半疑 = tra il credere e il dubitare, 半开玩笑 = mezzo per scherzo.",
+   "en": "Two halves or opposites at once: 半信半疑 = half-believing, 半开玩笑 = half-joking."
+  },
+  "example": {
+   "zh": "听了他的话，我半信半疑。",
+   "pinyin": "Tīng le tā de huà, wǒ bànxìn-bànyí.",
+   "it": "Sentite le sue parole, ero tra il credere e il dubitare.",
+   "en": "Hearing what he said, I half believed it."
+  }
+ },
+ {
+  "id": "G486",
+  "ref": 486,
+  "label_zh": "四字格：不A不B",
+  "title": {
+   "it": "不A不B: né… né…",
+   "en": "不A不B: neither… nor…"
+  },
+  "explanation": {
+   "it": "Con due contrari = giusto, nel mezzo (不大不小); con parole simili = rafforza il no (不声不响 = in silenzio).",
+   "en": "With opposites = just right (不大不小); with similar words = stresses 'not' (不声不响 = silently)."
+  },
+  "example": {
+   "zh": "这双鞋不大不小，正合适。",
+   "pinyin": "Zhè shuāng xié bú dà bù xiǎo, zhèng héshì.",
+   "it": "Queste scarpe non sono né grandi né piccole, vanno benissimo.",
+   "en": "These shoes are neither big nor small, just right."
+  }
+ },
+ {
+  "id": "G487",
+  "ref": 487,
+  "label_zh": "四字格：不A而B",
+  "title": {
+   "it": "不A而B: senza… eppure…",
+   "en": "不A而B: without… yet…"
+  },
+  "explanation": {
+   "it": "Senza fare A, succede B: 不约而同 = senza accordarsi, insieme; 不辞而别 = andarsene senza salutare.",
+   "en": "B happens without A: 不约而同 = all at once without agreeing; 不辞而别 = to leave without saying goodbye."
+  },
+  "example": {
+   "zh": "大家不约而同地笑了。",
+   "pinyin": "Dàjiā bùyuē'értóng de xiào le.",
+   "it": "Tutti si misero a ridere insieme.",
+   "en": "Everyone laughed at the same time."
+  }
+ },
+ {
+  "id": "G488",
+  "ref": 488,
+  "label_zh": "四字格：东A西B",
+  "title": {
+   "it": "东A西B: qua e là",
+   "en": "东A西B: here and there"
+  },
+  "explanation": {
+   "it": "Azioni sparse, in giro, senza ordine: 东张西望 = guardarsi intorno, 东奔西走 = correre di qua e di là.",
+   "en": "Scattered actions, all over the place: 东张西望 = to look around, 东奔西走 = to rush about."
+  },
+  "example": {
+   "zh": "他站在门口东张西望。",
+   "pinyin": "Tā zhàn zài ménkǒu dōngzhāng-xīwàng.",
+   "it": "Stava sulla porta guardandosi intorno.",
+   "en": "He stood at the door looking around."
+  }
+ },
+ {
+  "id": "G489",
+  "ref": 489,
+  "label_zh": "四字格：非A非B",
+  "title": {
+   "it": "非A非B: né A né B",
+   "en": "非A非B: neither A nor B"
+  },
+  "explanation": {
+   "it": "Una cosa che non è né l'una né l'altra: 非亲非故 = né parente né amico.",
+   "en": "Something that is neither one thing nor the other: 非亲非故 = neither relative nor friend."
+  },
+  "example": {
+   "zh": "我们非亲非故，他却帮了我很多。",
+   "pinyin": "Wǒmen fēi qīn fēi gù, tā què bāng le wǒ hěn duō.",
+   "it": "Non siamo né parenti né amici, eppure mi ha aiutato molto.",
+   "en": "We are neither relatives nor friends, yet he helped me a lot."
+  }
+ },
+ {
+  "id": "G490",
+  "ref": 490,
+  "label_zh": "四字格：忽A忽B",
+  "title": {
+   "it": "忽A忽B: ora… ora…",
+   "en": "忽A忽B: now… now…"
+  },
+  "explanation": {
+   "it": "Cambi improvvisi tra due stati: 忽冷忽热 = ora caldo ora freddo, 忽高忽低.",
+   "en": "Sudden changes between two states: 忽冷忽热 = now hot now cold, 忽高忽低."
+  },
+  "example": {
+   "zh": "最近天气忽冷忽热。",
+   "pinyin": "Zuìjìn tiānqì hūlěng-hūrè.",
+   "it": "Ultimamente il tempo è ora freddo ora caldo.",
+   "en": "Lately the weather has been hot one moment, cold the next."
+  }
+ },
+ {
+  "id": "G491",
+  "ref": 491,
+  "label_zh": "四字格：或A或B",
+  "title": {
+   "it": "或A或B: o… o…",
+   "en": "或A或B: either… or…"
+  },
+  "explanation": {
+   "it": "Elenca possibilità o casi diversi: 或多或少 = più o meno.",
+   "en": "Lists different cases: 或多或少 = more or less."
+  },
+  "example": {
+   "zh": "每个人或多或少都有缺点。",
+   "pinyin": "Měi gè rén huòduō-huòshǎo dōu yǒu quēdiǎn.",
+   "it": "Tutti hanno più o meno dei difetti.",
+   "en": "Everyone has faults, more or less."
+  }
+ },
+ {
+  "id": "G492",
+  "ref": 492,
+  "label_zh": "四字格：可A可B",
+  "title": {
+   "it": "可A可B: si può… o…",
+   "en": "可A可B: can either… or…"
+  },
+  "explanation": {
+   "it": "Due possibilità accettabili: 可大可小 = può essere grave o no; 可有可无 = superfluo.",
+   "en": "Two acceptable options: 可大可小 = can be serious or not; 可有可无 = dispensable."
+  },
+  "example": {
+   "zh": "这个东西可有可无。",
+   "pinyin": "Zhège dōngxi kě yǒu kě wú.",
+   "it": "Questa cosa è del tutto superflua.",
+   "en": "This thing is not really needed."
+  }
+ },
+ {
+  "id": "G493",
+  "ref": 493,
+  "label_zh": "四字格：连A带B",
+  "title": {
+   "it": "连A带B: A e B insieme",
+   "en": "连A带B: A and B together"
+  },
+  "explanation": {
+   "it": "Include due cose o fa due azioni insieme: 连吃带喝 = mangiando e bevendo, 连人带车 = persona e auto.",
+   "en": "Includes two things or does two actions together: 连吃带喝 = eating and drinking, 连人带车 = person and car alike."
+  },
+  "example": {
+   "zh": "孩子们连跑带跳地回家了。",
+   "pinyin": "Háizimen lián pǎo dài tiào de huí jiā le.",
+   "it": "I bambini sono tornati a casa correndo e saltando.",
+   "en": "The children ran and skipped home."
+  }
+ },
+ {
+  "id": "G494",
+  "ref": 494,
+  "label_zh": "四字格：七A八B",
+  "title": {
+   "it": "七A八B: in disordine, in tanti",
+   "en": "七A八B: in a mess, many"
+  },
+  "explanation": {
+   "it": "Molte cose in disordine: 七嘴八舌 = tutti parlano insieme, 乱七八糟 = in disordine.",
+   "en": "Many things in disorder: 七嘴八舌 = all talking at once, 乱七八糟 = in a mess."
+  },
+  "example": {
+   "zh": "大家七嘴八舌地说个不停。",
+   "pinyin": "Dàjiā qīzuǐ-bāshé de shuō ge bù tíng.",
+   "it": "Tutti parlavano insieme senza fermarsi.",
+   "en": "Everyone kept talking all at once."
+  }
+ },
+ {
+  "id": "G495",
+  "ref": 495,
+  "label_zh": "四字格：时A时B",
+  "title": {
+   "it": "时A时B: a volte… a volte…",
+   "en": "时A时B: sometimes… sometimes…"
+  },
+  "explanation": {
+   "it": "Alternanza di due stati: 时好时坏 = a volte bene a volte male.",
+   "en": "Alternation of two states: 时好时坏 = sometimes good, sometimes bad."
+  },
+  "example": {
+   "zh": "他的身体时好时坏。",
+   "pinyin": "Tā de shēntǐ shíhǎo-shíhuài.",
+   "it": "La sua salute va a periodi, bene e male.",
+   "en": "His health is sometimes good, sometimes bad."
+  }
+ },
+ {
+  "id": "G496",
+  "ref": 496,
+  "label_zh": "四字格：无A不B",
+  "title": {
+   "it": "无A不B: tutti, senza eccezione",
+   "en": "无A不B: every single one"
+  },
+  "explanation": {
+   "it": "Doppia negazione = tutti: 无人不知 = non c'è nessuno che non sappia, lo sanno tutti.",
+   "en": "Double negative = all: 无人不知 = there's nobody who doesn't know, everybody knows."
+  },
+  "example": {
+   "zh": "他做的菜，无人不爱。",
+   "pinyin": "Tā zuò de cài, wú rén bú ài.",
+   "it": "I piatti che cucina piacciono a tutti.",
+   "en": "Everyone loves the dishes he cooks."
+  }
+ },
+ {
+  "id": "G497",
+  "ref": 497,
+  "label_zh": "四字格：无A可B",
+  "title": {
+   "it": "无A可B: niente da…",
+   "en": "无A可B: nothing to…"
+  },
+  "explanation": {
+   "it": "Non c'è nulla da fare: 无话可说 = nulla da dire, 无家可归 = senza casa dove tornare.",
+   "en": "There is nothing to do: 无话可说 = nothing to say, 无家可归 = homeless."
+  },
+  "example": {
+   "zh": "他听了以后无话可说。",
+   "pinyin": "Tā tīng le yǐhòu wúhuà-kěshuō.",
+   "it": "Dopo averlo sentito non aveva niente da dire.",
+   "en": "After hearing it he had nothing to say."
+  }
+ },
+ {
+  "id": "G498",
+  "ref": 498,
+  "label_zh": "四字格：自A自B",
+  "title": {
+   "it": "自A自B: da sé, per sé",
+   "en": "自A自B: by and for oneself"
+  },
+  "explanation": {
+   "it": "Azione fatta da soli, per sé: 自言自语 = parlare da solo, 自说自话.",
+   "en": "An action done alone, for oneself: 自言自语 = to talk to oneself, 自说自话."
+  },
+  "example": {
+   "zh": "他一边走一边自言自语。",
+   "pinyin": "Tā yìbiān zǒu yìbiān zì yán zì yǔ.",
+   "it": "Camminava parlando da solo.",
+   "en": "He talked to himself as he walked."
+  }
+ },
+ {
+  "id": "G499",
+  "ref": 499,
+  "label_zh": "话语标记：不瞒你说",
+  "title": {
+   "it": "不瞒你说: a dire il vero",
+   "en": "不瞒你说: to be honest"
+  },
+  "explanation": {
+   "it": "Introduce una confidenza sincera: «non te lo nascondo…».",
+   "en": "Introduces a frank confession: 'I won't hide it from you…'."
+  },
+  "example": {
+   "zh": "不瞒你说，我也不知道怎么办。",
+   "pinyin": "Bù mán nǐ shuō, wǒ yě bù zhīdào zěnme bàn.",
+   "it": "A dire il vero, non so neanch'io cosa fare.",
+   "en": "To be honest, I don't know what to do either."
+  }
+ },
+ {
+  "id": "G500",
+  "ref": 500,
+  "label_zh": "话语标记：不是",
+  "title": {
+   "it": "不是: ma no…, ma come…",
+   "en": "不是: no, hang on…"
+  },
+  "explanation": {
+   "it": "All'inizio della frase, 不是 corregge o contesta quello che è stato detto.",
+   "en": "At the start of a sentence, 不是 corrects or challenges what was said."
+  },
+  "example": {
+   "zh": "不是，你听我解释。",
+   "pinyin": "Bú shì, nǐ tīng wǒ jiěshì.",
+   "it": "Ma no, lasciami spiegare.",
+   "en": "No, hang on, let me explain."
+  }
+ },
+ {
+  "id": "G501",
+  "ref": 501,
+  "label_zh": "话语标记：不是我说你",
+  "title": {
+   "it": "不是我说你: lascia che te lo dica",
+   "en": "不是我说你: I hate to say it, but"
+  },
+  "explanation": {
+   "it": "Introduce una critica affettuosa all'interlocutore.",
+   "en": "Introduces a friendly criticism of the listener."
+  },
+  "example": {
+   "zh": "不是我说你，你也太粗心了。",
+   "pinyin": "Bú shì wǒ shuō nǐ, nǐ yě tài cūxīn le.",
+   "it": "Lascia che te lo dica: sei proprio troppo distratto.",
+   "en": "I hate to say it, but you're far too careless."
+  }
+ },
+ {
+  "id": "G502",
+  "ref": 502,
+  "label_zh": "话语标记：反过来（说）",
+  "title": {
+   "it": "反过来说: viceversa",
+   "en": "反过来说: conversely"
+  },
+  "explanation": {
+   "it": "Presenta la stessa idea dal punto di vista opposto.",
+   "en": "Presents the same idea from the opposite side."
+  },
+  "example": {
+   "zh": "反过来说，失败也是一种经验。",
+   "pinyin": "Fǎn guòlái shuō, shībài yě shì yì zhǒng jīngyàn.",
+   "it": "Viceversa, anche il fallimento è un'esperienza.",
+   "en": "Conversely, failure is also a kind of experience."
+  }
+ },
+ {
+  "id": "G503",
+  "ref": 503,
+  "label_zh": "话语标记：概括来说",
+  "title": {
+   "it": "概括来说: in sintesi",
+   "en": "概括来说: to sum up"
+  },
+  "explanation": {
+   "it": "Introduce un riassunto di quanto detto.",
+   "en": "Introduces a summary of what was said."
+  },
+  "example": {
+   "zh": "概括来说，这个方法简单又有效。",
+   "pinyin": "Gàikuò lái shuō, zhège fāngfǎ jiǎndān yòu yǒuxiào.",
+   "it": "In sintesi, questo metodo è semplice ed efficace.",
+   "en": "To sum up, this method is simple and effective."
+  }
+ },
+ {
+  "id": "G504",
+  "ref": 504,
+  "label_zh": "话语标记：归根到底",
+  "title": {
+   "it": "归根到底: in fin dei conti",
+   "en": "归根到底: in the final analysis"
+  },
+  "explanation": {
+   "it": "Introduce la causa o la conclusione di fondo.",
+   "en": "Introduces the underlying cause or conclusion."
+  },
+  "example": {
+   "zh": "归根到底，问题还是在于管理。",
+   "pinyin": "Guīgēn-dàodǐ, wèntí háishi zàiyú guǎnlǐ.",
+   "it": "In fin dei conti, il problema sta nella gestione.",
+   "en": "In the final analysis, the problem lies in management."
+  }
+ },
+ {
+  "id": "G505",
+  "ref": 505,
+  "label_zh": "话语标记：话是这么说",
+  "title": {
+   "it": "话是这么说: sarà anche vero, ma…",
+   "en": "话是这么说: that's true, but…"
+  },
+  "explanation": {
+   "it": "Ammette l'idea dell'altro e introduce un'obiezione.",
+   "en": "Grants the other's point and brings an objection."
+  },
+  "example": {
+   "zh": "话是这么说，可做起来很难。",
+   "pinyin": "Huà shì zhème shuō, kě zuò qǐlái hěn nán.",
+   "it": "Sarà anche vero, ma farlo è difficile.",
+   "en": "That's true, but it's hard to do."
+  }
+ },
+ {
+  "id": "G506",
+  "ref": 506,
+  "label_zh": "话语标记：话（又）说回来",
+  "title": {
+   "it": "话又说回来: d'altra parte",
+   "en": "话又说回来: then again"
+  },
+  "explanation": {
+   "it": "Torna all'argomento o considera l'altro lato della questione.",
+   "en": "Returns to the point or looks at the other side."
+  },
+  "example": {
+   "zh": "话又说回来，他这样做也是为了你。",
+   "pinyin": "Huà yòu shuō huílái, tā zhèyàng zuò yě shì wèile nǐ.",
+   "it": "D'altra parte, lo fa anche per te.",
+   "en": "Then again, he is doing it for you."
+  }
+ },
+ {
+  "id": "G507",
+  "ref": 507,
+  "label_zh": "话语标记：换句话说",
+  "title": {
+   "it": "换句话说: in altre parole",
+   "en": "换句话说: in other words"
+  },
+  "explanation": {
+   "it": "Riformula in modo più chiaro quello che si è detto.",
+   "en": "Rephrases what was said more clearly."
+  },
+  "example": {
+   "zh": "换句话说，我们得重新开始。",
+   "pinyin": "Huàn jù huà shuō, wǒmen děi chóngxīn kāishǐ.",
+   "it": "In altre parole, dobbiamo ricominciare da capo.",
+   "en": "In other words, we have to start again."
+  }
+ },
+ {
+  "id": "G508",
+  "ref": 508,
+  "label_zh": "话语标记：简（而）言之",
+  "title": {
+   "it": "简而言之: in breve",
+   "en": "简而言之: in short"
+  },
+  "explanation": {
+   "it": "Introduce una conclusione breve (scritto).",
+   "en": "Introduces a brief conclusion (written)."
+  },
+  "example": {
+   "zh": "简而言之，这个计划不可行。",
+   "pinyin": "Jiǎn ér yán zhī, zhège jìhuà bù kěxíng.",
+   "it": "In breve, questo piano non è fattibile.",
+   "en": "In short, this plan isn't feasible."
+  }
+ },
+ {
+  "id": "G509",
+  "ref": 509,
+  "label_zh": "话语标记：可不（是嘛）",
+  "title": {
+   "it": "可不是嘛: proprio così",
+   "en": "可不是嘛: exactly"
+  },
+  "explanation": {
+   "it": "Risposta che conferma con forza quello che ha detto l'altro.",
+   "en": "A reply that strongly agrees with what was said."
+  },
+  "example": {
+   "zh": "“今天真冷啊！”“可不是嘛！”",
+   "pinyin": "“Jīntiān zhēn lěng a!” “Kěbúshi ma!”",
+   "it": "«Che freddo oggi!» «Proprio così!»",
+   "en": "'It's really cold today!' 'Isn't it just!'"
+  }
+ },
+ {
+  "id": "G510",
+  "ref": 510,
+  "label_zh": "话语标记：老实说",
+  "title": {
+   "it": "老实说: sinceramente",
+   "en": "老实说: honestly"
+  },
+  "explanation": {
+   "it": "Introduce un'opinione sincera.",
+   "en": "Introduces an honest opinion."
+  },
+  "example": {
+   "zh": "老实说，我不太喜欢这部电影。",
+   "pinyin": "Lǎoshi shuō, wǒ bú tài xǐhuan zhè bù diànyǐng.",
+   "it": "Sinceramente, questo film non mi piace molto.",
+   "en": "Honestly, I don't really like this film."
+  }
+ },
+ {
+  "id": "G511",
+  "ref": 511,
+  "label_zh": "话语标记：（你）还别说",
+  "title": {
+   "it": "还别说: devo ammettere che",
+   "en": "还别说: you know what"
+  },
+  "explanation": {
+   "it": "Ammette con una certa sorpresa che qualcosa è vero o buono.",
+   "en": "Admits with some surprise that something is true or good."
+  },
+  "example": {
+   "zh": "你还别说，这个办法真管用。",
+   "pinyin": "Nǐ hái bié shuō, zhège bànfǎ zhēn guǎnyòng.",
+   "it": "Devo ammetterlo, questo sistema funziona davvero.",
+   "en": "You know what, this method really works."
+  }
+ },
+ {
+  "id": "G512",
+  "ref": 512,
+  "label_zh": "话语标记：你看你",
+  "title": {
+   "it": "你看你: guarda cosa hai fatto",
+   "en": "你看你: look at you"
+  },
+  "explanation": {
+   "it": "Rimprovero affettuoso per qualcosa che l'altro ha fatto.",
+   "en": "A gentle reproach for something the listener did."
+  },
+  "example": {
+   "zh": "你看你，又把衣服弄脏了。",
+   "pinyin": "Nǐ kàn nǐ, yòu bǎ yīfu nòng zāng le.",
+   "it": "Guarda un po', ti sei sporcato di nuovo i vestiti.",
+   "en": "Look at you, you've got your clothes dirty again."
+  }
+ },
+ {
+  "id": "G513",
+  "ref": 513,
+  "label_zh": "话语标记：说到哪儿去了",
+  "title": {
+   "it": "说到哪儿去了: ma figurati",
+   "en": "说到哪儿去了: not at all"
+  },
+  "explanation": {
+   "it": "Risponde a ringraziamenti o scuse: non è il caso.",
+   "en": "Replies to thanks or apologies: there's no need."
+  },
+  "example": {
+   "zh": "你说到哪儿去了，这是我应该做的。",
+   "pinyin": "Nǐ shuō dào nǎr qù le, zhè shì wǒ yīnggāi zuò de.",
+   "it": "Ma figurati, era il minimo.",
+   "en": "Not at all, it was the least I could do."
+  }
+ },
+ {
+  "id": "G514",
+  "ref": 514,
+  "label_zh": "话语标记：说真的",
+  "title": {
+   "it": "说真的: sul serio",
+   "en": "说真的: seriously"
+  },
+  "explanation": {
+   "it": "Introduce qualcosa di detto seriamente.",
+   "en": "Introduces something said in earnest."
+  },
+  "example": {
+   "zh": "说真的，我很想你。",
+   "pinyin": "Shuō zhēn de, wǒ hěn xiǎng nǐ.",
+   "it": "Sul serio, mi manchi molto.",
+   "en": "Seriously, I miss you a lot."
+  }
+ },
+ {
+  "id": "G515",
+  "ref": 515,
+  "label_zh": "话语标记：退一步说",
+  "title": {
+   "it": "退一步说: anche ammesso che",
+   "en": "退一步说: even supposing"
+  },
+  "explanation": {
+   "it": "Concede un punto per rafforzare il proprio argomento.",
+   "en": "Concedes a point to strengthen one's argument."
+  },
+  "example": {
+   "zh": "退一步说，就算失败了也没关系。",
+   "pinyin": "Tuì yí bù shuō, jiùsuàn shībài le yě méi guānxi.",
+   "it": "Anche ammesso di fallire, non importa.",
+   "en": "Even supposing we fail, it doesn't matter."
+  }
+ },
+ {
+  "id": "G516",
+  "ref": 516,
+  "label_zh": "话语标记：无论如何",
+  "title": {
+   "it": "无论如何: in ogni caso",
+   "en": "无论如何: in any case"
+  },
+  "explanation": {
+   "it": "Qualunque cosa succeda; spesso con 都 o 也.",
+   "en": "Whatever happens; often with 都 or 也."
+  },
+  "example": {
+   "zh": "无论如何，你都要来。",
+   "pinyin": "Wúlùn-rúhé, nǐ dōu yào lái.",
+   "it": "In ogni caso, devi venire.",
+   "en": "In any case, you must come."
+  }
+ },
+ {
+  "id": "G517",
+  "ref": 517,
+  "label_zh": "话语标记：要（让）我说",
+  "title": {
+   "it": "要我说: secondo me",
+   "en": "要我说: if you ask me"
+  },
+  "explanation": {
+   "it": "Introduce l'opinione personale di chi parla.",
+   "en": "Introduces the speaker's own opinion."
+  },
+  "example": {
+   "zh": "要我说，你应该早一点休息。",
+   "pinyin": "Yào wǒ shuō, nǐ yīnggāi zǎo yìdiǎn xiūxi.",
+   "it": "Secondo me, dovresti riposarti prima.",
+   "en": "If you ask me, you should rest earlier."
+  }
+ },
+ {
+  "id": "G518",
+  "ref": 518,
+  "label_zh": "话语标记：这不",
+  "title": {
+   "it": "这不: ecco, appunto",
+   "en": "这不: see, just now"
+  },
+  "explanation": {
+   "it": "Introduce un fatto che conferma quanto appena detto.",
+   "en": "Introduces a fact that proves what was just said."
+  },
+  "example": {
+   "zh": "他最爱迟到，这不，今天又迟到了。",
+   "pinyin": "Tā zuì ài chídào, zhè bu, jīntiān yòu chídào le.",
+   "it": "È sempre in ritardo: ecco, anche oggi.",
+   "en": "He's always late; see, he's late again today."
+  }
+ },
+ {
+  "id": "G519",
+  "ref": 519,
+  "label_zh": "话语标记：这样一来",
+  "title": {
+   "it": "这样一来: in questo modo",
+   "en": "这样一来: this way"
+  },
+  "explanation": {
+   "it": "Introduce la conseguenza di quanto detto.",
+   "en": "Introduces the result of what was said."
+  },
+  "example": {
+   "zh": "这样一来，问题就解决了。",
+   "pinyin": "Zhèyàng yì lái, wèntí jiù jiějué le.",
+   "it": "In questo modo il problema è risolto.",
+   "en": "This way, the problem is solved."
+  }
+ },
+ {
+  "id": "G520",
+  "ref": 520,
+  "label_zh": "话语标记：真是的",
+  "title": {
+   "it": "真是的: ma insomma!",
+   "en": "真是的: honestly!"
+  },
+  "explanation": {
+   "it": "Esprime fastidio o disapprovazione.",
+   "en": "Shows annoyance or disapproval."
+  },
+  "example": {
+   "zh": "真是的，他怎么又忘了！",
+   "pinyin": "Zhēnshi de, tā zěnme yòu wàng le!",
+   "it": "Ma insomma, come ha fatto a dimenticarlo di nuovo!",
+   "en": "Honestly, how could he forget again!"
+  }
+ },
+ {
+  "id": "G521",
+  "ref": 521,
+  "label_zh": "话语标记：综上所述",
+  "title": {
+   "it": "综上所述: per concludere",
+   "en": "综上所述: to conclude"
+  },
+  "explanation": {
+   "it": "Conclusione formale di un testo o di un discorso.",
+   "en": "Formal conclusion of a text or speech."
+  },
+  "example": {
+   "zh": "综上所述，我们同意这个方案。",
+   "pinyin": "Zōng shàng suǒ shù, wǒmen tóngyì zhège fāng'àn.",
+   "it": "Per concludere, approviamo questo progetto.",
+   "en": "To conclude, we agree to this plan."
+  }
+ },
+ {
+  "id": "G522",
+  "ref": 522,
+  "label_zh": "话语标记：总的来说",
+  "title": {
+   "it": "总的来说: nel complesso",
+   "en": "总的来说: overall"
+  },
+  "explanation": {
+   "it": "Introduce un giudizio d'insieme.",
+   "en": "Introduces an overall judgement."
+  },
+  "example": {
+   "zh": "总的来说，这次旅行很愉快。",
+   "pinyin": "Zǒng de lái shuō, zhè cì lǚxíng hěn yúkuài.",
+   "it": "Nel complesso, il viaggio è stato piacevole.",
+   "en": "Overall, the trip was very pleasant."
+  }
+ },
+ {
+  "id": "G523",
+  "ref": 523,
+  "label_zh": "话语标记：总而言之",
+  "title": {
+   "it": "总而言之: insomma",
+   "en": "总而言之: all in all"
+  },
+  "explanation": {
+   "it": "Riassume e conclude.",
+   "en": "Sums up and concludes."
+  },
+  "example": {
+   "zh": "总而言之，健康最重要。",
+   "pinyin": "Zǒng'éryánzhī, jiànkāng zuì zhòngyào.",
+   "it": "Insomma, la salute è la cosa più importante.",
+   "en": "All in all, health is what matters most."
+  }
+ },
+ {
+  "id": "G524",
+  "ref": 524,
+  "label_zh": "X到这个地步/份上",
+  "title": {
+   "it": "X到这个地步: arrivare a questo punto",
+   "en": "X到这个地步: to get to this point"
+  },
+  "explanation": {
+   "it": "Una situazione arrivata a un punto grave o estremo.",
+   "en": "A situation that has reached a serious or extreme point."
+  },
+  "example": {
+   "zh": "事情已经到这个地步了，只能这样了。",
+   "pinyin": "Shìqing yǐjīng dào zhège dìbù le, zhǐ néng zhèyàng le.",
+   "it": "Ormai siamo arrivati a questo punto, non c'è altro da fare.",
+   "en": "Things have come to this; there's no other way."
+  }
+ },
+ {
+  "id": "G525",
+  "ref": 525,
+  "label_zh": "X得要命/要死",
+  "title": {
+   "it": "X得要命: da morire",
+   "en": "X得要命: to death"
+  },
+  "explanation": {
+   "it": "Aggettivo o verbo + 得要命 / 得要死 = moltissimo (parlato).",
+   "en": "Adjective or verb + 得要命 / 得要死 = terribly (spoken)."
+  },
+  "example": {
+   "zh": "今天热得要命。",
+   "pinyin": "Jīntiān rè de yàomìng.",
+   "it": "Oggi fa un caldo da morire.",
+   "en": "It's terribly hot today."
+  }
+ },
+ {
+  "id": "G526",
+  "ref": 526,
+  "label_zh": "X都不/没X",
+  "title": {
+   "it": "X都不X: nemmeno",
+   "en": "X都不X: not even"
+  },
+  "explanation": {
+   "it": "Il verbo ripetuto con 都不 / 都没 = non fare neanche quello (看都不看).",
+   "en": "A verb repeated with 都不 / 都没 = not even do it (看都不看)."
+  },
+  "example": {
+   "zh": "他看都没有看就签了字。",
+   "pinyin": "Tā kàn dōu méiyǒu kàn jiù qiān le zì.",
+   "it": "Ha firmato senza nemmeno guardare.",
+   "en": "He signed without even looking."
+  }
+ },
+ {
+  "id": "G527",
+  "ref": 527,
+  "label_zh": "X就X个Y",
+  "title": {
+   "it": "X就X个Y: se si fa, si fa fino in fondo",
+   "en": "X就X个Y: if you do it, do it fully"
+  },
+  "explanation": {
+   "it": "Verbo ripetuto: se proprio si fa, lo si fa per bene (玩就玩个痛快 = se si gioca, ci si diverte davvero).",
+   "en": "Repeated verb: if you do it, do it thoroughly (玩就玩个痛快 = if we play, let's really enjoy it)."
+  },
+  "example": {
+   "zh": "要玩就玩个痛快。",
+   "pinyin": "Yào wán jiù wán ge tòngkuai.",
+   "it": "Se si gioca, ci si diverte davvero.",
+   "en": "If we're going to play, let's have a real blast."
+  }
+ },
+ {
+  "id": "G528",
+  "ref": 528,
+  "label_zh": "X了Y，Y了X",
+  "title": {
+   "it": "X了Y，Y了X: uno fa e l'altro…",
+   "en": "X了Y，Y了X: one thing undoes the other"
+  },
+  "explanation": {
+   "it": "Due azioni incrociate: risolvi una cosa e ne nasce un'altra (顾了这头，顾不了那头).",
+   "en": "Two crossed actions: deal with one side and lose the other (顾了这头，顾不了那头)."
+  },
+  "example": {
+   "zh": "他顾了工作，顾不了家。",
+   "pinyin": "Tā gù le gōngzuò, gù bu liǎo jiā.",
+   "it": "Se pensa al lavoro, non riesce a pensare alla famiglia.",
+   "en": "When he looks after his work, he can't look after his family."
+  }
+ },
+ {
+  "id": "G529",
+  "ref": 529,
+  "label_zh": "X也好，Y也罢",
+  "title": {
+   "it": "X也好，Y也罢: che sia X o Y",
+   "en": "X也好，Y也罢: whether X or Y"
+  },
+  "explanation": {
+   "it": "Qualunque delle due possibilità, il risultato non cambia; spesso seguito da 都.",
+   "en": "Whichever of the two, the result is the same; often followed by 都."
+  },
+  "example": {
+   "zh": "你愿意也好，不愿意也罢，我都要去。",
+   "pinyin": "Nǐ yuànyì yěhǎo, bú yuànyì yěbà, wǒ dōu yào qù.",
+   "it": "Che tu voglia o no, io ci vado.",
+   "en": "Whether you want to or not, I'm going."
+  }
+ },
+ {
+  "id": "G530",
+  "ref": 530,
+  "label_zh": "别提（有）多+形容词+了",
+  "title": {
+   "it": "别提多……了: non puoi immaginare quanto",
+   "en": "别提多……了: you can't imagine how"
+  },
+  "explanation": {
+   "it": "别提 + 多 + aggettivo + 了 = estremamente (parlato).",
+   "en": "别提 + 多 + adjective + 了 = extremely (spoken)."
+  },
+  "example": {
+   "zh": "听到这个消息，他别提多高兴了。",
+   "pinyin": "Tīngdào zhège xiāoxi, tā biétí duō gāoxìng le.",
+   "it": "Quando ha saputo la notizia, non puoi immaginare quanto fosse felice.",
+   "en": "When he heard the news, you can't imagine how happy he was."
+  }
+ },
+ {
+  "id": "G531",
+  "ref": 531,
+  "label_zh": "不亚于……",
+  "title": {
+   "it": "不亚于: non inferiore a",
+   "en": "不亚于: no less than"
+  },
+  "explanation": {
+   "it": "A 不亚于 B = A è all'altezza di B, non è da meno.",
+   "en": "A 不亚于 B = A is as good as B, no worse."
+  },
+  "example": {
+   "zh": "他的中文水平不亚于中国人。",
+   "pinyin": "Tā de Zhōngwén shuǐpíng búyàyú Zhōngguórén.",
+   "it": "Il suo cinese non ha niente da invidiare a quello dei cinesi.",
+   "en": "His Chinese is no worse than a native speaker's."
+  }
+ },
+ {
+  "id": "G532",
+  "ref": 532,
+  "label_zh": "不知X是/才好",
+  "title": {
+   "it": "不知X才好: non sapere che cosa…",
+   "en": "不知X才好: not know what to…"
+  },
+  "explanation": {
+   "it": "不知 + domanda + 才好 / 是好 = non sapere proprio cosa fare (不知说什么才好).",
+   "en": "不知 + question + 才好 / 是好 = not know what on earth to do (不知说什么才好)."
+  },
+  "example": {
+   "zh": "我真不知道说什么才好。",
+   "pinyin": "Wǒ zhēn bù zhīdào shuō shénme cái hǎo.",
+   "it": "Non so proprio cosa dire.",
+   "en": "I really don't know what to say."
+  }
+ },
+ {
+  "id": "G533",
+  "ref": 533,
+  "label_zh": "动不动就……",
+  "title": {
+   "it": "动不动就: per un nonnulla",
+   "en": "动不动就: at the slightest thing"
+  },
+  "explanation": {
+   "it": "Qualcosa che succede troppo facilmente, di solito negativo.",
+   "en": "Something that happens far too easily, usually negative."
+  },
+  "example": {
+   "zh": "这孩子动不动就哭。",
+   "pinyin": "Zhè háizi dòngbudòng jiù kū.",
+   "it": "Questo bambino piange per un nonnulla.",
+   "en": "This child cries at the slightest thing."
+  }
+ },
+ {
+  "id": "G534",
+  "ref": 534,
+  "label_zh": "动词+得个……",
+  "title": {
+   "it": "Verbo + 得个: finire con…",
+   "en": "Verb + 得个: to end up with…"
+  },
+  "explanation": {
+   "it": "Il risultato (spesso negativo) di un'azione: 落得个 = ritrovarsi con, 图得个 = ottenere.",
+   "en": "The (often negative) result of an action: 落得个 = to end up with, 图得个 = to get."
+  },
+  "example": {
+   "zh": "他忙了一年，落得个一场空。",
+   "pinyin": "Tā máng le yì nián, luò de ge yì cháng kōng.",
+   "it": "Ha lavorato un anno intero per ritrovarsi con un pugno di mosche.",
+   "en": "He worked for a whole year and ended up with nothing."
+  }
+ },
+ {
+  "id": "G535",
+  "ref": 535,
+  "label_zh": "动词+个X",
+  "title": {
+   "it": "Verbo + 个 + complemento",
+   "en": "Verb + 个 + complement"
+  },
+  "explanation": {
+   "it": "个 introduce il risultato o il grado dell'azione nel parlato: 说个不停 = parlare senza sosta, 吃个饱 = mangiare a sazietà.",
+   "en": "个 brings in the result or degree in speech: 说个不停 = to talk non-stop, 吃个饱 = to eat one's fill."
+  },
+  "example": {
+   "zh": "雨下个不停。",
+   "pinyin": "Yǔ xià ge bù tíng.",
+   "it": "Piove senza sosta.",
+   "en": "The rain won't stop."
+  }
+ },
+ {
+  "id": "G536",
+  "ref": 536,
+  "label_zh": "该X（就）X，该Y（就）Y",
+  "title": {
+   "it": "该X就X，该Y就Y: ogni cosa a suo tempo",
+   "en": "该X就X，该Y就Y: each thing in its time"
+  },
+  "explanation": {
+   "it": "Fare ciò che va fatto al momento giusto (该玩就玩，该学就学).",
+   "en": "Do what should be done at the right time (该玩就玩，该学就学)."
+  },
+  "example": {
+   "zh": "该工作就工作，该休息就休息。",
+   "pinyin": "Gāi gōngzuò jiù gōngzuò, gāi xiūxi jiù xiūxi.",
+   "it": "Quando si lavora si lavora, quando si riposa si riposa.",
+   "en": "Work when it's time to work, rest when it's time to rest."
+  }
+ },
+ {
+  "id": "G537",
+  "ref": 537,
+  "label_zh": "何至于……",
+  "title": {
+   "it": "何至于: com'è possibile arrivare a",
+   "en": "何至于: how could it come to"
+  },
+  "explanation": {
+   "it": "Domanda retorica: non c'è motivo di arrivare a tanto.",
+   "en": "Rhetorical question: there's no reason for things to go that far."
+  },
+  "example": {
+   "zh": "一点小事，何至于生这么大的气？",
+   "pinyin": "Yìdiǎn xiǎo shì, hézhìyú shēng zhème dà de qì?",
+   "it": "Per una sciocchezza, perché arrabbiarsi tanto?",
+   "en": "Why get so angry over such a small thing?"
+  }
+ },
+ {
+  "id": "G538",
+  "ref": 538,
+  "label_zh": "仅次于X",
+  "title": {
+   "it": "仅次于: secondo solo a",
+   "en": "仅次于: second only to"
+  },
+  "explanation": {
+   "it": "A 仅次于 B = A viene subito dopo B in una classifica.",
+   "en": "A 仅次于 B = A comes right after B in a ranking."
+  },
+  "example": {
+   "zh": "这座城市的人口仅次于首都。",
+   "pinyin": "Zhè zuò chéngshì de rénkǒu jǐn cì yú shǒudū.",
+   "it": "Questa città è seconda per popolazione solo alla capitale.",
+   "en": "This city's population is second only to the capital's."
+  }
+ },
+ {
+  "id": "G539",
+  "ref": 539,
+  "label_zh": "看在X的面子上",
+  "title": {
+   "it": "看在X的面子上: per riguardo a X",
+   "en": "看在X的面子上: for X's sake"
+  },
+  "explanation": {
+   "it": "Fare qualcosa per rispetto di una persona.",
+   "en": "To do something out of respect for someone."
+  },
+  "example": {
+   "zh": "看在老朋友的面子上，我帮你一次。",
+   "pinyin": "Kàn zài lǎo péngyou de miànzi shang, wǒ bāng nǐ yí cì.",
+   "it": "Per riguardo alla nostra vecchia amicizia, ti aiuto stavolta.",
+   "en": "For old friendship's sake, I'll help you this once."
+  }
+ },
+ {
+  "id": "G540",
+  "ref": 540,
+  "label_zh": "没什么+动词+头儿",
+  "title": {
+   "it": "没什么 + verbo + 头儿: non vale la pena",
+   "en": "没什么 + verb + 头儿: not worth doing"
+  },
+  "explanation": {
+   "it": "Non c'è niente di interessante nel fare qualcosa (没什么看头儿 = non c'è niente da vedere).",
+   "en": "There's nothing worth doing (没什么看头儿 = nothing worth seeing)."
+  },
+  "example": {
+   "zh": "这部电影没有什么看头。",
+   "pinyin": "Zhè bù diànyǐng méiyǒu shénme kàntou.",
+   "it": "Questo film non vale la pena di vederlo.",
+   "en": "This film isn't worth watching."
+  }
+ },
+ {
+  "id": "G541",
+  "ref": 541,
+  "label_zh": "没什么好+动词+的",
+  "title": {
+   "it": "没什么好……的: non c'è niente da…",
+   "en": "没什么好……的: there's nothing to…"
+  },
+  "explanation": {
+   "it": "Non c'è motivo di fare qualcosa (没什么好怕的 = non c'è niente da temere).",
+   "en": "There's no reason to do something (没什么好怕的 = nothing to be afraid of)."
+  },
+  "example": {
+   "zh": "这件事没有什么好担心的。",
+   "pinyin": "Zhè jiàn shì méiyǒu shénme hǎo dānxīn de.",
+   "it": "Non c'è niente di cui preoccuparsi.",
+   "en": "There's nothing to worry about."
+  }
+ },
+ {
+  "id": "G542",
+  "ref": 542,
+  "label_zh": "莫过于……",
+  "title": {
+   "it": "莫过于: niente è più… di",
+   "en": "莫过于: nothing is more… than"
+  },
+  "explanation": {
+   "it": "Superlativo: 最……的莫过于 X = la cosa più… è X.",
+   "en": "Superlative: 最……的莫过于 X = the most… is X."
+  },
+  "example": {
+   "zh": "最幸福的事莫过于和家人在一起。",
+   "pinyin": "Zuì xìngfú de shì mòguòyú hé jiārén zài yìqǐ.",
+   "it": "Non c'è niente di più bello che stare con la famiglia.",
+   "en": "Nothing is happier than being with your family."
+  }
+ },
+ {
+  "id": "G543",
+  "ref": 543,
+  "label_zh": "你说你一个X，……",
+  "title": {
+   "it": "你说你一个X: proprio tu, che sei…",
+   "en": "你说你一个X: you, being a…"
+  },
+  "explanation": {
+   "it": "Rimprovero: ciò che l'altro fa non si addice a quello che è.",
+   "en": "A reproach: what the listener does doesn't fit who they are."
+  },
+  "example": {
+   "zh": "你说你一个大学生，怎么连这个都不懂？",
+   "pinyin": "Nǐ shuō nǐ yí gè dàxuéshēng, zěnme lián zhège dōu bù dǒng?",
+   "it": "Proprio tu, studente universitario, come fai a non capire nemmeno questo?",
+   "en": "You, a university student, how can you not even understand this?"
+  }
+ },
+ {
+  "id": "G544",
+  "ref": 544,
+  "label_zh": "什么A的B的",
+  "title": {
+   "it": "什么A的B的: A, B e così via",
+   "en": "什么A的B的: A, B and the like"
+  },
+  "explanation": {
+   "it": "Elenco informale e non completo, a volte con fastidio.",
+   "en": "An informal, incomplete list, sometimes with impatience."
+  },
+  "example": {
+   "zh": "什么吃的喝的，他都准备好了。",
+   "pinyin": "Shénme chī de hē de, tā dōu zhǔnbèi hǎo le.",
+   "it": "Da mangiare, da bere e tutto il resto: ha preparato tutto.",
+   "en": "Food, drinks and the rest, he's got it all ready."
+  }
+ },
+ {
+  "id": "G545",
+  "ref": 545,
+  "label_zh": "视……而定",
+  "title": {
+   "it": "视……而定: dipende da",
+   "en": "视……而定: depends on"
+  },
+  "explanation": {
+   "it": "La decisione dipende dalla situazione (视情况而定).",
+   "en": "The decision depends on the situation (视情况而定)."
+  },
+  "example": {
+   "zh": "出不出发，视天气而定。",
+   "pinyin": "Chū bu chūfā, shì tiānqì ér dìng.",
+   "it": "Se partiamo o no dipende dal tempo.",
+   "en": "Whether we set off depends on the weather."
+  }
+ },
+ {
+  "id": "G546",
+  "ref": 546,
+  "label_zh": "谈何……",
+  "title": {
+   "it": "谈何容易: è facile a dirsi",
+   "en": "谈何容易: easier said than done"
+  },
+  "explanation": {
+   "it": "谈何 + aggettivo: come si può parlare di…? Quasi sempre 谈何容易.",
+   "en": "谈何 + adjective: how can one speak of…? Almost always 谈何容易."
+  },
+  "example": {
+   "zh": "学好一门外语谈何容易。",
+   "pinyin": "Xuéhǎo yì mén wàiyǔ tán hé róngyì.",
+   "it": "Imparare bene una lingua straniera è facile a dirsi.",
+   "en": "Learning a foreign language well is easier said than done."
+  }
+ },
+ {
+  "id": "G547",
+  "ref": 547,
+  "label_zh": "无非/不过/只是……罢了/而已",
+  "title": {
+   "it": "无非……罢了: solo, nient'altro che",
+   "en": "无非……罢了: just, nothing more than"
+  },
+  "explanation": {
+   "it": "Minimizza: non è altro che… (无非是 + X + 罢了 / 而已).",
+   "en": "Plays something down: it's nothing more than… (无非是 + X + 罢了 / 而已)."
+  },
+  "example": {
+   "zh": "他无非是想多赚一点钱罢了。",
+   "pinyin": "Tā wúfēi shì xiǎng duō zhuàn yìdiǎn qián bàle.",
+   "it": "Vuole solo guadagnare un po' di più, tutto qui.",
+   "en": "He just wants to earn a bit more money, that's all."
+  }
+ },
+ {
+  "id": "G548",
+  "ref": 548,
+  "label_zh": "想X之所想，急X之所急",
+  "title": {
+   "it": "想人之所想: mettersi nei panni degli altri",
+   "en": "想人之所想: to put yourself in others' shoes"
+  },
+  "explanation": {
+   "it": "Pensare a ciò che pensano gli altri e preoccuparsi delle loro urgenze (formale, servizi).",
+   "en": "Think what others think and worry about their urgent needs (formal, of services)."
+  },
+  "example": {
+   "zh": "我们要想顾客之所想，急顾客之所急。",
+   "pinyin": "Wǒmen yào xiǎng gùkè zhī suǒ xiǎng, jí gùkè zhī suǒ jí.",
+   "it": "Dobbiamo pensare come i clienti e capire le loro urgenze.",
+   "en": "We must think as our customers think and care about what they need."
+  }
+ },
+ {
+  "id": "G549",
+  "ref": 549,
+  "label_zh": "向……致以……",
+  "title": {
+   "it": "向……致以……: porgere a",
+   "en": "向……致以……: to extend to"
+  },
+  "explanation": {
+   "it": "Formula formale per porgere saluti, auguri o ringraziamenti.",
+   "en": "Formal phrase to extend greetings, wishes or thanks."
+  },
+  "example": {
+   "zh": "我向大家致以最诚挚的感谢。",
+   "pinyin": "Wǒ xiàng dàjiā zhìyǐ zuì chéngzhì de gǎnxiè.",
+   "it": "Porgo a tutti i miei più sinceri ringraziamenti.",
+   "en": "I extend my most sincere thanks to everyone."
+  }
+ },
+ {
+  "id": "G550",
+  "ref": 550,
+  "label_zh": "要X有/没X，要Y有/没Y",
+  "title": {
+   "it": "要X有X，要Y有Y: ha tutto",
+   "en": "要X有X，要Y有Y: has everything"
+  },
+  "explanation": {
+   "it": "Con 有 = ha tutto quello che serve; con 没 = non ha niente di quello che serve.",
+   "en": "With 有 = has everything needed; with 没 = has none of it."
+  },
+  "example": {
+   "zh": "他要钱没有钱，要房子没有房子。",
+   "pinyin": "Tā yào qián méiyǒu qián, yào fángzi méiyǒu fángzi.",
+   "it": "Non ha né soldi né casa.",
+   "en": "He has neither money nor a house."
+  }
+ },
+ {
+  "id": "G551",
+  "ref": 551,
+  "label_zh": "因……而……",
+  "title": {
+   "it": "因……而……: a causa di… allora…",
+   "en": "因……而……: because of… so…"
+  },
+  "explanation": {
+   "it": "Causa ed effetto in una sola frase (stile formale): 因病而缺席.",
+   "en": "Cause and effect in one clause (formal style): 因病而缺席."
+  },
+  "example": {
+   "zh": "比赛因下雨而推迟了。",
+   "pinyin": "Bǐsài yīn xià yǔ ér tuīchí le.",
+   "it": "La partita è stata rinviata per la pioggia.",
+   "en": "The match was postponed because of rain."
+  }
+ },
+ {
+  "id": "G552",
+  "ref": 552,
+  "label_zh": "有何X",
+  "title": {
+   "it": "有何: che… c'è?",
+   "en": "有何: what… is there?"
+  },
+  "explanation": {
+   "it": "Forma scritta di 有什么, spesso retorica: 有何不可 = perché no?",
+   "en": "Written form of 有什么, often rhetorical: 有何不可 = why not?"
+  },
+  "example": {
+   "zh": "你对这个计划有何看法？",
+   "pinyin": "Nǐ duì zhège jìhuà yǒu hé kànfǎ?",
+   "it": "Che cosa pensi di questo piano?",
+   "en": "What is your view of this plan?"
+  }
+ },
+ {
+  "id": "G553",
+  "ref": 553,
+  "label_zh": "有什么+动词+头儿",
+  "title": {
+   "it": "有什么 + verbo + 头儿: che c'è di bello a…?",
+   "en": "有什么 + verb + 头儿: what's the point of…?"
+  },
+  "explanation": {
+   "it": "Domanda retorica: non vale la pena fare qualcosa (有什么看头儿？).",
+   "en": "Rhetorical question: it isn't worth doing (有什么看头儿?)."
+  },
+  "example": {
+   "zh": "这种节目有什么看头？",
+   "pinyin": "Zhè zhǒng jiémù yǒu shénme kàntou?",
+   "it": "Che c'è di bello in un programma così?",
+   "en": "What's worth watching in a show like this?"
+  }
+ },
+ {
+  "id": "G554",
+  "ref": 554,
+  "label_zh": "（在）……之余",
+  "title": {
+   "it": "……之余: oltre a, nel tempo libero da",
+   "en": "……之余: besides, after"
+  },
+  "explanation": {
+   "it": "Dopo o accanto a un'attività principale: 工作之余 = nel tempo libero dal lavoro.",
+   "en": "After or besides a main activity: 工作之余 = outside work."
+  },
+  "example": {
+   "zh": "工作之余，他喜欢画画。",
+   "pinyin": "Gōngzuò zhī yú, tā xǐhuan huà huà.",
+   "it": "Nel tempo libero dal lavoro gli piace dipingere.",
+   "en": "Outside work, he likes painting."
+  }
+ },
+ {
+  "id": "G555",
+  "ref": 555,
+  "label_zh": "值此……之际，……",
+  "title": {
+   "it": "值此……之际: in occasione di",
+   "en": "值此……之际: on the occasion of"
+  },
+  "explanation": {
+   "it": "Formula solenne all'inizio di auguri e discorsi.",
+   "en": "Solemn opening of greetings and speeches."
+  },
+  "example": {
+   "zh": "值此新年之际，祝大家身体健康。",
+   "pinyin": "Zhí cǐ xīnnián zhī jì, zhù dàjiā shēntǐ jiànkāng.",
+   "it": "In occasione del nuovo anno, auguro a tutti buona salute.",
+   "en": "On the occasion of the New Year, I wish you all good health."
+  }
+ },
+ {
+  "id": "G556",
+  "ref": 556,
+  "label_zh": "比较句：A+形容词+于/过+B",
+  "title": {
+   "it": "A + aggettivo + 于 / 过 + B",
+   "en": "A + adjective + 于 / 过 + B"
+  },
+  "explanation": {
+   "it": "Comparativo scritto: 高于 = più alto di, 强过 = più forte di.",
+   "en": "Written comparison: 高于 = higher than, 强过 = stronger than."
+  },
+  "example": {
+   "zh": "今年的收入高于去年。",
+   "pinyin": "Jīnnián de shōurù gāo yú qùnián.",
+   "it": "Le entrate di quest'anno sono più alte dell'anno scorso.",
+   "en": "This year's income is higher than last year's."
+  }
+ },
+ {
+  "id": "G557",
+  "ref": 557,
+  "label_zh": "一来……，二来……，三来……",
+  "title": {
+   "it": "一来……二来……: primo… secondo…",
+   "en": "一来……二来……: firstly… secondly…"
+  },
+  "explanation": {
+   "it": "Elenca le ragioni una dopo l'altra.",
+   "en": "Lists reasons one after another."
+  },
+  "example": {
+   "zh": "我不去，一来太远，二来太贵。",
+   "pinyin": "Wǒ bú qù, yī lái tài yuǎn, èr lái tài guì.",
+   "it": "Non ci vado: primo è troppo lontano, secondo è troppo caro.",
+   "en": "I'm not going: firstly it's too far, secondly it's too expensive."
+  }
+ },
+ {
+  "id": "G558",
+  "ref": 558,
+  "label_zh": "一则……，二则……，三则……",
+  "title": {
+   "it": "一则……二则……: in primo luogo…",
+   "en": "一则……二则……: in the first place…"
+  },
+  "explanation": {
+   "it": "Come 一来……二来……, ma più formale.",
+   "en": "Like 一来……二来……, but more formal."
+  },
+  "example": {
+   "zh": "运动一则可以锻炼身体，二则可以放松心情。",
+   "pinyin": "Yùndòng yī zé kěyǐ duànliàn shēntǐ, èr zé kěyǐ fàngsōng xīnqíng.",
+   "it": "Lo sport in primo luogo allena il corpo, in secondo luogo rilassa.",
+   "en": "Exercise firstly keeps you fit and secondly helps you relax."
+  }
+ },
+ {
+  "id": "G559",
+  "ref": 559,
+  "label_zh": "所谓……，就是……",
+  "title": {
+   "it": "所谓……就是……: il cosiddetto… è…",
+   "en": "所谓……就是……: what is called… is…"
+  },
+  "explanation": {
+   "it": "Definisce o spiega un termine.",
+   "en": "Defines or explains a term."
+  },
+  "example": {
+   "zh": "所谓朋友，就是在你困难时帮你的人。",
+   "pinyin": "Suǒwèi péngyou, jiù shì zài nǐ kùnnan shí bāng nǐ de rén.",
+   "it": "Un amico è chi ti aiuta quando sei in difficoltà.",
+   "en": "A friend is someone who helps you when you're in trouble."
+  }
+ },
+ {
+  "id": "G560",
+  "ref": 560,
+  "label_zh": "或……，或……",
+  "title": {
+   "it": "或……或……: o… o…",
+   "en": "或……或……: either… or…"
+  },
+  "explanation": {
+   "it": "Alternative o casi diversi (scritto).",
+   "en": "Alternatives or different cases (written)."
+  },
+  "example": {
+   "zh": "周末大家或看书，或运动。",
+   "pinyin": "Zhōumò dàjiā huò kàn shū, huò yùndòng.",
+   "it": "Nel fine settimana c'è chi legge e chi fa sport.",
+   "en": "At weekends people either read or do sport."
+  }
+ },
+ {
+  "id": "G561",
+  "ref": 561,
+  "label_zh": "宁可/宁愿……，也不……",
+  "title": {
+   "it": "宁可……也不……: piuttosto… che…",
+   "en": "宁可……也不……: would rather… than…"
+  },
+  "explanation": {
+   "it": "Scegliere un male minore per non fare qualcosa di peggio.",
+   "en": "Choose the lesser evil rather than do something worse."
+  },
+  "example": {
+   "zh": "我宁可走路，也不坐他的车。",
+   "pinyin": "Wǒ nìngkě zǒulù, yě bú zuò tā de chē.",
+   "it": "Piuttosto vado a piedi che prendere la sua macchina.",
+   "en": "I'd rather walk than ride in his car."
+  }
+ },
+ {
+  "id": "G562",
+  "ref": 562,
+  "label_zh": "与其……，宁愿/宁可……",
+  "title": {
+   "it": "与其……宁可……: invece di… meglio…",
+   "en": "与其……宁可……: rather than… better…"
+  },
+  "explanation": {
+   "it": "Confronta due scelte e preferisce la seconda.",
+   "en": "Compares two choices and prefers the second."
+  },
+  "example": {
+   "zh": "与其在家等，我宁可自己去找。",
+   "pinyin": "Yǔqí zài jiā děng, wǒ nìngkě zìjǐ qù zhǎo.",
+   "it": "Invece di aspettare a casa, preferisco andare a cercare da solo.",
+   "en": "Rather than wait at home, I'd rather go and look myself."
+  }
+ },
+ {
+  "id": "G563",
+  "ref": 563,
+  "label_zh": "X（倒）是X（了），……",
+  "title": {
+   "it": "X是X，……: sì, ma…",
+   "en": "X是X，……: it is, but…"
+  },
+  "explanation": {
+   "it": "Ammette un fatto e introduce una riserva (好是好，就是太贵).",
+   "en": "Grants a fact and adds a reservation (好是好，就是太贵)."
+  },
+  "example": {
+   "zh": "这件衣服好看倒是好看，就是太贵了。",
+   "pinyin": "Zhè jiàn yīfu hǎokàn dào shì hǎokàn, jiù shì tài guì le.",
+   "it": "Questo vestito è bello, sì, ma è troppo caro.",
+   "en": "This dress is pretty all right, but it's too expensive."
+  }
+ },
+ {
+  "id": "G564",
+  "ref": 564,
+  "label_zh": "别看……，……",
+  "title": {
+   "it": "别看……: nonostante",
+   "en": "别看……: despite"
+  },
+  "explanation": {
+   "it": "Non farti ingannare dall'apparenza: la realtà è diversa.",
+   "en": "Don't be fooled by appearances: the reality is different."
+  },
+  "example": {
+   "zh": "别看他年纪小，懂得可不少。",
+   "pinyin": "Biékàn tā niánjì xiǎo, dǒng de kě bù shǎo.",
+   "it": "Anche se è piccolo, ne sa parecchio.",
+   "en": "He may be young, but he knows a lot."
+  }
+ },
+ {
+  "id": "G565",
+  "ref": 565,
+  "label_zh": "虽说……，但/可……",
+  "title": {
+   "it": "虽说……但……: anche se",
+   "en": "虽说……但……: although"
+  },
+  "explanation": {
+   "it": "Come 虽然, più parlato.",
+   "en": "Like 虽然, more colloquial."
+  },
+  "example": {
+   "zh": "虽说天气不好，可大家都来了。",
+   "pinyin": "Suīshuō tiānqì bù hǎo, kě dàjiā dōu lái le.",
+   "it": "Anche se il tempo era brutto, sono venuti tutti.",
+   "en": "Although the weather was bad, everyone came."
+  }
+ },
+ {
+  "id": "G566",
+  "ref": 566,
+  "label_zh": "无论……与否，都……",
+  "title": {
+   "it": "无论……与否: che… o no",
+   "en": "无论……与否: whether or not"
+  },
+  "explanation": {
+   "it": "Il risultato non cambia in nessun caso (scritto).",
+   "en": "The result is the same either way (written)."
+  },
+  "example": {
+   "zh": "无论成功与否，我们都要努力。",
+   "pinyin": "Wúlùn chénggōng yǔ fǒu, wǒmen dōu yào nǔlì.",
+   "it": "Che si riesca o no, dobbiamo impegnarci.",
+   "en": "Whether we succeed or not, we must try hard."
+  }
+ },
+ {
+  "id": "G567",
+  "ref": 567,
+  "label_zh": "凡……（者），均（可）……",
+  "title": {
+   "it": "凡……均……: chiunque… può…",
+   "en": "凡……均……: all who… may…"
+  },
+  "explanation": {
+   "it": "Regola generale per tutti quelli che rientrano in un caso (avvisi).",
+   "en": "A general rule for everyone in a category (notices)."
+  },
+  "example": {
+   "zh": "凡年满十八岁者，均可报名。",
+   "pinyin": "Fán nián mǎn shíbā suì zhě, jūn kě bàomíng.",
+   "it": "Chiunque abbia compiuto diciotto anni può iscriversi.",
+   "en": "Anyone aged eighteen or over may sign up."
+  }
+ },
+ {
+  "id": "G568",
+  "ref": 568,
+  "label_zh": "假若/假使……，……",
+  "title": {
+   "it": "假若 / 假使: se",
+   "en": "假若 / 假使: if"
+  },
+  "explanation": {
+   "it": "Ipotesi, in stile scritto.",
+   "en": "A supposition, in written style."
+  },
+  "example": {
+   "zh": "假使明天下雨，我们就不去了。",
+   "pinyin": "Jiǎshǐ míngtiān xià yǔ, wǒmen jiù bú qù le.",
+   "it": "Se domani piove, non andiamo.",
+   "en": "If it rains tomorrow, we won't go."
+  }
+ },
+ {
+  "id": "G569",
+  "ref": 569,
+  "label_zh": "幸亏/幸好……，不然/否则……",
+  "title": {
+   "it": "幸亏……不然……: per fortuna… altrimenti…",
+   "en": "幸亏……不然……: luckily… otherwise…"
+  },
+  "explanation": {
+   "it": "Una circostanza fortunata ha evitato un risultato negativo.",
+   "en": "A lucky circumstance avoided a bad result."
+  },
+  "example": {
+   "zh": "幸亏你提醒我，不然我就忘了。",
+   "pinyin": "Xìngkuī nǐ tíxǐng wǒ, bùrán wǒ jiù wàng le.",
+   "it": "Per fortuna me l'hai ricordato, altrimenti me ne sarei dimenticato.",
+   "en": "Luckily you reminded me, otherwise I'd have forgotten."
+  }
+ },
+ {
+  "id": "G570",
+  "ref": 570,
+  "label_zh": "纵然/纵使……，也……",
+  "title": {
+   "it": "纵然……也……: anche se",
+   "en": "纵然……也……: even if"
+  },
+  "explanation": {
+   "it": "Concessiva forte e formale, come 即使.",
+   "en": "A strong, formal concession, like 即使."
+  },
+  "example": {
+   "zh": "纵然困难再多，我们也不放弃。",
+   "pinyin": "Zòngrán kùnnan zài duō, wǒmen yě bú fàngqì.",
+   "it": "Per quante difficoltà ci siano, non ci arrendiamo.",
+   "en": "However many difficulties there are, we won't give up."
+  }
+ },
+ {
+  "id": "G571",
+  "ref": 571,
+  "label_zh": "（因）……，故……",
+  "title": {
+   "it": "因……故……: poiché… perciò…",
+   "en": "因……故……: as… therefore…"
+  },
+  "explanation": {
+   "it": "Causa e conseguenza in stile scritto e formale.",
+   "en": "Cause and result in written, formal style."
+  },
+  "example": {
+   "zh": "因天气原因，故航班取消。",
+   "pinyin": "Yīn tiānqì yuányīn, gù hángbān qǔxiāo.",
+   "it": "Per motivi meteorologici, il volo è cancellato.",
+   "en": "Owing to the weather, the flight is cancelled."
+  }
+ },
+ {
+  "id": "G572",
+  "ref": 572,
+  "label_zh": "……，以至（于）……",
+  "title": {
+   "it": "以至于: al punto che",
+   "en": "以至于: so much so that"
+  },
+  "explanation": {
+   "it": "Introduce una conseguenza estrema.",
+   "en": "Introduces an extreme consequence."
+  },
+  "example": {
+   "zh": "他太紧张了，以至于手都在发抖。",
+   "pinyin": "Tā tài jǐnzhāng le, yǐzhìyú shǒu dōu zài fādǒu.",
+   "it": "Era così agitato che gli tremavano persino le mani.",
+   "en": "He was so nervous that even his hands were shaking."
+  }
+ },
+ {
+  "id": "G573",
+  "ref": 573,
+  "label_zh": "别说……，都/也……",
+  "title": {
+   "it": "别说……也……: per non parlare di",
+   "en": "别说……也……: let alone"
+  },
+  "explanation": {
+   "it": "Se nemmeno il caso più facile riesce, figuriamoci gli altri.",
+   "en": "If even the easier case fails, never mind the others."
+  },
+  "example": {
+   "zh": "别说跑步了，我现在走路都累。",
+   "pinyin": "Biéshuō pǎobù le, wǒ xiànzài zǒulù dōu lèi.",
+   "it": "Altro che correre: adesso mi stanco anche a camminare.",
+   "en": "Never mind running, I get tired just walking now."
+  }
+ },
+ {
+  "id": "G574",
+  "ref": 574,
+  "label_zh": "……不说，还……",
+  "title": {
+   "it": "……不说，还……: non solo… ma anche",
+   "en": "……不说，还……: not only… but also"
+  },
+  "explanation": {
+   "it": "Aggiunge un secondo fatto, di solito più grave.",
+   "en": "Adds a second, usually worse, fact."
+  },
+  "example": {
+   "zh": "他迟到不说，还忘了带书。",
+   "pinyin": "Tā chídào bù shuō, hái wàng le dài shū.",
+   "it": "Non solo è arrivato tardi, ha anche dimenticato il libro.",
+   "en": "Not only was he late, he also forgot his book."
+  }
+ },
+ {
+  "id": "G575",
+  "ref": 575,
+  "label_zh": "连……都……，更不用说……了",
+  "title": {
+   "it": "连……都……更不用说: persino… figuriamoci",
+   "en": "连……都……更不用说: even… let alone"
+  },
+  "explanation": {
+   "it": "Se persino X, a maggior ragione Y.",
+   "en": "If even X, then all the more Y."
+  },
+  "example": {
+   "zh": "他连汉字都不认识，更不用说写文章了。",
+   "pinyin": "Tā lián Hànzì dōu bú rènshi, gèng búyòng shuō xiě wénzhāng le.",
+   "it": "Non sa nemmeno leggere i caratteri, figuriamoci scrivere un articolo.",
+   "en": "He can't even read characters, let alone write an essay."
+  }
+ },
+ {
+  "id": "G576",
+  "ref": 576,
+  "label_zh": "……尚且……，（更）何况……",
+  "title": {
+   "it": "尚且……何况……: persino… tanto più",
+   "en": "尚且……何况……: even… let alone"
+  },
+  "explanation": {
+   "it": "Versione scritta di 连……都……更不用说.",
+   "en": "Written version of 连……都……更不用说."
+  },
+  "example": {
+   "zh": "大人尚且做不到，何况孩子呢？",
+   "pinyin": "Dàren shàngqiě zuò bu dào, hékuàng háizi ne?",
+   "it": "Se non ci riescono nemmeno gli adulti, figuriamoci i bambini.",
+   "en": "Even adults can't do it, let alone children."
+  }
+ },
+ {
+  "id": "G577",
+  "ref": 577,
+  "label_zh": "……，更不用说……了",
+  "title": {
+   "it": "更不用说: per non parlare di",
+   "en": "更不用说: not to mention"
+  },
+  "explanation": {
+   "it": "Aggiunge un caso ancora più ovvio.",
+   "en": "Adds an even more obvious case."
+  },
+  "example": {
+   "zh": "这道题老师都不会，更不用说我们了。",
+   "pinyin": "Zhè dào tí lǎoshī dōu bú huì, gèng búyòng shuō wǒmen le.",
+   "it": "Questo esercizio non lo sa fare nemmeno l'insegnante, figuriamoci noi.",
+   "en": "Even the teacher can't do this question, let alone us."
+  }
+ },
+ {
+  "id": "G578",
+  "ref": 578,
+  "label_zh": "为（了）……起见，……",
+  "title": {
+   "it": "为了……起见: per ragioni di",
+   "en": "为了……起见: for the sake of"
+  },
+  "explanation": {
+   "it": "Indica lo scopo, spesso sicurezza o prudenza (为了安全起见).",
+   "en": "Gives the purpose, often safety or caution (为了安全起见)."
+  },
+  "example": {
+   "zh": "为了安全起见，请系好安全带。",
+   "pinyin": "Wèile ānquán qǐjiàn, qǐng jìhǎo ānquándài.",
+   "it": "Per sicurezza, allacciate le cinture.",
+   "en": "For safety's sake, please fasten your seat belts."
+  }
+ },
+ {
+  "id": "G579",
+  "ref": 579,
+  "label_zh": "……，以……",
+  "title": {
+   "it": "……以……: per, al fine di",
+   "en": "……以……: in order to"
+  },
+  "explanation": {
+   "it": "以 + verbo indica lo scopo della prima azione (scritto).",
+   "en": "以 + verb gives the purpose of the first action (written)."
+  },
+  "example": {
+   "zh": "大家要节约用水，以保护环境。",
+   "pinyin": "Dàjiā yào jiéyuē yòng shuǐ, yǐ bǎohù huánjìng.",
+   "it": "Tutti devono risparmiare acqua per proteggere l'ambiente.",
+   "en": "Everyone should save water to protect the environment."
+  }
+ },
+ {
+  "id": "G580",
+  "ref": 580,
+  "label_zh": "非得……才……",
+  "title": {
+   "it": "非得……才……: solo se",
+   "en": "非得……才……: only if"
+  },
+  "explanation": {
+   "it": "Condizione indispensabile per un risultato.",
+   "en": "An essential condition for a result."
+  },
+  "example": {
+   "zh": "这件事非得你去才行。",
+   "pinyin": "Zhè jiàn shì fēiděi nǐ qù cái xíng.",
+   "it": "Per questa faccenda devi andare per forza tu.",
+   "en": "Only you going will do for this."
+  }
+ },
+ {
+  "id": "G581",
+  "ref": 581,
+  "label_zh": "任……也……",
+  "title": {
+   "it": "任……也……: per quanto",
+   "en": "任……也……: no matter how"
+  },
+  "explanation": {
+   "it": "Qualunque cosa accada, il risultato resta (任你怎么说，他也不听).",
+   "en": "Whatever happens, the result stays (任你怎么说，他也不听)."
+  },
+  "example": {
+   "zh": "任你怎么劝，他也不听。",
+   "pinyin": "Rèn nǐ zěnme quàn, tā yě bù tīng.",
+   "it": "Per quanto tu insista, lui non ascolta.",
+   "en": "No matter how you try to persuade him, he won't listen."
+  }
+ },
+ {
+  "id": "G582",
+  "ref": 582,
+  "label_zh": "多重复句：多重并列复句",
+  "title": {
+   "it": "Periodi complessi: coordinazione",
+   "en": "Multiple clauses: coordination"
+  },
+  "explanation": {
+   "it": "Più frasi coordinate a vari livelli, legate da 既……又……, 一方面……另一方面…… ecc.",
+   "en": "Several clauses coordinated at different levels, joined by 既……又……, 一方面……另一方面…… etc."
+  },
+  "example": {
+   "zh": "他既会唱歌，又会跳舞，而且还会画画。",
+   "pinyin": "Tā jì huì chàng gē, yòu huì tiàowǔ, érqiě hái huì huà huà.",
+   "it": "Sa cantare, sa ballare e sa anche dipingere.",
+   "en": "He can sing and dance, and he can paint as well."
+  }
+ },
+ {
+  "id": "G583",
+  "ref": 583,
+  "label_zh": "多重复句：多重转折复句",
+  "title": {
+   "it": "Periodi complessi: avversative",
+   "en": "Multiple clauses: contrast"
+  },
+  "explanation": {
+   "it": "Un contrasto dentro un altro periodo, con 虽然……但是…… e altri legami.",
+   "en": "A contrast inside a larger sentence, with 虽然……但是…… and other links."
+  },
+  "example": {
+   "zh": "虽然他很努力，但是因为方法不对，所以成绩不好。",
+   "pinyin": "Suīrán tā hěn nǔlì, dànshì yīnwèi fāngfǎ bú duì, suǒyǐ chéngjì bù hǎo.",
+   "it": "Anche se si impegna molto, i suoi voti non sono buoni perché il metodo è sbagliato.",
+   "en": "Although he works hard, his grades are poor because his method is wrong."
+  }
+ },
+ {
+  "id": "G584",
+  "ref": 584,
+  "label_zh": "多重复句：多重假设复句",
+  "title": {
+   "it": "Periodi complessi: ipotetiche",
+   "en": "Multiple clauses: conditions"
+  },
+  "explanation": {
+   "it": "Un'ipotesi che contiene altre relazioni (如果……就……, 而且……).",
+   "en": "A condition that contains other relations (如果……就……, 而且……)."
+  },
+  "example": {
+   "zh": "如果明天不下雨，而且你有空，我们就去爬山。",
+   "pinyin": "Rúguǒ míngtiān bú xià yǔ, érqiě nǐ yǒu kòng, wǒmen jiù qù pá shān.",
+   "it": "Se domani non piove e tu sei libero, andiamo in montagna.",
+   "en": "If it doesn't rain tomorrow and you're free, we'll go hiking."
+  }
+ },
+ {
+  "id": "G585",
+  "ref": 585,
+  "label_zh": "多重复句：多重因果复句",
+  "title": {
+   "it": "Periodi complessi: causali",
+   "en": "Multiple clauses: cause and effect"
+  },
+  "explanation": {
+   "it": "Una catena di cause ed effetti in un solo periodo.",
+   "en": "A chain of causes and effects in one sentence."
+  },
+  "example": {
+   "zh": "因为下大雪，路上车很多，所以他迟到了。",
+   "pinyin": "Yīnwèi xià dà xuě, lù shang chē hěn duō, suǒyǐ tā chídào le.",
+   "it": "Siccome nevicava forte e c'era molto traffico, è arrivato in ritardo.",
+   "en": "Because it snowed heavily and there was a lot of traffic, he was late."
+  }
+ },
+ {
+  "id": "G586",
+  "ref": 586,
+  "label_zh": "多重复句：多重递进复句",
+  "title": {
+   "it": "Periodi complessi: progressive",
+   "en": "Multiple clauses: progression"
+  },
+  "explanation": {
+   "it": "Più gradi di «non solo… ma anche…» in un periodo.",
+   "en": "Several steps of 'not only… but also…' in one sentence."
+  },
+  "example": {
+   "zh": "他不但会说汉语，而且会写汉字，甚至还会写诗。",
+   "pinyin": "Tā búdàn huì shuō Hànyǔ, érqiě huì xiě Hànzì, shènzhì hái huì xiě shī.",
+   "it": "Non solo parla cinese, sa anche scrivere i caratteri e persino comporre poesie.",
+   "en": "He not only speaks Chinese but writes characters, and even poems."
+  }
+ },
+ {
+  "id": "G587",
+  "ref": 587,
+  "label_zh": "语段：时间顺序",
+  "title": {
+   "it": "Testo: ordine cronologico",
+   "en": "Text: time order"
+  },
+  "explanation": {
+   "it": "Le frasi seguono l'ordine dei fatti, con 先, 然后, 接着, 最后.",
+   "en": "Sentences follow the order of events, with 先, 然后, 接着, 最后."
+  },
+  "example": {
+   "zh": "他先洗了脸，然后吃了早饭，最后出门上班。",
+   "pinyin": "Tā xiān xǐ le liǎn, ránhòu chī le zǎofàn, zuìhòu chūmén shàngbān.",
+   "it": "Prima si è lavato la faccia, poi ha fatto colazione e infine è uscito per andare al lavoro.",
+   "en": "First he washed his face, then had breakfast, and finally left for work."
+  }
+ },
+ {
+  "id": "G588",
+  "ref": 588,
+  "label_zh": "语段：空间顺序",
+  "title": {
+   "it": "Testo: ordine spaziale",
+   "en": "Text: space order"
+  },
+  "explanation": {
+   "it": "La descrizione segue lo spazio: da fuori a dentro, da sinistra a destra.",
+   "en": "The description follows space: from outside in, from left to right."
+  },
+  "example": {
+   "zh": "进门是客厅，左边是厨房，右边是卧室。",
+   "pinyin": "Jìn mén shì kètīng, zuǒbian shì chúfáng, yòubian shì wòshì.",
+   "it": "Entrando c'è il soggiorno, a sinistra la cucina e a destra la camera.",
+   "en": "Through the door is the living room, the kitchen on the left and the bedroom on the right."
+  }
+ },
+ {
+  "id": "G589",
+  "ref": 589,
+  "label_zh": "语段：逻辑顺序",
+  "title": {
+   "it": "Testo: ordine logico",
+   "en": "Text: logical order"
+  },
+  "explanation": {
+   "it": "Le frasi seguono un ragionamento: causa, effetto, conclusione.",
+   "en": "Sentences follow a line of reasoning: cause, effect, conclusion."
+  },
+  "example": {
+   "zh": "首先，我们要找到原因；其次，要想出办法。",
+   "pinyin": "Shǒuxiān, wǒmen yào zhǎodào yuányīn; qícì, yào xiǎng chū bànfǎ.",
+   "it": "Innanzitutto dobbiamo trovare la causa; poi trovare una soluzione.",
+   "en": "First we must find the cause; next we must think of a solution."
+  }
+ },
+ {
+  "id": "G590",
+  "ref": 590,
+  "label_zh": "语段：话题延伸",
+  "title": {
+   "it": "Testo: sviluppare l'argomento",
+   "en": "Text: extending the topic"
+  },
+  "explanation": {
+   "it": "Si parte da un argomento e lo si allarga, con 不仅如此, 此外, 而且.",
+   "en": "Start from a topic and widen it, with 不仅如此, 此外, 而且."
+  },
+  "example": {
+   "zh": "这家店的菜很好吃。此外，价格也很便宜。",
+   "pinyin": "Zhè jiā diàn de cài hěn hǎochī. Cǐwài, jiàgé yě hěn piányi.",
+   "it": "In questo locale si mangia bene. Inoltre i prezzi sono bassi.",
+   "en": "The food in this restaurant is good. Besides, it's cheap."
+  }
+ },
+ {
+  "id": "G591",
+  "ref": 591,
+  "label_zh": "语段：话题转换",
+  "title": {
+   "it": "Testo: cambiare argomento",
+   "en": "Text: changing the topic"
+  },
+  "explanation": {
+   "it": "Si passa a un altro argomento con 对了, 另外, 至于.",
+   "en": "Move to another topic with 对了, 另外, 至于."
+  },
+  "example": {
+   "zh": "工作的事就这样吧。对了，你周末有空吗？",
+   "pinyin": "Gōngzuò de shì jiù zhèyàng ba. Duì le, nǐ zhōumò yǒu kòng ma?",
+   "it": "Per il lavoro va bene così. A proposito, sei libero nel fine settimana?",
+   "en": "That's it for work. By the way, are you free at the weekend?"
+  }
+ },
+ {
+  "id": "G592",
+  "ref": 592,
+  "label_zh": "语段：承前省略",
+  "title": {
+   "it": "Testo: omissione di ciò che precede",
+   "en": "Text: leaving out what came before"
+  },
+  "explanation": {
+   "it": "Il soggetto già nominato non si ripete nelle frasi successive.",
+   "en": "A subject already mentioned is not repeated in the following clauses."
+  },
+  "example": {
+   "zh": "妈妈回到家，放下包，就去做饭了。",
+   "pinyin": "Māma huídào jiā, fàngxià bāo, jiù qù zuò fàn le.",
+   "it": "La mamma è tornata a casa, ha posato la borsa ed è andata a cucinare.",
+   "en": "Mum got home, put down her bag and went to cook."
+  }
+ },
+ {
+  "id": "G593",
+  "ref": 593,
+  "label_zh": "语段：蒙后省略",
+  "title": {
+   "it": "Testo: omissione anticipata",
+   "en": "Text: leaving out what comes later"
+  },
+  "explanation": {
+   "it": "Il soggetto è omesso nella prima frase e compare solo dopo.",
+   "en": "The subject is left out of the first clause and appears only later."
+  },
+  "example": {
+   "zh": "听到这个好消息，大家都很高兴。",
+   "pinyin": "Tīngdào zhège hǎo xiāoxi, dàjiā dōu hěn gāoxìng.",
+   "it": "Sentita la bella notizia, tutti erano felici.",
+   "en": "Hearing the good news, everyone was very happy."
+  }
+ }
+]

@@ -1,0 +1,260 @@
+# HSK 2 written dialogues, one per unit. Built by tools/build_dialogues.py into app/data/dialogues.js.
+# A = the partner, B = the learner (types the line), B+ = another accepted answer for the B line above.
+
+dialogue: d2-01 | u12 | Presentazioni | Introductions
+scene: A una festa un signore ti chiede di te. | At a party a gentleman asks about you.
+A: 您好！请问您姓什么？ | Buonasera! Qual è il suo cognome? | Good evening! What's your surname?
+B: 我姓高。 | Di cognome faccio Gao. | My surname is Gao.
+A: 高先生，这位是我的妻子。 | Signor Gao, questa è mia moglie. | Mr Gao, this is my wife.
+B: 您好！认识您很高兴。 | Buonasera! Piacere di conoscerla. | Good evening! Nice to meet you.
+B+: 认识您很高兴。
+B+: 认识你很高兴。
+A: 你可以介绍一下自己吗？ | Può presentarsi? | Could you introduce yourself?
+B: 我是学生，我很喜欢汉语。 | Sono uno studente e mi piace molto il cinese. | I'm a student and I really like Chinese.
+B+: 我是学生，我喜欢汉语。
+B+: 我是学生。
+A: 你的个子真高！ | Sei proprio alto! | You're really tall!
+B: 我爸爸的个子也很高。 | Anche mio padre è alto. | My dad is tall too.
+B+: 我爸爸也很高。
+A: 这个小孩儿是你的孩子吗？ | Questo bambino è tuo figlio? | Is this little boy your child?
+B: 不是，他是我朋友的孩子。 | No, è il figlio di un mio amico. | No, he's my friend's child.
+B+: 他是我朋友的孩子。
+B+: 不是。
+A: 他的眼睛很大，很爱笑。 | Ha gli occhi grandi e ride sempre. | He has big eyes and he loves to laugh.
+B: 对，他从小很爱笑。 | Sì, fin da piccolo ride molto. | Yes, he's always loved laughing.
+B+: 他很爱笑。
+
+dialogue: d2-02 | u13 | Dov'è la libreria? | Where is the bookshop?
+scene: Chiedi la strada a un passante. | You ask a passer-by for directions.
+B: 请问，书店在哪儿？ | Scusi, dov'è la libreria? | Excuse me, where is the bookshop?
+B+: 书店在哪儿？
+B+: 请问，书店在哪里？
+B+: 书店在哪里？
+A: 书店离这儿不远。 | La libreria non è lontana da qui. | The bookshop isn't far from here.
+B: 怎么走？ | Come ci arrivo? | How do I get there?
+B+: 我怎么走？
+A: 你从这儿往前走，书店在左边。 | Vada dritto da qui, la libreria è sulla sinistra. | Go straight on from here, the bookshop is on the left.
+B: 在左边，对吗？ | Sulla sinistra, giusto? | On the left, right?
+B+: 在左边吗？
+A: 对，在一个大楼的旁边。 | Sì, accanto a un grande palazzo. | Yes, next to a big building.
+B: 走路远不远？ | È lontano a piedi? | Is it far on foot?
+B+: 远不远？
+B+: 走路远吗？
+B+: 远吗？
+A: 不远，走路十分钟。 | No, dieci minuti a piedi. | No, ten minutes' walk.
+B: 谢谢您！ | Grazie! | Thank you!
+B+: 谢谢！
+B+: 谢谢你！
+A: 不客气！ | Prego! | You're welcome!
+
+dialogue: d2-03 | u14 | Un viaggio in Cina | A trip to China
+scene: Un amico ti chiede del tuo prossimo viaggio. | A friend asks about your next trip.
+A: 你明年想去哪儿旅游？ | Dove vuoi andare in viaggio l'anno prossimo? | Where do you want to travel next year?
+B: 我想去中国旅游。 | Voglio andare in Cina. | I want to go to China.
+B+: 我想去中国。
+B+: 去中国。
+A: 机票买了吗？ | Hai comprato il biglietto aereo? | Have you bought the plane ticket?
+B: 买了，机票不便宜。 | Sì, non è economico. | Yes, it wasn't cheap.
+B+: 买了。
+A: 你一个人去吗？ | Ci vai da solo? | Are you going alone?
+B: 不，我和朋友一起去。 | No, vado con un amico. | No, I'm going with a friend.
+B+: 我和朋友一起去。
+B+: 和朋友一起去。
+A: 你们住在哪儿？ | Dove alloggerete? | Where will you stay?
+B: 我们住在酒店。 | In albergo. | In a hotel.
+B+: 住在酒店。
+B+: 酒店。
+A: 从机场怎么去酒店？ | Come andrete dall'aeroporto all'albergo? | How will you get from the airport to the hotel?
+B: 我们坐地铁去。 | Prendiamo la metropolitana. | We'll take the underground.
+B+: 坐地铁。
+B+: 我们打车去。
+B+: 打车。
+A: 太好了！ | Ottimo! | Great!
+
+dialogue: d2-04 | u15 | Un ospite a casa | A guest at home
+scene: Un'amica viene a trovarti. | A friend comes to visit you.
+A: 有人在家吗？ | C'è qualcuno in casa? | Is anyone home?
+B: 在，请进来！ | Sì, entra pure! | Yes, come in!
+B+: 请进来！
+B+: 请进！
+A: 我给你拿了一些水果。 | Ti ho portato un po' di frutta. | I've brought you some fruit.
+B: 谢谢！你坐下来吧。 | Grazie! Siediti. | Thanks! Sit down.
+B+: 你坐下来吧。
+B+: 请坐。
+A: 你爸爸妈妈在家吗？ | I tuoi genitori sono in casa? | Are your parents home?
+B: 他们出去了，晚上回来。 | Sono usciti, tornano stasera. | They went out, they'll be back tonight.
+B+: 他们出去了。
+A: 我们出去走走吧？ | Usciamo a fare due passi? | Shall we go out for a walk?
+B: 好，我们一起出门吧。 | Va bene, usciamo insieme. | OK, let's go out together.
+B+: 好，我们出去吧。
+B+: 好。
+A: 外面有点儿冷。 | Fuori fa un po' freddo. | It's a bit cold outside.
+B: 我上去拿衣服。 | Salgo a prendere un vestito. | I'll go up and get a jacket.
+B+: 我去拿衣服。
+
+dialogue: d2-05 | u16 | Il compleanno | The birthday
+scene: È il compleanno di un tuo amico. | It's a friend's birthday.
+B: 生日快乐！ | Buon compleanno! | Happy birthday!
+A: 谢谢！你来了，我们快要开始了。 | Grazie! Sei arrivato, stiamo per cominciare. | Thanks! You're here, we're about to start.
+B: 对不起，路上车很多。 | Scusa, c'era molto traffico. | Sorry, there was a lot of traffic.
+B+: 对不起。
+A: 没关系。你每年都来，我很高兴。 | Non fa niente. Vieni ogni anno, sono contento. | No problem. You come every year, I'm happy.
+B: 我希望你每天都快乐！ | Spero che tu sia felice ogni giorno! | I hope you're happy every day!
+B+: 希望你每天都快乐！
+A: 谢谢！你明天有什么事情？ | Grazie! Domani cosa devi fare? | Thanks! What do you have on tomorrow?
+B: 明天我要工作。 | Domani devo lavorare. | I have to work tomorrow.
+B+: 我明天要工作。
+B+: 我要工作。
+A: 你经常工作到晚上吗？ | Lavori spesso fino a sera? | Do you often work into the evening?
+B: 有时工作到晚上十点。 | A volte lavoro fino alle dieci di sera. | Sometimes until ten in the evening.
+B+: 有时。
+A: 那你吃完饭回家休息吧。 | Allora dopo cena torna a casa a riposare. | Then go home and rest after dinner.
+B: 好，谢谢你！ | Va bene, grazie! | OK, thank you!
+B+: 谢谢你！
+B+: 好。
+
+dialogue: d2-06 | u17 | Gli hobby | Hobbies
+scene: Un nuovo collega ti chiede dei tuoi hobby. | A new colleague asks about your hobbies.
+A: 你有什么爱好？ | Che hobby hai? | What are your hobbies?
+B: 我喜欢运动。 | Mi piace lo sport. | I like sport.
+B+: 我的爱好是运动。
+B+: 运动。
+A: 你喜欢什么运动？ | Che sport ti piace? | What sport do you like?
+B: 我喜欢踢足球和游泳。 | Mi piace giocare a calcio e nuotare. | I like playing football and swimming.
+B+: 踢足球和游泳。
+B+: 我喜欢踢足球。
+B+: 我喜欢游泳。
+A: 你游泳游得怎么样？ | Come nuoti? | How well do you swim?
+B: 我游得很好。 | Nuoto molto bene. | I swim very well.
+B+: 游得很好。
+A: 我不会游泳，你可以帮我吗？ | Io non so nuotare, mi puoi aiutare? | I can't swim, can you help me?
+B: 可以，我们星期六一起去游泳吧。 | Certo, andiamo a nuotare insieme sabato. | Sure, let's go swimming together on Saturday.
+B+: 我们一起去游泳吧。
+B+: 可以。
+A: 太好了！你还会打篮球吗？ | Ottimo! Sai anche giocare a basket? | Great! Can you play basketball too?
+B: 会一点儿，我打得不好。 | Un po', non gioco bene. | A bit, I don't play well.
+B+: 我打得不好。
+B+: 会一点儿。
+
+dialogue: d2-07 | u18 | Al centro commerciale | At the shopping mall
+scene: Sei in un centro commerciale con un'amica. | You're at a shopping mall with a friend.
+A: 你看，这条裤子怎么样？ | Guarda, che ne dici di questi pantaloni? | Look, what do you think of these trousers?
+B: 不错，有点儿长。 | Carini, un po' lunghi. | Not bad, a bit long.
+B+: 有点儿长。
+A: 你喜欢什么颜色？ | Che colore ti piace? | What colour do you like?
+B: 我最喜欢黑色。 | Il nero è il mio colore preferito. | Black is my favourite.
+B+: 我喜欢黑色。
+B+: 黑色。
+A: 这条黑色的比那条红色的便宜。 | Questi neri costano meno di quelli rossi. | These black ones are cheaper than the red ones.
+B: 黑色的多少钱？ | Quanto costano quelli neri? | How much are the black ones?
+B+: 多少钱？
+A: 两百块。我们再去看看手表吧。 | Duecento yuan. Andiamo anche a vedere gli orologi. | Two hundred yuan. Let's go and look at watches too.
+B: 我的手表坏了，我想买一个新的。 | Il mio orologio si è rotto, ne voglio comprare uno nuovo. | My watch is broken, I want to buy a new one.
+B+: 我的手表坏了。
+A: 这个白色的手表很漂亮。 | Questo orologio bianco è molto bello. | This white watch is very nice.
+B: 太贵了，一万块！ | Troppo caro, diecimila yuan! | Too expensive, ten thousand yuan!
+B+: 太贵了！
+
+dialogue: d2-08 | u19 | Caffè o tè? | Coffee or tea?
+scene: Pranzi con un collega in un piccolo ristorante. | You have lunch with a colleague in a small restaurant.
+A: 你想喝咖啡还是喝茶？ | Vuoi un caffè o un tè? | Would you like coffee or tea?
+B: 我想喝绿茶。 | Vorrei un tè verde. | I'd like green tea.
+B+: 我要绿茶。
+B+: 我喝绿茶。
+B+: 绿茶。
+A: 这个饭馆的鱼很好吃。 | Il pesce di questo ristorante è buonissimo. | The fish in this restaurant is delicious.
+B: 我不太喜欢吃鱼，我想吃肉。 | Il pesce non mi piace molto, vorrei della carne. | I don't really like fish, I'd like meat.
+B+: 我不喜欢吃鱼，我想吃肉。
+B+: 我想吃肉。
+A: 你要米饭还是面条儿？ | Vuoi riso o spaghetti? | Do you want rice or noodles?
+B: 我要米饭。 | Voglio il riso. | Rice, please.
+B+: 要米饭。
+B+: 米饭。
+A: 菜来了！ | Ecco i piatti! | Here's the food!
+B: 太好了，我们吃饭吧！ | Ottimo, mangiamo! | Great, let's eat!
+B+: 太好了！
+A: 吃完饭我们就回公司吧。 | Dopo pranzo torniamo subito in ufficio. | Let's go straight back to the office after lunch.
+B: 好，我两点就要工作。 | Va bene, alle due devo già lavorare. | OK, I have to work at two.
+B+: 好。
+
+dialogue: d2-09 | u20 | Prima dell'esame | Before the exam
+scene: Un compagno di classe ti parla dell'esame di domani. | A classmate talks to you about tomorrow's exam.
+A: 明天考试，你准备好了吗？ | Domani c'è l'esame, sei pronto? | The exam is tomorrow, are you ready?
+B: 还没有，有的题我不懂。 | Non ancora, alcune domande non le capisco. | Not yet, I don't understand some questions.
+B+: 还没有。
+A: 哪个题？我教你。 | Quale? Te la spiego io. | Which one? I'll teach you.
+B: 这个词是什么意思？ | Cosa significa questa parola? | What does this word mean?
+B+: 这个词什么意思？
+A: 这个词的意思是不好。 | Questa parola significa «non buono». | This word means "not good".
+B: 我懂了，谢谢你！ | Ho capito, grazie! | I see, thank you!
+B+: 懂了，谢谢！
+B+: 我懂了。
+A: 你记得拿笔和本子。 | Ricordati di portare penna e quaderno. | Remember to bring a pen and a notebook.
+B: 我记得，笔在我的书包里。 | Sì, la penna è nel mio zaino. | I remember, the pen is in my school bag.
+B+: 笔在我的书包里。
+B+: 我记得。
+A: 考试几点开始？ | A che ora inizia l'esame? | What time does the exam start?
+B: 上午九点开始。 | Alle nove di mattina. | At nine in the morning.
+B+: 九点开始。
+B+: 九点。
+
+dialogue: d2-10 | u21 | Non mi sento bene | I don't feel well
+scene: Un collega nota che non stai bene. | A colleague notices that you're not well.
+A: 你怎么了？你不舒服吗？ | Cosa c'è? Non stai bene? | What's wrong? Don't you feel well?
+B: 我头疼，很累。 | Ho mal di testa e sono stanco. | I have a headache and I'm tired.
+B+: 我头疼。
+B+: 头疼。
+A: 你吃药了吗？ | Hai preso una medicina? | Have you taken any medicine?
+B: 还没有，我没有药。 | Non ancora, non ho medicine. | Not yet, I don't have any.
+B+: 还没有。
+A: 前面有一个药店，我去给你买。 | Qui avanti c'è una farmacia, vado a comprartela. | There's a chemist's ahead, I'll go and buy some for you.
+B: 不好意思，谢谢你！ | Scusa il disturbo, grazie! | Sorry for the trouble, thank you!
+B+: 谢谢你！
+B+: 谢谢！
+A: 别工作了，回家休息吧。 | Smetti di lavorare, vai a casa a riposarti. | Stop working, go home and rest.
+B: 好，我现在回家休息。 | Va bene, adesso vado a casa a riposare. | OK, I'll go home and rest now.
+B+: 我回家休息。
+B+: 好。
+A: 明天是晴天，你会好起来的。 | Domani sarà una giornata di sole, ti rimetterai. | Tomorrow will be sunny, you'll get better.
+B: 希望明天身体好一点儿。 | Spero di stare meglio domani. | I hope I feel better tomorrow.
+B+: 希望明天好一点儿。
+
+dialogue: d2-11 | u22 | Il nuovo appartamento | The new flat
+scene: Mostri il tuo nuovo appartamento a un amico. | You show your new flat to a friend.
+A: 你的新家很大！洗手间在哪儿？ | La tua nuova casa è grande! Dov'è il bagno? | Your new home is big! Where's the bathroom?
+B: 洗手间在左边。 | Il bagno è a sinistra. | The bathroom is on the left.
+B+: 在左边。
+A: 这个房间有床吗？ | In questa stanza c'è un letto? | Is there a bed in this room?
+B: 有，床在门的旁边。 | Sì, il letto è accanto alla porta. | Yes, the bed is next to the door.
+B+: 床在门旁边。
+B+: 有。
+A: 你家能上网吗？ | A casa tua c'è internet? | Can you get online at your place?
+B: 能，我每天在网上看电影。 | Sì, guardo film online tutti i giorni. | Yes, I watch films online every day.
+B+: 能。
+B+: 可以。
+A: 外面的鸟在叫，真好听！ | Fuori cantano gli uccelli, che bello! | The birds are singing outside, how lovely!
+B: 我很喜欢听鸟叫。 | Mi piace molto sentire gli uccelli. | I love listening to the birds.
+A: 我可以跟你一起住吗？ | Posso venire a vivere con te? | Can I live with you?
+B: 不可以，我妈妈不让。 | No, mia mamma non me lo permette. | No, my mum won't let me.
+B+: 我妈妈不让。
+
+dialogue: d2-12 | u23 | Perché il cinese? | Why Chinese?
+scene: Un'amica cinese ti chiede perché studi il cinese. | A Chinese friend asks why you study Chinese.
+A: 你为什么学习汉语？ | Perché studi il cinese? | Why do you study Chinese?
+B: 因为我很喜欢中国。 | Perché mi piace molto la Cina. | Because I really like China.
+B+: 因为我喜欢中国。
+A: 汉字那么多，你不累吗？ | Ci sono così tanti caratteri, non ti stanchi? | There are so many characters, don't you get tired?
+B: 虽然很累，但是很有意思。 | È faticoso, ma è molto interessante. | It's tiring, but very interesting.
+B+: 虽然累，但是很有意思。
+B+: 很有意思。
+A: 你每天学习几个小时？ | Quante ore studi al giorno? | How many hours do you study every day?
+B: 我每天学习两个小时。 | Studio due ore al giorno. | I study two hours a day.
+B+: 两个小时。
+A: 你学得这么好，可能明年就能去中国了。 | Impari così bene, forse l'anno prossimo potrai già andare in Cina. | You're learning so well, maybe you can go to China next year.
+B: 是啊，我希望明年去中国。 | Già, spero di andare in Cina l'anno prossimo. | Yes, I hope to go to China next year.
+B+: 我希望明年去中国。
+B+: 是啊。
+A: 你来中国的时候，来我家吧！ | Quando vieni in Cina, vieni a casa mia! | When you come to China, come to my place!
+B: 好啊，谢谢你！ | Volentieri, grazie! | I'd love to, thank you!
+B+: 好，谢谢！
+B+: 谢谢你！

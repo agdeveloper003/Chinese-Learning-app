@@ -1,0 +1,488 @@
+# HSK 6 written dialogues, one per unit. Built by tools/build_dialogues.py into app/data/dialogues.js.
+# A = the partner, B = the learner (types the line), B+ = another accepted answer for the B line above.
+
+dialogue: d6-01 | u102 | La bella notizia | The good news
+scene: Una collega ti dà una bella notizia. | A colleague gives you some good news.
+A: 告诉你一件喜事，我姐姐怀孕了！ | Ti do una bella notizia, mia sorella è incinta! | Some good news, my sister is pregnant!
+B: 恭喜恭喜！你要当姑姑了。 | Congratulazioni! Diventerai zia. | Congratulations! You'll be an aunt.
+B+: 恭喜恭喜！
+A: 是啊，全家人都很高兴，长辈们特别开心。 | Sì, tutta la famiglia è felice, soprattutto gli anziani. | Yes, the whole family is happy, especially the elders.
+B: 你们家人的关系一直很亲密。 | Nella tua famiglia siete sempre stati molto uniti. | Your family has always been very close.
+B+: 你们家人关系很亲密。
+A: 周末我们去拜访她，你也一起来吧。 | Nel fine settimana andiamo a trovarla, vieni anche tu. | We're visiting her at the weekend, come along.
+B: 好，我准备一个小礼物给婴儿。 | Volentieri, preparo un piccolo regalo per il bambino. | Sure, I'll get a small present for the baby.
+B+: 好。
+
+dialogue: d6-02 | u103 | La solitudine | Loneliness
+scene: Un amico che vive all'estero ti scrive. | A friend living abroad writes to you.
+A: 我一个人在国外，有时很孤独。 | Sono da solo all'estero, a volte mi sento molto solo. | I'm on my own abroad, sometimes I feel lonely. | py=Wǒ yí gè rén zài guówài, yǒushí hěn gūdú.
+B: 我理解你，你一定很思念家人。 | Ti capisco, ti mancherà molto la famiglia. | I understand, you must miss your family a lot.
+B+: 我理解你。
+A: 对，我盼望早一点儿回家。 | Sì, non vedo l'ora di tornare a casa. | Yes, I long to go home soon.
+B: 别灰心，你很快就能回来了。 | Non scoraggiarti, presto potrai tornare. | Don't lose heart, you'll be back soon.
+B+: 别灰心。
+A: 谢谢你，跟你聊天儿我心里痛快多了。 | Grazie, parlare con te mi solleva molto. | Thanks, chatting with you makes me feel much better.
+B: 有什么事随时告诉我。 | Se hai bisogno dimmelo quando vuoi. | Tell me anything any time.
+B+: 随时告诉我。
+
+dialogue: d6-03 | u104 | Il nuovo capo | The new boss
+scene: Parli con un collega del nuovo capo. | You talk with a colleague about the new boss.
+A: 你觉得新经理怎么样？ | Che ne pensi del nuovo direttore? | What do you think of the new manager?
+B: 他很有才华，也很谦虚。 | È molto talentuoso e anche modesto. | He's very talented and modest too.
+B+: 他很有才华。
+A: 可是他对员工很严厉。 | Ma con i dipendenti è molto severo. | But he's very strict with staff.
+B: 他要求严，是因为他看重我们。 | È esigente perché ci tiene a noi. | He's strict because he values us.
+B+: 因为他看重我们。
+A: 你说得有道理，我很佩服他。 | Hai ragione, lo ammiro molto. | That makes sense, I really admire him.
+B: 我也是，他是我们的榜样。 | Anch'io, è il nostro modello. | Me too, he's our role model.
+B+: 他是我们的榜样。
+
+dialogue: d6-04 | u105 | Gli occhiali | The glasses
+scene: Dall'oculista. | At the optician's.
+A: 你的视力下降了，有一点儿近视。 | La sua vista è calata, è un po' miope. | Your eyesight has got worse, you're a bit short-sighted.
+B: 所以我看黑板看不清楚。 | Ecco perché non vedo bene la lavagna. | That's why I can't see the board clearly.
+B+: 我看不清楚。
+A: 你是不是常常用手机到很晚？ | Usa spesso il telefono fino a tardi? | Do you often use your phone until late?
+B: 是的，我每天晚上都看手机。 | Sì, guardo il telefono tutte le sere. | Yes, I look at my phone every night.
+B+: 是的。
+A: 要注意保护眼睛，还要多休息脖子和肩膀。 | Deve proteggere gli occhi e riposare collo e spalle. | Look after your eyes, and rest your neck and shoulders.
+B: 好的，我以后少看手机。 | Va bene, d'ora in poi userò meno il telefono. | OK, I'll use my phone less from now on.
+B+: 好的。
+
+dialogue: d6-05 | u106 | Il mal d'auto | Car sickness
+scene: In viaggio un'amica non si sente bene. | On a trip a friend feels unwell.
+A: 我有点儿晕车，还觉得恶心。 | Ho un po' di mal d'auto e ho la nausea. | I'm a bit carsick and I feel sick.
+B: 我们停一下，你下车歇一会儿。 | Fermiamoci, scendi e riposati un attimo. | Let's stop, get out and rest a bit.
+B+: 你歇一会儿。
+A: 我好一点儿了，谢谢。你带药了吗？ | Va un po' meglio, grazie. Hai preso medicine? | Much better, thanks. Did you bring any medicine?
+B: 带了，这种药功效很好。 | Sì, questa medicina funziona benissimo. | Yes, this medicine works well.
+B+: 带了。
+A: 最近我总觉得疲劳。 | Ultimamente mi sento sempre stanca. | I've been feeling tired lately.
+B: 你应该多吃维生素，注意保健。 | Dovresti prendere più vitamine e curare la salute. | You should take more vitamins and look after your health.
+B+: 你应该注意保健。
+
+dialogue: d6-06 | u107 | Il buffet | The buffet
+scene: A una festa aziendale con buffet. | At a company buffet party.
+A: 今天的宴会是自助的。 | Il banchetto di oggi è a buffet. | Today's banquet is a buffet.
+B: 太好了，我胃口很好！ | Ottimo, ho un ottimo appetito! | Great, I'm really hungry!
+B+: 太好了！
+A: 你尝尝这个粽子，口感很好。 | Assaggia questo zongzi, ha un'ottima consistenza. | Try this zongzi, the texture is great.
+B: 真可口！是用什么做的？ | Squisito! Con cosa è fatto? | Delicious! What's it made of?
+B+: 真可口！
+A: 小心，汤很烫。 | Attento, la zuppa scotta. | Careful, the soup is hot.
+B: 谢谢，我喜欢清淡的菜。 | Grazie, mi piacciono i piatti leggeri. | Thanks, I like light dishes.
+B+: 我喜欢清淡的菜。
+
+dialogue: d6-07 | u108 | Il riscaldamento rotto | The broken heating
+scene: Chiami il servizio di manutenzione. | You call the maintenance service.
+B: 你好，我家的暖气坏了。 | Buongiorno, il riscaldamento di casa è rotto. | Hello, my heating is broken.
+B+: 我家的暖气坏了。
+A: 热水器也有问题吗？ | Anche lo scaldabagno ha problemi? | Is there a problem with the water heater too?
+B: 热水器没有问题，可是浴室的灯不亮。 | Lo scaldabagno no, ma la luce del bagno non si accende. | The water heater's fine, but the bathroom light doesn't work.
+B+: 浴室的灯不亮。
+A: 可能是开关坏了，我们下午上门修理。 | Forse è rotto l'interruttore, veniamo a ripararlo nel pomeriggio. | It may be the switch, we'll come and fix it this afternoon.
+B: 好的，我在家等你们。 | Va bene, vi aspetto a casa. | OK, I'll wait for you at home.
+B+: 好的。
+
+dialogue: d6-08 | u109 | L'ora di punta | Rush hour
+scene: Sei in taxi nell'ora di punta. | You're in a taxi at rush hour.
+A: 现在是高峰时间，路上很拥挤。 | Ora è l'ora di punta, le strade sono intasate. | It's rush hour now, the roads are packed.
+B: 那我们换一条路吧。 | Allora prendiamo un'altra strada. | Then let's take another road.
+B+: 换一条路吧。
+A: 前面的路口要拐弯吗？ | All'incrocio avanti devo girare? | Do I turn at the next crossroads?
+B: 对，在红绿灯那里向右拐。 | Sì, al semaforo giri a destra. | Yes, turn right at the traffic lights.
+B+: 向右拐。
+A: 好。这条路畅通多了。 | Bene. Questa strada è molto più scorrevole. | OK. This road is much clearer.
+B: 太好了，谢谢师傅！ | Perfetto, grazie autista! | Great, thank you driver!
+B+: 谢谢师傅！
+
+dialogue: d6-09 | u110 | Il sito antico | The historic site
+scene: Visiti un luogo famoso con una guida. | You visit a famous site with a guide.
+A: 这里是有名的古迹，游人很多。 | Questo è un sito antico famoso, ci sono molti visitatori. | This is a famous historic site, there are lots of visitors.
+B: 真是人山人海！ | È proprio un mare di gente! | It's a sea of people!
+B+: 人山人海！
+A: 这里的园林是不是很美？ | I giardini qui non sono bellissimi? | Aren't the gardens here beautiful?
+B: 很美，风光特别好。 | Bellissimi, il panorama è incantevole. | Beautiful, the scenery is enchanting.
+B+: 很美。
+A: 下午我们去观赏一个古代的塔。 | Nel pomeriggio andiamo ad ammirare un'antica pagoda. | This afternoon we'll go and see an ancient pagoda.
+B: 好，全程要走多长时间？ | Bene, quanto dura tutto il percorso? | OK, how long is the whole route?
+B+: 全程要多长时间？
+
+dialogue: d6-10 | u111 | Il reclamo | The complaint
+scene: Chiami il servizio clienti per un acquisto online. | You call customer service about an online purchase.
+B: 我在网上下单买了一台电脑，可是它坏了。 | Ho ordinato un computer online, ma è rotto. | I ordered a computer online, but it's broken.
+B+: 我的电脑坏了。
+A: 对不起，请您出示一下发票。 | Mi scusi, mi mostri la fattura, per favore. | Sorry, please show me the invoice.
+B: 好的，这是发票。可以保修吗？ | Ecco la fattura. È in garanzia? | Here's the invoice. Is it under warranty?
+B+: 可以保修吗？
+A: 可以，我们给您换一台新款。 | Sì, gliene diamo uno del modello nuovo. | Yes, we'll give you a new model.
+B: 太好了，谢谢你们。 | Ottimo, grazie. | Great, thank you.
+B+: 太好了。
+
+dialogue: d6-11 | u112 | Investire | Investing
+scene: Un amico ti chiede consiglio sui risparmi. | A friend asks your advice about savings.
+A: 我有一些储蓄，想投资股票。 | Ho dei risparmi, vorrei investire in azioni. | I have some savings, I'd like to invest in shares.
+B: 股市风险很大，你要小心。 | La borsa è molto rischiosa, stai attento. | The stock market is risky, be careful.
+B+: 你要小心。
+A: 那买基金怎么样？ | E se comprassi dei fondi? | What about buying funds?
+B: 基金比较安全，但是收益不太高。 | I fondi sono più sicuri, ma il rendimento non è alto. | Funds are safer, but the returns aren't very high.
+B+: 基金比较安全。
+A: 我还要还贷款。 | Devo anche ripagare il prestito. | I also have to repay a loan.
+B: 那你先理财，别把钱都投资了。 | Allora gestisci prima le finanze, non investire tutto. | Then manage your money first, don't invest it all.
+B+: 别把钱都投资了。
+
+dialogue: d6-12 | u113 | Il lavoro part-time | The part-time job
+scene: Un amico ti chiede del tuo nuovo lavoro. | A friend asks about your new job.
+A: 听说你找到了新工作？ | Ho sentito che hai trovato un nuovo lavoro? | I heard you found a new job?
+B: 对，我在一个公司当助理。 | Sì, faccio l'assistente in un'azienda. | Yes, I'm an assistant at a company.
+B+: 我当助理。
+A: 是兼职吗？ | È part-time? | Is it part-time?
+B: 是兼职，每周工作三天。 | Sì, part-time, lavoro tre giorni a settimana. | Yes, part-time, I work three days a week.
+B+: 是兼职。
+A: 工作忙吗？ | Il lavoro è impegnativo? | Is the work busy?
+B: 很繁忙，每天都要向主管汇报。 | Molto, ogni giorno devo fare rapporto al responsabile. | Very, I have to report to my supervisor every day.
+B+: 很繁忙。
+
+dialogue: d6-13 | u114 | La fiera | The trade fair
+scene: A una fiera parli con un rappresentante. | At a trade fair you talk with a sales rep.
+A: 欢迎参观，这是我们的新产品。 | Benvenuto, questo è il nostro nuovo prodotto. | Welcome, this is our new product.
+B: 这个产品很有特点，在哪儿生产的？ | Questo prodotto è originale, dove viene prodotto? | This product is distinctive, where is it made?
+B+: 在哪儿生产的？
+A: 我们有自己的工厂，原料都是国产的。 | Abbiamo la nostra fabbrica, le materie prime sono nazionali. | We have our own factory, the raw materials are all domestic.
+B: 你们能定制吗？ | Potete farlo su misura? | Can you customise it?
+B+: 能定制吗？
+A: 能，我们可以谈判一下价格。 | Sì, possiamo trattare il prezzo. | Yes, we can negotiate the price.
+B: 好，我们希望成为你们的代理。 | Bene, vorremmo diventare vostri rappresentanti. | Good, we'd like to become your agent.
+B+: 好。
+
+dialogue: d6-14 | u115 | Le ripetizioni | Private lessons
+scene: Una madre ti chiede di dare ripetizioni a suo figlio. | A mother asks you to tutor her son.
+A: 我儿子的数学不好，你能给他补课吗？ | Mio figlio va male in matematica, puoi dargli ripetizioni? | My son is bad at maths, can you give him extra lessons?
+B: 可以，我以前辅导过很多学生。 | Certo, in passato ho seguito molti studenti. | Sure, I've tutored many students before.
+B+: 可以。
+A: 他学习不太用功。 | Non studia molto. | He doesn't study very hard.
+B: 别担心，我会想办法启发他。 | Non si preoccupi, troverò il modo di stimolarlo. | Don't worry, I'll find a way to inspire him.
+B+: 别担心。
+A: 一周补习几次比较好？ | Quante lezioni a settimana sono meglio? | How many lessons a week would be best?
+B: 两次就够了，重要的是巩固基础。 | Due bastano, l'importante è consolidare le basi. | Twice is enough, the key is to consolidate the basics.
+B+: 两次就够了。
+
+dialogue: d6-15 | u116 | L'esperimento | The experiment
+scene: In laboratorio parli con un collega ricercatore. | In the lab you talk with a fellow researcher.
+A: 这个实验的结果验证了我们的想法吗？ | Il risultato dell'esperimento conferma la nostra idea? | Do the experiment's results verify our idea?
+B: 还不确定，我们需要再检测一次。 | Non è ancora certo, dobbiamo rifare il test. | Not sure yet, we need to test it again.
+B+: 还不确定。
+A: 仪器有问题吗？ | Ci sono problemi con gli strumenti? | Is there a problem with the instruments?
+B: 仪器没有问题，可能是材料的原因。 | Gli strumenti vanno bene, forse sono i materiali. | The instruments are fine, maybe it's the materials.
+B+: 可能是材料的原因。
+A: 那我们再查一下文献。 | Allora controlliamo di nuovo la letteratura. | Then let's check the literature again.
+B: 好，我去图书馆搜集资料。 | Va bene, vado in biblioteca a raccogliere materiale. | OK, I'll go to the library to gather material.
+B+: 好。
+
+dialogue: d6-16 | u117 | La riunione a distanza | The remote meeting
+scene: Prepari una videochiamata di lavoro. | You prepare a work video call.
+A: 下午的远程会议准备好了吗？ | La riunione a distanza del pomeriggio è pronta? | Is the afternoon's remote meeting ready?
+B: 准备好了，可是摄像头有问题。 | Sì, ma la webcam ha un problema. | Yes, but the webcam has a problem.
+B+: 摄像头有问题。
+A: 你重新启动一下电脑试试。 | Prova a riavviare il computer. | Try restarting the computer.
+B: 好了！现在能看到图像了。 | Fatto! Ora si vede l'immagine. | Done! Now I can see the picture.
+B+: 好了！
+A: 请把文档用附件发给大家。 | Manda il documento a tutti come allegato. | Please send the document to everyone as an attachment.
+B: 我已经发了，请点击链接下载。 | L'ho già mandato, cliccate sul link per scaricarlo. | I've sent it, please click the link to download it.
+B+: 我已经发了。
+
+dialogue: d6-17 | u118 | Il giornale | The newspaper
+scene: Parli con un'amica che lavora in un giornale. | You talk with a friend who works at a newspaper.
+A: 我现在在报社当编辑。 | Ora faccio la redattrice in un giornale. | I'm an editor at a newspaper now.
+B: 你主要编辑什么内容？ | Che contenuti curi principalmente? | What do you mainly edit?
+B+: 你编辑什么内容？
+A: 我负责一个关于环境的专题。 | Mi occupo di una sezione speciale sull'ambiente. | I'm in charge of a special feature on the environment.
+B: 这是现在的热门话题。 | È un argomento molto discusso ora. | It's a hot topic now.
+B+: 这是热门话题。
+A: 对，很多读者给我们写评论。 | Sì, molti lettori ci scrivono commenti. | Yes, many readers write comments to us.
+B: 我也要去看看你们的新版。 | Anch'io andrò a vedere la vostra nuova edizione. | I'll go and look at your new edition too.
+B+: 我也要去看看。
+
+dialogue: d6-18 | u119 | Il concerto | The concert
+scene: Esci da un concerto con un amico. | You come out of a concert with a friend.
+A: 今天的演奏怎么样？ | Com'era l'esecuzione di oggi? | How was today's performance?
+B: 太动听了，我很喜欢古典音乐。 | Bellissima, adoro la musica classica. | Beautiful, I love classical music.
+B+: 太动听了。
+A: 你会演奏什么乐器吗？ | Suoni qualche strumento? | Do you play any instrument?
+B: 我会弹钢琴，可是水平一般。 | Suono il pianoforte, ma il mio livello è normale. | I play the piano, but only so-so.
+B+: 我会弹钢琴。
+A: 下周有一场相声，你想去吗？ | La settimana prossima c'è uno spettacolo di xiangsheng, vuoi venire? | There's a crosstalk show next week, do you want to go?
+B: 想去，可是我怕听不懂。 | Sì, ma ho paura di non capire. | Yes, but I'm afraid I won't understand.
+B+: 想去。
+
+dialogue: d6-19 | u120 | I chengyu | Chengyu
+scene: Un'insegnante ti parla dei proverbi cinesi. | A teacher talks to you about Chinese idioms.
+A: 你学过成语吗？ | Hai studiato i chengyu? | Have you studied chengyu?
+B: 学过一些，可是很难记住。 | Qualcuno, ma sono difficili da ricordare. | Some, but they're hard to remember.
+B+: 学过一些。
+A: 每个成语后面都有一个故事。 | Dietro ogni chengyu c'è una storia. | There's a story behind every chengyu.
+B: 所以要先了解它的含义。 | Quindi bisogna prima capirne il significato. | So you need to understand its meaning first.
+B+: 要先了解它的含义。
+A: 对。你会说方言吗？ | Esatto. Sai parlare qualche dialetto? | Right. Can you speak any dialect?
+B: 不会，我只会说普通话。 | No, so parlare solo il putonghua. | No, I can only speak Mandarin. | py=Bú huì, wǒ zhǐ huì shuō pǔtōnghuà.
+B+: 不会。
+
+dialogue: d6-20 | u121 | Le Olimpiadi | The Olympics
+scene: Guardi le gare in TV con un amico. | You watch the events on TV with a friend.
+A: 我们国家这次得到了几块金牌？ | Quante medaglie d'oro ha vinto il nostro paese stavolta? | How many gold medals has our country won this time?
+B: 五块金牌，三块银牌。 | Cinque d'oro e tre d'argento. | Five golds and three silvers.
+B+: 五块金牌。
+A: 跳水比赛谁是冠军？ | Chi ha vinto la gara di tuffi? | Who won the diving?
+B: 一个十六岁的姑娘，她是天才！ | Una ragazza di sedici anni, è un talento! | A sixteen-year-old girl, she's a genius!
+B+: 她是天才！
+A: 你喜欢什么运动？ | Che sport ti piace? | What sport do you like?
+B: 我喜欢滑雪和钓鱼。 | Mi piacciono lo sci e la pesca. | I like skiing and fishing.
+B+: 我喜欢滑雪。
+
+dialogue: d6-21 | u122 | L'isola | The island
+scene: Programmi una vacanza con un'amica. | You plan a holiday with a friend.
+A: 暑假我们去一个岛上玩吧。 | Durante le vacanze estive andiamo su un'isola. | Let's go to an island in the summer holidays.
+B: 好啊，我喜欢海岸的风景。 | Volentieri, mi piace il paesaggio della costa. | Sure, I like coastal scenery.
+B+: 好啊。
+A: 你去过草原吗？ | Sei mai stato nella prateria? | Have you ever been to the grasslands?
+B: 去过，草原很广阔，很美。 | Sì, la prateria è vasta e bellissima. | Yes, the grasslands are vast and beautiful.
+B+: 去过。
+A: 高原呢？ | E l'altopiano? | And the plateau?
+B: 还没有去过，听说海拔很高。 | Non ancora, ho sentito che l'altitudine è molto alta. | Not yet, I hear the altitude is very high.
+B+: 还没有去过。
+
+dialogue: d6-22 | u123 | Il tifone | The typhoon
+scene: Al telefono con un amico durante un tifone. | On the phone with a friend during a typhoon.
+A: 你那里刮台风了吗？ | Da te è arrivato il tifone? | Has the typhoon hit where you are?
+B: 刮了，外面在打雷，风力很大。 | Sì, fuori tuona e il vento è fortissimo. | Yes, it's thundering outside and the wind is very strong.
+B+: 刮了。
+A: 千万别出门，注意安全。 | Non uscire assolutamente, stai al sicuro. | Whatever you do don't go out, stay safe.
+B: 放心，我在家里。听说有的地方发洪水了。 | Tranquillo, sono a casa. Ho sentito che in alcune zone ci sono alluvioni. | Don't worry, I'm home. I heard some places are flooded.
+B+: 放心，我在家里。
+A: 对，救援人员已经到了灾区。 | Sì, i soccorritori sono già arrivati nelle zone colpite. | Yes, rescuers have reached the disaster area.
+B: 希望大家都平安。 | Spero che stiano tutti bene. | I hope everyone is safe.
+B+: 希望大家平安。
+
+dialogue: d6-23 | u124 | L'energia pulita | Clean energy
+scene: Parli con un collega di energia. | You talk with a colleague about energy.
+A: 我们公司打算用太阳能发电。 | La nostra azienda vuole produrre energia solare. | Our company plans to generate solar power.
+B: 太好了，这样可以节能。 | Ottimo, così si risparmia energia. | Great, that saves energy.
+B+: 可以节能。
+A: 还可以减少二氧化碳的排放。 | E si possono ridurre le emissioni di anidride carbonica. | And it can reduce carbon dioxide emissions.
+B: 对，新能源对生态很重要。 | Sì, le nuove energie sono importanti per l'ecosistema. | Yes, new energy is important for the ecosystem.
+B+: 新能源很重要。
+A: 你家里也节约能源吗？ | Anche a casa risparmi energia? | Do you save energy at home too?
+B: 节约，我们用低碳的方式生活。 | Sì, viviamo in modo a basse emissioni. | Yes, we live a low-carbon lifestyle.
+B+: 节约。
+
+dialogue: d6-24 | u125 | In campagna | In the countryside
+scene: Visiti la fattoria di un amico. | You visit a friend's farm.
+A: 这是我家的农田，今年丰收了。 | Questo è il campo della mia famiglia, quest'anno il raccolto è abbondante. | This is my family's farmland, it was a good harvest this year.
+B: 恭喜！你们种的是水稻还是小麦？ | Complimenti! Coltivate riso o grano? | Congratulations! Do you grow rice or wheat? | py=Gōngxǐ! Nǐmen zhòng de shì shuǐdào háishi xiǎomài?
+B+: 恭喜！
+A: 都种，这里的土壤很肥沃。 | Entrambi, qui il terreno è molto fertile. | Both, the soil here is very fertile. | py=Dōu zhòng, zhèlǐ de tǔrǎng hěn féiwò.
+B: 那边是什么花？ | Che fiori sono quelli? | What flowers are those over there?
+A: 那是菊花，还有很多蜜蜂。 | Sono crisantemi, e ci sono molte api. | Those are chrysanthemums, and there are lots of bees.
+B: 农村的生活真安静！ | La vita in campagna è proprio tranquilla! | Country life is so peaceful!
+B+: 真安静！
+
+dialogue: d6-25 | u126 | La raccolta fondi | The fundraiser
+scene: Una collega organizza una raccolta fondi. | A colleague organises a fundraiser.
+A: 我们在组织一个公益活动，为贫困的孩子捐款。 | Stiamo organizzando un'iniziativa benefica per raccogliere fondi per i bambini poveri. | We're organising a charity event to raise money for poor children.
+B: 我也想参加，我能做什么？ | Voglio partecipare anch'io, cosa posso fare? | I'd like to join, what can I do?
+B+: 我也想参加。
+A: 你可以去养老院当志愿者。 | Puoi fare il volontario alla casa di riposo. | You can volunteer at the care home.
+B: 好，我很愿意为社会奉献。 | Volentieri, voglio dare il mio contributo alla società. | Sure, I'm happy to give something to society.
+B+: 好。
+A: 大家团结起来，力量就大了。 | Se tutti si uniscono, la forza cresce. | When everyone unites, we're stronger.
+B: 对，这就是团结的力量。 | Sì, è la forza dell'unità. | Yes, that's the power of unity.
+B+: 对。
+
+dialogue: d6-26 | u127 | Il furto | The theft
+scene: Denunci un furto alla polizia. | You report a theft to the police.
+B: 我的钱包被偷了！ | Mi hanno rubato il portafoglio! | My wallet has been stolen! | py=Wǒ de qiánbāo bèi tōu le!
+B+: 我的钱包被偷了。 | py=Wǒ de qiánbāo bèi tōu le.
+A: 别着急，在哪儿被偷的？ | Calma, dove gliel'hanno rubato? | Stay calm, where was it stolen?
+B: 在地铁上，人很多。 | In metro, c'era tanta gente. | On the metro, it was crowded.
+B+: 在地铁上。
+A: 你看见小偷儿了吗？ | Ha visto il ladro? | Did you see the thief?
+B: 看见了，他很快就逃跑了。 | Sì, è scappato subito. | Yes, he ran away quickly.
+B+: 看见了。
+A: 我们会马上调查，有线索就通知你。 | Indagheremo subito, la avviseremo se ci sono indizi. | We'll investigate right away and let you know if there are leads.
+B: 谢谢你们。 | Grazie. | Thank you.
+
+dialogue: d6-27 | u128 | La festa delle lanterne | The Lantern Festival
+scene: Un'amica cinese ti spiega una festa. | A Chinese friend explains a festival.
+A: 今天是元宵节，我们要吃汤圆。 | Oggi è la festa delle lanterne, si mangiano i tangyuan. | It's the Lantern Festival today, we eat tangyuan.
+B: 为什么吃汤圆？ | Perché si mangiano i tangyuan? | Why do you eat tangyuan?
+A: 汤圆是圆的，表示团圆。 | Sono rotondi e simboleggiano la riunione della famiglia. | They're round, which stands for family reunion.
+B: 这个习俗是怎么来的？ | Da dove viene questa usanza? | Where does this custom come from?
+A: 相传是从古代传下来的。 | Si dice che venga dai tempi antichi. | It's said to have come down from ancient times.
+B: 中国的传统文化真有意思。 | La cultura tradizionale cinese è davvero interessante. | Traditional Chinese culture is really interesting.
+B+: 真有意思。
+
+dialogue: d6-28 | u129 | Il litigio | The quarrel
+scene: Due amici hanno litigato e tu provi a fare pace. | Two friends have quarrelled and you try to make peace.
+A: 我昨天跟小高吵架了。 | Ieri ho litigato con Xiao Gao. | I had a fight with Xiao Gao yesterday. | py=Wǒ zuótiān gēn Xiǎo Gāo chǎojià le.
+B: 为什么？你们以前关系很好。 | Perché? Prima andavate d'accordo. | Why? You used to get on well.
+B+: 为什么？
+A: 是一个误解，我们争论了很久。 | È stato un malinteso, abbiamo discusso a lungo. | It was a misunderstanding, we argued for a long time.
+B: 别为这件事生气，去跟他谈谈吧。 | Non arrabbiarti per questo, vai a parlargli. | Don't be angry about it, go and talk to him.
+B+: 去跟他谈谈吧。
+A: 你说得对，我们应该和平解决。 | Hai ragione, dobbiamo risolverla in pace. | You're right, we should settle it peacefully.
+B: 对，朋友之间不要有冲突。 | Esatto, tra amici non ci devono essere conflitti. | Right, friends shouldn't have conflicts.
+B+: 对。
+
+dialogue: d6-29 | u130 | Le misure | The measurements
+scene: Compri delle tende e parli con il commesso. | You buy curtains and talk with the shop assistant.
+A: 您家的窗户尺寸是多少？ | Che misure ha la sua finestra? | What size is your window?
+B: 宽一米五，高两米。 | Larga un metro e mezzo, alta due metri. | One and a half metres wide, two metres high.
+A: 那这一款正好，要几套？ | Allora questo modello va bene, quanti set? | Then this style is just right, how many sets?
+B: 要两套，一共多少钱？ | Due set, quanto costa in tutto? | Two sets, how much altogether?
+B+: 要两套。
+A: 一共六百块。 | Seicento yuan in tutto. | Six hundred yuan altogether.
+B: 好，我要了。 | Va bene, li prendo. | OK, I'll take them.
+B+: 我要了。
+
+dialogue: d6-30 | u131 | Il treno della notte | The night train
+scene: Organizzi un viaggio con un amico. | You plan a trip with a friend.
+A: 火车凌晨四点出发。 | Il treno parte alle quattro di notte. | The train leaves at four in the morning.
+B: 太早了！我们深夜就要出门。 | Troppo presto! Dobbiamo uscire a notte fonda. | Too early! We'll have to leave in the middle of the night.
+B+: 太早了！
+A: 没有办法，这是当天唯一的一趟。 | Non c'è scelta, è l'unico di quel giorno. | No choice, it's the only one that day.
+B: 好吧，那我们早一点儿睡觉。 | Va bene, allora andiamo a dormire presto. | All right, then let's go to bed early.
+B+: 好吧。
+A: 回头我把车票发给你。 | Poi ti mando i biglietti. | I'll send you the tickets later.
+B: 好的，谢谢。 | Va bene, grazie. | OK, thanks.
+B+: 谢谢。
+
+dialogue: d6-31 | u132 | Il nuovo ufficio | The new office
+scene: Mostri il nuovo ufficio a un collega. | You show a colleague the new office.
+A: 新办公室在哪儿？ | Dov'è il nuovo ufficio? | Where's the new office?
+B: 在走廊的左侧，第二间。 | Sul lato sinistro del corridoio, la seconda. | On the left side of the corridor, the second one.
+B+: 左侧第二间。
+A: 角落里那个桌子是谁的？ | Di chi è il tavolo nell'angolo? | Whose is the desk in the corner?
+B: 是我的，那里很安静。 | È mio, lì è tranquillo. | It's mine, it's quiet there.
+B+: 是我的。
+A: 这一带交通方便吗？ | In questa zona i trasporti sono comodi? | Is transport convenient in this area?
+B: 很方便，周边有很多地铁站。 | Molto, intorno ci sono tante stazioni della metro. | Very, there are many metro stations around.
+B+: 很方便。
+
+dialogue: d6-32 | u133 | Il ristorante tipico | The authentic restaurant
+scene: Consigli un ristorante a un amico. | You recommend a restaurant to a friend.
+A: 你知道哪家餐厅的菜比较地道吗？ | Sai quale ristorante ha una cucina autentica? | Do you know a restaurant with authentic food?
+B: 学校旁边那家，菜很地道，价格也恰当。 | Quello vicino alla scuola, cucina autentica e prezzi giusti. | The one next to the school, authentic food and fair prices.
+B+: 学校旁边那家。
+A: 环境怎么样？ | Com'è l'ambiente? | What's the atmosphere like?
+B: 环境很精致，灯光也很明亮。 | L'ambiente è raffinato e c'è molta luce. | It's elegant and well lit.
+B+: 环境很精致。
+A: 听起来很迷人，我周末就去。 | Sembra incantevole, ci vado nel fine settimana. | Sounds charming, I'll go at the weekend.
+B: 你一定会喜欢的。 | Ti piacerà di sicuro. | You'll definitely like it.
+B+: 你会喜欢的。
+
+dialogue: d6-33 | u134 | Il giardino | The garden
+scene: Aiuti un vicino in giardino. | You help a neighbour in the garden.
+A: 你能帮我把这些花搬到那边吗？ | Mi aiuti a spostare questi fiori di là? | Can you help me move these flowers over there?
+B: 好的，我来端。 | Va bene, li porto io. | Sure, I'll carry them.
+B+: 我来端。
+A: 小心，别踩到那些草。 | Attento a non calpestare l'erba. | Careful not to step on the grass.
+B: 好的。还要挖土吗？ | Va bene. Bisogna anche scavare? | OK. Do we need to dig too?
+B+: 好的。
+A: 不用了，你先歇一会儿吧。 | No, riposati un attimo. | No need, have a rest first.
+B: 好，我去喝一点儿水。 | Va bene, vado a bere un po' d'acqua. | OK, I'll get some water.
+B+: 好。
+
+dialogue: d6-34 | u135 | L'avviso | The notice
+scene: Un collega ti chiede di un avviso. | A colleague asks you about a notice.
+A: 你看到公司的公告了吗？ | Hai visto l'avviso dell'azienda? | Have you seen the company notice?
+B: 看到了，下周要停电一天。 | Sì, la settimana prossima manca la corrente per un giorno. | Yes, there's a one-day power cut next week.
+B+: 看到了。
+A: 我们要怎么通知客户？ | Come avvisiamo i clienti? | How do we let the clients know?
+B: 我们可以打热线电话，或者发邮件。 | Possiamo chiamare il numero diretto o mandare email. | We can call the hotline or send emails.
+B+: 发邮件。
+A: 好，你帮我征求一下经理的意见。 | Va bene, chiedi il parere del direttore. | OK, please ask the manager's opinion.
+B: 好，我马上去问。 | Va bene, vado subito a chiedere. | OK, I'll ask right away.
+B+: 我马上去问。
+
+dialogue: d6-35 | u136 | Il progetto | The project
+scene: In riunione si discute un nuovo progetto. | A new project is discussed in a meeting.
+A: 你觉得这个计划可行吗？ | Pensi che questo piano sia fattibile? | Do you think this plan is feasible?
+B: 我觉得可行，但是要先评估风险。 | Penso di sì, ma prima bisogna valutare i rischi. | I think so, but we need to assess the risks first.
+B+: 我觉得可行。
+A: 你的思路很清楚。 | Hai le idee molto chiare. | Your thinking is very clear.
+B: 谢谢，我还准备了一个策划方案。 | Grazie, ho preparato anche un piano. | Thanks, I've also prepared a plan.
+B+: 谢谢。
+A: 很好，这个项目的前景不错。 | Ottimo, le prospettive di questo progetto sono buone. | Very good, this project has good prospects.
+B: 我相信我们一定能成功。 | Sono sicuro che ce la faremo. | I'm sure we'll succeed.
+B+: 一定能成功。
+
+dialogue: d6-36 | u137 | I lavori in ufficio | The office works
+scene: Parli con un collega dei cambiamenti in azienda. | You talk with a colleague about changes at work.
+A: 公司要改造办公楼了。 | L'azienda ristrutturerà l'edificio degli uffici. | The company is renovating the office building.
+B: 我知道，工作进度会受影响吗？ | Lo so, i tempi del lavoro ne risentiranno? | I know, will our work schedule be affected?
+B+: 工作进度会受影响吗？
+A: 会有一点儿影响，但是很快就过渡了。 | Un po', ma la transizione sarà rapida. | A little, but the transition will be quick.
+B: 新的工作流程简化了很多。 | Le nuove procedure sono molto più semplici. | The new workflow is much simpler.
+B+: 流程简化了。
+A: 对，效率也提高了。 | Sì, ed è aumentata anche l'efficienza. | Yes, and efficiency has gone up too.
+B: 这是一个好的起点。 | È un buon punto di partenza. | It's a good starting point.
+
+dialogue: d6-37 | u138 | Il guasto | The breakdown
+scene: Un problema in ufficio. | A problem at the office.
+A: 打印机出故障了，我们的文件打印不了。 | La stampante si è guastata, non possiamo stampare i documenti. | The printer has broken down, we can't print our documents.
+B: 别着急，我来看看能不能修复。 | Calma, vedo se riesco a ripararla. | Don't worry, let me see if I can fix it.
+B+: 我来看看。
+A: 会议马上开始，不能耽误。 | La riunione inizia subito, non possiamo tardare. | The meeting starts soon, we can't be late.
+B: 我们先用别的办公室的打印机。 | Usiamo prima la stampante di un altro ufficio. | Let's use another office's printer for now.
+B+: 用别的打印机。
+A: 好主意，这样就解决了。 | Buona idea, così è risolto. | Good idea, that solves it.
+B: 下次我们要提前检查。 | La prossima volta controlliamo prima. | Next time we should check in advance.
+B+: 下次要提前检查。
+
+dialogue: d6-38 | u139 | La privacy | Privacy
+scene: Un amico è preoccupato per i suoi dati. | A friend is worried about his data.
+A: 我担心网上的隐私不安全。 | Ho paura che la mia privacy online non sia al sicuro. | I'm worried my online privacy isn't safe. | py=Wǒ dānxīn wǎngshang de yǐnsī bù ānquán.
+B: 你要保护好你的密码。 | Devi proteggere bene le tue password. | You need to protect your passwords.
+B+: 保护好你的密码。
+A: 有的网站一直跟踪我。 | Alcuni siti mi tracciano di continuo. | Some websites keep tracking me.
+B: 你可以限制它们使用你的信息。 | Puoi limitare l'uso delle tue informazioni. | You can limit their use of your information.
+B+: 你可以限制它们。
+A: 谢谢你的帮助。 | Grazie per l'aiuto. | Thanks for your help.
+B: 不客气，有问题随时找我。 | Figurati, se hai problemi cercami quando vuoi. | You're welcome, come to me any time.
+B+: 不客气。
+
+dialogue: d6-39 | u140 | Il successo | Success
+scene: Un amico ti racconta del suo successo. | A friend tells you about his success.
+A: 我的公司终于成功了！ | La mia azienda finalmente ha avuto successo! | My company has finally succeeded!
+B: 太好了，你经历了很多挫折。 | Fantastico, hai attraversato tante difficoltà. | Great, you went through a lot of setbacks.
+B+: 太好了！
+A: 是啊，去年差点儿破产。 | Già, l'anno scorso per poco non fallivo. | Yes, last year I almost went bankrupt.
+B: 你没有放弃，这就是你成功的原因。 | Non ti sei arreso, è questo il motivo del tuo successo. | You didn't give up, that's why you succeeded.
+B+: 你没有放弃。
+A: 谢谢，现在公司越来越出名了。 | Grazie, ora l'azienda è sempre più famosa. | Thanks, the company is getting more and more famous now.
+B: 祝你一帆风顺！ | Ti auguro che vada tutto a gonfie vele! | Wishing you smooth sailing!
+B+: 祝你成功！
+
+dialogue: d6-40 | u141 | Finalmente! | Finally!
+scene: Un collega arriva in ritardo a un appuntamento. | A colleague arrives late for a meeting.
+A: 对不起，我来晚了，路上一再堵车。 | Scusa il ritardo, c'era traffico continuamente. | Sorry I'm late, there were traffic jams again and again.
+B: 没关系，你总算来了。 | Non importa, finalmente sei arrivato. | No problem, you finally made it.
+B+: 没关系。
+A: 会议开始了吗？ | La riunione è cominciata? | Has the meeting started?
+B: 刚开始，经理特意等你。 | È appena iniziata, il direttore ti ha aspettato apposta. | It's just started, the manager waited for you specially.
+B+: 刚开始。
+A: 那我们赶忙进去吧。 | Allora entriamo in fretta. | Then let's hurry in.
+B: 好，一同进去吧。 | Va bene, entriamo insieme. | OK, let's go in together.
+B+: 好。
+
+dialogue: d6-41 | u142 | Usciamo lo stesso | Let's go out anyway
+scene: Discuti con un'amica se uscire o no. | You discuss with a friend whether to go out or not.
+A: 明天下雨，我们还去吗？ | Domani piove, andiamo lo stesso? | It's raining tomorrow, are we still going?
+B: 除非下大雨，否则我们就去。 | A meno che non piova forte, andiamo. | Unless it pours, we'll go.
+B+: 除非下大雨。
+A: 与其在家里，不如出去走走。 | Piuttosto che stare a casa, meglio uscire. | Rather than stay home, better to go out.
+B: 对，就算下雨也没关系。 | Sì, anche se piove non importa. | Right, even if it rains it doesn't matter.
+B+: 就算下雨也没关系。
+A: 那我们带上伞，以免淋雨。 | Allora portiamo l'ombrello, per non bagnarci. | Then let's take umbrellas so we don't get wet.
+B: 好，算了，别想太多了。 | Va bene, lasciamo perdere, non pensiamoci troppo. | OK, never mind, let's not overthink it.
+B+: 好。

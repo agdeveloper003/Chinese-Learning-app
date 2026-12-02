@@ -1,0 +1,123 @@
+# HSK 1 course structure, based on the 2025 HSK syllabus (300 words, 70 grammar points).
+# Edit this file by hand, then run:  python -I -X utf8 tools/build_course.py
+#
+#   unit:   <id> | <icon character> | <title in Italian> | <title in English> | tasks: <syllabus task numbers>
+#   goal:   <can-do goal in Italian> | <can-do goal in English>
+#   lesson: <title in Italian> | <title in English> | grammar: <grammar ids from grammar.json>
+#   words:  <words introduced in the lesson, separated by spaces>
+#
+# Every word of words.tsv and every grammar point of grammar.json must appear exactly once;
+# the build script stops with an error otherwise.
+
+unit:   u1 | 好 | Saluti e presentazioni | Greetings and introductions | tasks: 1 2 3 21
+goal:   Saluti, ringrazi, ti scusi, dici come ti chiami e di dove sei. | Greet, thank, apologise, and say your name and where you are from.
+lesson: Ciao e grazie | Hello and thanks | grammar: G9 G45
+words:  你好 你 我 您 好 再见 谢谢 不客气 对不起 没关系
+lesson: Come ti chiami? | What's your name? | grammar: G47 G24
+words:  叫 什么 名字 是 不 吗 的
+lesson: Chi è? | Who is it? | grammar: G46 G20 G52
+words:  他 她 这 那 谁 老师 学生
+lesson: Di dove sei? | Where are you from? | grammar: G48 G26
+words:  中国 人 国 哪 呢 请问 请
+lesson: Piacere! | Nice to meet you! | grammar: G2 G19 G43
+words:  认识 高兴 很 也 们 我们 你们 他们 她们
+
+unit:   u2 | 三 | Numeri ed età | Numbers and age | tasks: 5 6
+goal:   Conti fino a mille, chiedi «quanti?» e dici l'età. | Count to a thousand, ask "how many?" and say your age.
+lesson: Da uno a dieci | One to ten | grammar: G11
+words:  一 二 三 四 五 六 七 八 九 十
+lesson: Quanti? | How many? | grammar: G8 G32
+words:  零 百 千 两 几 多少 个
+lesson: Quanti anni hai? | How old are you? | grammar: G1 G68 G36
+words:  岁 多 大 小 第 半 一半
+
+unit:   u3 | 家 | Famiglia e amici | Family and friends | tasks: 1 2 3 4
+goal:   Presenti la tua famiglia, gli amici e gli animali di casa. | Introduce your family, your friends and your pets.
+lesson: La mia famiglia | My family | grammar: G53 G28
+words:  爸爸 妈妈 哥哥 姐姐 弟弟 妹妹 家 有 没有
+lesson: Siamo in quattro | There are four of us | grammar: G16 G23 G60
+words:  儿子 女儿 孩子 家人 口 和 都
+lesson: Amici | Friends | grammar: G29
+words:  朋友 男朋友 女朋友 男 女 先生 女士 大家
+lesson: Animali di casa | Pets | grammar: G31
+words:  小朋友 狗 猫 它 它们 只 爱 喜欢
+
+unit:   u4 | 月 | Date e ore | Dates and time | tasks: 5 6 7 8
+goal:   Dici la data, il giorno della settimana e l'ora. | Say the date, the day of the week and the time.
+lesson: Oggi, domani, ieri | Today, tomorrow, yesterday | grammar: G14 G44
+words:  今天 明天 昨天 天 年 月 日 号
+lesson: La settimana | The week | grammar: G69
+words:  星期 星期日 星期天 今年 明年 去年
+lesson: Che ore sono? | What time is it? | grammar: G70
+words:  现在 点 分 分钟 小时 时间 时候
+
+unit:   u5 | 早 | La mia giornata | My day | tasks: 7 53 54 55 56
+goal:   Racconti la tua giornata: sveglia, lavoro, riposo. | Describe your day: getting up, work and rest.
+lesson: Mattina e sera | Morning and evening | grammar: G40
+words:  早上 上午 中午 下午 晚上 白天 早 晚
+lesson: Sveglia e riposo | Getting up and resting | grammar:
+words:  起床 睡 睡觉 休息 忙 事 没事
+lesson: Al lavoro | At work | grammar: G37
+words:  上班 下班 工作 公司 医生 做 去 来
+lesson: Ancora una volta | Once more | grammar: G25 G63 G18 G41
+words:  了 再 一下 还
+
+unit:   u6 | 吃 | Cibo e bevande | Food and drink | tasks: 25 26 27 28 57 58 59
+goal:   Ordini cibo e bevande e dici cosa ti piace mangiare. | Order food and drinks and say what you like to eat.
+lesson: Mangiare e bere | Eating and drinking | grammar: G13 G38 G42
+words:  吃 喝 水 茶 牛奶 饭 菜 杯子
+lesson: Cosa vuoi? | What would you like? | grammar: G5 G49
+words:  米饭 面条儿 包子 饺子 面包 鸡蛋 想 要
+lesson: Colazione, pranzo e cena | Breakfast, lunch and dinner | grammar: G62 G61
+words:  苹果 水果 早饭 午饭 晚饭 好吃 吧
+lesson: Al ristorante | At the restaurant | grammar: G59
+words:  饭店 做饭 一点儿 一些 些 有的 有些
+
+unit:   u7 | 买 | Fare acquisti | Shopping | tasks: 9 10 11 12 34 35 36 37
+goal:   Chiedi i prezzi, scegli e descrivi quello che compri. | Ask for prices, choose, and describe what you buy.
+lesson: Quanto costa? | How much is it? | grammar: G67 G30
+words:  买 卖 钱 块 元 东西 贵 便宜
+lesson: Nei negozi | In the shops | grammar: G39
+words:  商店 超市 店 书店 衣服 穿 件
+lesson: Questo o quello? | This or that? | grammar: G10
+words:  这个 那个 哪个 这些 那些 哪些
+lesson: Che bello! | How nice! | grammar: G6 G15
+words:  漂亮 好看 新 少 怎么样 可以 真 太 非常
+
+unit:   u8 | 去 | Luoghi e spostamenti | Places and travel | tasks: 17 18 19 20 29 30 31 32 33
+goal:   Chiedi dov'è qualcosa, descrivi dove abiti e come ti sposti. | Ask where things are, and describe where you live and how you travel.
+lesson: Dove sei? | Where are you? | grammar: G21 G33
+words:  在 哪儿 这儿 那儿 哪里 这里 那里
+lesson: Sopra, sotto, dentro | On, under, inside | grammar: G3 G34 G54
+words:  上 下 里 外 前 后 边 外边 这边 那边
+lesson: Casa mia | My home | grammar: G55
+words:  到 回 住 房间 桌子 椅子
+lesson: In viaggio | Travelling | grammar: G57 G50
+words:  坐 车 出租车 火车 飞机 开 开车 怎么
+
+unit:   u9 | 学 | Scuola e studio | School and study | tasks: 45 46 47 48 49 50 51 52
+goal:   Parli della tua scuola, delle lezioni e di cosa sai fare. | Talk about your school, your classes and what you can do.
+lesson: La scuola | School | grammar: G35
+words:  学校 同学 大学 小学 中学 大学生 小学生 中学生
+lesson: In classe | In class | grammar: G56
+words:  上学 上课 下课 课 学 学习 汉语 中文
+lesson: Leggere e scrivere | Reading and writing | grammar: G12
+words:  汉字 字 书 读 写 读书 本
+lesson: Sai parlare cinese? | Can you speak Chinese? | grammar: G4 G22
+words:  说 听 问 问题 说话 知道 会 能
+
+unit:   u10 | 玩 | Tempo libero | Free time | tasks: 22 23 24 41 42 43 44
+goal:   Parli di hobby, film e musica e telefoni a un amico. | Talk about hobbies, films and music, and call a friend.
+lesson: Film e TV | Films and TV | grammar: G17 G64 G65 G66
+words:  看 电视 电影 电影院 电脑 玩 好玩儿 正在
+lesson: Musica | Music | grammar: G58
+words:  唱 歌 好听 听见 看见 见 找 给
+lesson: Al telefono | On the phone | grammar: G27
+words:  电话 手机 打电话 喂 觉得 对
+
+unit:   u11 | 天 | Salute e meteo | Health and weather | tasks: 13 14 15 16 38 39 40
+goal:   Dici che tempo fa e spieghi che stai male. | Say what the weather is like and explain that you feel ill.
+lesson: Che tempo fa? | What's the weather like? | grammar: G51
+words:  天气 冷 热 雨 下雨 雪
+lesson: Dal medico | At the doctor's | grammar: G7
+words:  病 生病 看病 医院 有点儿 不要

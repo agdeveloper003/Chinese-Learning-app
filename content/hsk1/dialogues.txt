@@ -1,0 +1,248 @@
+# HSK 1 written dialogues, one per unit. Built by tools/build_dialogues.py into app/data/dialogues.js.
+# A = the partner, B = the learner (types the line), B+ = another accepted answer for the B line above.
+
+dialogue: d1-01 | u1 | Il primo giorno | The first day
+scene: Il primo giorno di corso conosci una nuova persona. | On the first day of class you meet someone new.
+A: 你好！ | Ciao! | Hello!
+B: 你好！ | Ciao! | Hello!
+B+: 您好！
+A: 你是学生吗？ | Sei uno studente? | Are you a student?
+B: 是，我是学生。 | Sì, sono uno studente. | Yes, I'm a student.
+B+: 我是学生。
+B+: 是。
+A: 我是中国人，你呢？ | Io sono cinese, e tu? | I'm Chinese, and you?
+B: 我不是中国人。 | Io non sono cinese. | I'm not Chinese.
+A: 她是谁？ | Chi è lei? | Who is she?
+B: 她是我们的老师。 | È la nostra insegnante. | She's our teacher.
+B+: 她是我们老师。
+B+: 她是老师。
+A: 认识你很高兴！ | Piacere di conoscerti! | Nice to meet you!
+B: 认识你我也很高兴！ | Piacere mio! | Nice to meet you too!
+B+: 我也很高兴！
+B+: 认识你很高兴！
+A: 再见！ | Arrivederci! | Goodbye!
+B: 再见！ | Arrivederci! | Goodbye!
+
+dialogue: d1-02 | u2 | Quanti anni avete? | How old are you?
+scene: L'insegnante chiede l'età agli studenti. | The teacher asks the students their age.
+A: 请问，你多大？ | Scusa, quanti anni hai? | Excuse me, how old are you?
+B: 我十九岁。 | Ho diciannove anni. | I'm nineteen.
+B+: 十九岁。
+A: 他呢？他多大？ | E lui? Quanti anni ha? | And him? How old is he?
+B: 他二十一岁。 | Lui ha ventun anni. | He's twenty-one.
+B+: 二十一岁。
+A: 你们两个人是学生吗？ | Voi due siete studenti? | Are you two students?
+B: 是，我们是学生。 | Sì, siamo studenti. | Yes, we're students.
+B+: 我们是学生。
+B+: 是。
+A: 我呢？我多大？ | E io? Quanti anni ho? | And me? How old am I?
+B: 老师三十多岁。 | Lei ha più di trent'anni. | You're over thirty.
+B+: 三十多岁。
+B+: 您三十多岁。
+A: 不是，我四十岁！ | No, ho quarant'anni! | No, I'm forty!
+
+dialogue: d1-03 | u3 | La foto di famiglia | The family photo
+scene: Un amico guarda una foto della tua famiglia. | A friend looks at a photo of your family.
+A: 这是你的家人吗？ | È la tua famiglia? | Is this your family?
+B: 是，这是我的家人。 | Sì, questa è la mia famiglia. | Yes, this is my family.
+B+: 这是我的家人。
+B+: 是。
+A: 你家有几口人？ | Quante persone siete in famiglia? | How many people are in your family?
+B: 我家有四口人。 | In famiglia siamo in quattro. | There are four of us.
+B+: 四口人。
+A: 他们是谁？ | Chi sono? | Who are they?
+B: 爸爸、妈妈、姐姐和我。 | Papà, mamma, mia sorella maggiore e io. | Dad, Mum, my older sister and me.
+A: 你有没有弟弟？ | Hai un fratello minore? | Do you have a younger brother?
+B: 我没有弟弟。 | Non ho fratelli minori. | I don't have a younger brother.
+B+: 没有弟弟。
+B+: 没有。
+A: 你家有狗吗？ | Avete un cane? | Do you have a dog?
+B: 没有狗，我们有一只猫。 | Niente cane, abbiamo un gatto. | No dog, we have a cat.
+B+: 我们有一只猫。
+B+: 有一只猫。
+A: 我也喜欢猫！ | Anche a me piacciono i gatti! | I like cats too!
+B: 我很爱我的猫。 | Voglio molto bene al mio gatto. | I love my cat very much.
+
+dialogue: d1-04 | u4 | Ci vediamo domenica | See you on Sunday
+scene: Un'amica vuole organizzare un incontro. | A friend wants to arrange a meeting.
+A: 今天几月几号？ | Che giorno è oggi? | What's the date today?
+B: 今天三月五号。 | Oggi è il cinque marzo. | Today is the fifth of March.
+B+: 三月五号。
+A: 今天星期几？ | Che giorno della settimana è oggi? | What day of the week is it today?
+B: 今天星期二。 | Oggi è martedì. | Today is Tuesday.
+B+: 星期二。
+A: 现在几点？ | Che ore sono? | What time is it?
+B: 现在十点半。 | Sono le dieci e mezza. | It's half past ten.
+B+: 十点半。
+A: 你明天有时间吗？ | Domani hai tempo? | Do you have time tomorrow?
+B: 明天我没有时间。 | Domani non ho tempo. | I don't have time tomorrow.
+B+: 我明天没有时间。
+B+: 没有时间。
+B+: 没有。
+A: 星期天呢？ | E domenica? | What about Sunday?
+B: 星期天我有时间。 | Domenica ho tempo. | I have time on Sunday.
+B+: 星期天有时间。
+B+: 有时间。
+B+: 有。
+
+dialogue: d1-05 | u5 | Una giornata piena | A busy day
+scene: Un vicino di casa ti chiede della tua giornata. | A neighbour asks about your day.
+A: 你早上几点起床？ | A che ora ti alzi la mattina? | What time do you get up in the morning?
+B: 我早上七点起床。 | Mi alzo alle sette. | I get up at seven.
+B+: 七点起床。
+B+: 七点。
+A: 你做什么工作？ | Che lavoro fai? | What do you do?
+B: 我是医生。 | Sono medico. | I'm a doctor.
+A: 你几点上班？ | A che ora inizi a lavorare? | What time do you start work?
+B: 我八点半上班。 | Inizio alle otto e mezza. | I start at half past eight.
+B+: 八点半上班。
+B+: 八点半。
+A: 你忙不忙？ | Sei impegnato? | Are you busy?
+B: 我很忙。 | Sono molto impegnato. | I'm very busy.
+B+: 很忙。
+A: 今天下午你休息吗？ | Oggi pomeriggio ti riposi? | Are you resting this afternoon?
+B: 今天下午我休息。 | Oggi pomeriggio mi riposo. | I'm resting this afternoon.
+B+: 我今天下午休息。
+B+: 休息。
+A: 好，再见！ | Bene, ciao! | OK, bye!
+B: 再见！ | Ciao! | Bye!
+
+dialogue: d1-06 | u6 | Al ristorante | At the restaurant
+scene: Sei in un ristorante e il cameriere prende l'ordinazione. | You're in a restaurant and the waiter takes your order.
+A: 你好！你想吃什么？ | Buongiorno! Cosa desidera mangiare? | Hello! What would you like to eat?
+B: 我想吃饺子。 | Vorrei dei ravioli. | I'd like some dumplings.
+B+: 我要吃饺子。
+B+: 我要饺子。
+B+: 饺子。
+A: 要多少个？ | Quanti ne vuole? | How many would you like?
+B: 我要二十个。 | Ne voglio venti. | I'd like twenty.
+B+: 要二十个。
+B+: 二十个。
+A: 你想喝什么？ | Cosa desidera bere? | What would you like to drink?
+B: 我想喝茶。 | Vorrei del tè. | I'd like some tea.
+B+: 我要喝茶。
+B+: 我要茶。
+B+: 我喝茶。
+B+: 茶。
+A: 还要米饭吗？ | Vuole anche del riso? | Would you like some rice too?
+B: 不了，谢谢。 | No, grazie. | No, thank you.
+B+: 不，谢谢。
+A: 我们的饺子很好吃！ | I nostri ravioli sono buonissimi! | Our dumplings are delicious!
+B: 我很喜欢吃饺子。 | Mi piacciono molto i ravioli. | I really like dumplings.
+B+: 我喜欢吃饺子。
+
+dialogue: d1-07 | u7 | Al negozio di vestiti | At the clothes shop
+scene: Vuoi comprare un vestito in un negozio. | You want to buy clothes in a shop.
+A: 你好！你想买什么？ | Buongiorno! Cosa desidera comprare? | Hello! What would you like to buy?
+B: 我想买衣服。 | Vorrei comprare dei vestiti. | I'd like to buy some clothes.
+B+: 我要买衣服。
+B+: 买衣服。
+B+: 衣服。
+A: 这件怎么样？ | Che ne dice di questo? | How about this one?
+B: 这件很漂亮。 | Questo è molto bello. | This one is very nice.
+B+: 这件很好看。
+B+: 很漂亮。
+B+: 很好看。
+A: 这件衣服三百块。 | Questo costa trecento yuan. | This one is three hundred yuan.
+B: 太贵了！ | È troppo caro! | That's too expensive!
+B+: 真贵！
+B+: 很贵。
+A: 那个便宜，一百五十块。 | Quello costa meno, centocinquanta yuan. | That one is cheaper, a hundred and fifty yuan.
+B: 那个怎么样？ | E quello com'è? | What's that one like?
+B+: 那个呢？
+A: 那个也很漂亮。 | Anche quello è molto bello. | That one is very nice too.
+B: 好，我买那个。 | Bene, prendo quello. | Good, I'll take that one.
+B+: 我买那个。
+B+: 我要那个。
+
+dialogue: d1-08 | u8 | In taxi | In a taxi
+scene: Prendi un taxi e parli con l'autista. | You take a taxi and talk to the driver.
+A: 你好！你去哪儿？ | Buongiorno! Dove va? | Hello! Where are you going?
+B: 我去超市。 | Vado al supermercato. | I'm going to the supermarket.
+B+: 去超市。
+B+: 超市。
+A: 哪个超市？ | Quale supermercato? | Which supermarket?
+B: 书店后边的超市。 | Il supermercato dietro la libreria. | The supermarket behind the bookshop.
+B+: 在书店后边。
+A: 你住在这里吗？ | Abita qui? | Do you live here?
+B: 不，我住在那边。 | No, abito da quella parte. | No, I live over there.
+B+: 我住在那边。
+B+: 我住那边。
+A: 你怎么不开车？ | Come mai non va in macchina? | Why don't you drive?
+B: 我没有车。 | Non ho la macchina. | I don't have a car.
+B+: 没有车。
+A: 到了！ | Siamo arrivati! | Here we are!
+B: 谢谢！多少钱？ | Grazie! Quanto le devo? | Thanks! How much is it?
+B+: 多少钱？
+A: 三十块。 | Trenta yuan. | Thirty yuan.
+B: 好，再见！ | Bene, arrivederci! | OK, goodbye!
+B+: 再见！
+
+dialogue: d1-09 | u9 | Il corso di cinese | The Chinese course
+scene: Parli con un compagno del corso di cinese. | You talk with a classmate from the Chinese course.
+A: 你是大学生吗？ | Sei uno studente universitario? | Are you a university student?
+B: 是，我是大学生。 | Sì, sono uno studente universitario. | Yes, I'm a university student.
+B+: 我是大学生。
+B+: 是。
+A: 你会说汉语吗？ | Sai parlare cinese? | Can you speak Chinese?
+B: 我会说一点儿汉语。 | So parlare un po' di cinese. | I can speak a little Chinese.
+B+: 我会说一点儿。
+B+: 会一点儿。
+A: 你会写汉字吗？ | Sai scrivere i caratteri? | Can you write characters?
+B: 我会写一些汉字。 | So scrivere alcuni caratteri. | I can write some characters.
+B+: 会写一些。
+B+: 我会写一点儿。
+A: 这个字怎么读？ | Come si legge questo carattere? | How do you read this character?
+B: 我不知道，我们问问老师吧。 | Non lo so, chiediamolo all'insegnante. | I don't know, let's ask the teacher. | py=Wǒ bù zhīdào, wǒmen wènwen lǎoshī ba.
+B+: 我不知道。
+B+: 不知道。
+A: 好。你明天上课吗？ | Va bene. Domani hai lezione? | OK. Do you have class tomorrow?
+B: 明天我上午有课。 | Domani ho lezione la mattina. | I have class tomorrow morning.
+B+: 明天上午有课。
+B+: 上午有课。
+A: 好，再见！ | Bene, ciao! | OK, bye!
+B: 再见！ | Ciao! | Bye!
+
+dialogue: d1-10 | u10 | Al telefono | On the phone
+scene: Un amico ti telefona per uscire insieme. | A friend calls you to go out together.
+A: 喂，你在做什么？ | Pronto, cosa stai facendo? | Hello, what are you doing?
+B: 我正在看电视。 | Sto guardando la TV. | I'm watching TV.
+B+: 我在看电视。
+B+: 看电视。
+A: 明天我们去看电影，好吗？ | Domani andiamo al cinema, ti va? | Shall we go to the cinema tomorrow?
+B: 好！几点？ | Va bene! A che ora? | OK! What time?
+B+: 几点？
+A: 下午三点，在电影院见。 | Alle tre del pomeriggio, ci vediamo al cinema. | At three in the afternoon, see you at the cinema.
+B: 三点我有事，四点可以吗？ | Alle tre ho un impegno, alle quattro va bene? | I'm busy at three, is four OK?
+B+: 四点可以吗？
+B+: 四点好吗？
+A: 可以。那个电影很好看！ | Va bene. Quel film è molto bello! | Fine. That film is really good!
+B: 对，我也想看。 | Sì, anch'io voglio vederlo. | Yes, I want to see it too.
+B+: 我也想看。
+A: 明天我给你打电话。 | Domani ti chiamo. | I'll call you tomorrow.
+B: 好，明天见！ | Va bene, a domani! | OK, see you tomorrow!
+B+: 明天见！
+B+: 再见！
+
+dialogue: d1-11 | u11 | Dal medico | At the doctor's
+scene: Non ti senti bene e vai dal medico. | You don't feel well and go to the doctor.
+A: 你好，你怎么了？ | Buongiorno, cosa le succede? | Hello, what's wrong?
+B: 我生病了。 | Sono malato. | I'm ill.
+B+: 我病了。
+A: 你冷不冷？ | Ha freddo? | Are you cold?
+B: 我有点儿冷。 | Ho un po' freddo. | I'm a bit cold.
+B+: 有点儿冷。
+B+: 很冷。
+A: 昨天下雨，你在外边吗？ | Ieri pioveva, era fuori? | It rained yesterday, were you outside?
+B: 对，我在外边。 | Sì, ero fuori. | Yes, I was outside.
+B+: 在外边。
+B+: 对。
+A: 你要多喝水，多休息。 | Deve bere molta acqua e riposare molto. | You need to drink plenty of water and rest.
+B: 好的，谢谢医生！ | Va bene, grazie dottore! | All right, thank you, doctor!
+B+: 谢谢医生！
+B+: 好，谢谢！
+B+: 谢谢！
+A: 明天不要去上班。 | Domani non vada al lavoro. | Don't go to work tomorrow.
+B: 好，我明天在家休息。 | Va bene, domani mi riposo a casa. | OK, I'll rest at home tomorrow.
+B+: 我明天在家休息。
+B+: 好。

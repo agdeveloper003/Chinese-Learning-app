@@ -1,0 +1,125 @@
+# HSK 2 course structure, based on the 2025 HSK syllabus (200 new words, 78 grammar points).
+# Edit this file by hand, then run:  python -I -X utf8 tools/build_course.py --level 2
+#
+#   unit:   <id> | <icon character> | <title in Italian> | <title in English> | tasks: <syllabus task numbers>
+#   goal:   <can-do goal in Italian> | <can-do goal in English>
+#   lesson: <title in Italian> | <title in English> | grammar: <grammar ids from grammar.json>
+#   words:  <words introduced in the lesson, separated by spaces>
+#
+# Unit ids continue the HSK 1 numbering (u1-u11). The HSK 1 words are known and can be used anywhere.
+# Every word of words.tsv and every grammar point of grammar.json must appear exactly once;
+# the build script stops with an error otherwise.
+
+unit:   u12 | 爷 | Persone e famiglia | People and family | tasks:
+goal:   Presenti i tuoi parenti, dici come si chiamano e descrivi il loro aspetto. | Introduce your relatives, say their names and describe what they look like.
+lesson: Nonni, mogli e mariti | Grandparents and couples | grammar: G77
+words:  爷爷 奶奶 丈夫 妻子 自己
+lesson: Ti presento… | Let me introduce… | grammar: G136 G94
+words:  姓 姓名 介绍 位 名
+lesson: Com'è fatto? | What do they look like? | grammar: G125 G116 G79
+words:  个子 高 眼睛 头 手 身体
+lesson: Da bambini | As children | grammar: G117
+words:  男孩儿 女孩儿 小孩儿 小时候 从小 笑
+
+unit:   u13 | 路 | Dove si trova? | Where is it? | tasks:
+goal:   Dici dove si trovano le cose e chiedi la strada. | Say where things are and ask the way.
+lesson: Destra e sinistra | Right and left | grammar: G72
+words:  左 右 左边 右边 旁边
+lesson: Davanti e dietro | In front and behind | grammar: G71
+words:  前面 后面 上面 下面 里面 外面 面
+lesson: Vicino o lontano? | Near or far? | grammar: G145
+words:  近 远 离 楼 门 门口
+lesson: Per strada | On the road | grammar: G91 G92
+words:  路 走 往 从 走路
+
+unit:   u14 | 站 | Mezzi e viaggi | Transport and travel | tasks:
+goal:   Prendi la metro, l'autobus o un taxi e organizzi un viaggio. | Take the underground, a bus or a taxi, and plan a trip.
+lesson: Metro e autobus | Underground and bus | grammar: G106
+words:  地铁 公交车 车站 站 打车
+lesson: All'aeroporto | At the airport | grammar:
+words:  机场 飞 机票 票 外国 出国
+lesson: In vacanza | On holiday | grammar: G85
+words:  旅游 酒店 门票 路上 一起
+
+unit:   u15 | 出 | Andare e venire | Coming and going | tasks:
+goal:   Dici dove vai, da dove vieni e in che direzione si muove qualcosa. | Say where you are going, where you come from and which way things move.
+lesson: Dentro e fuori | In and out | grammar: G93
+words:  进 出 进来 进去 出来 出去 出门
+lesson: Tornare | Coming back | grammar: G119 G101
+words:  回来 回去 过来 过去 过
+lesson: Su e giù | Up and down | grammar: G121
+words:  上来 上去 下来 下去 起来
+lesson: Prendere e regalare | Taking and giving | grammar: G120 G137
+words:  拿 送 打开 动
+
+unit:   u16 | 周 | Il tempo che passa | Time goes by | tasks:
+goal:   Racconti quando è successo qualcosa, cosa stai facendo e da quanto tempo. | Say when something happened, what you are doing and for how long.
+lesson: Buon compleanno! | Happy birthday! | grammar: G135
+words:  生日 过年 周 时 快乐
+lesson: Già finito | Already finished | grammar: G113 G115
+words:  已经 开始 完 快要 快
+lesson: Proprio adesso | Right now | grammar: G86 G87
+words:  正 一会儿 有时 经常 等
+lesson: Ogni volta | Every time | grammar: G83 G123 G148
+words:  每 次 事情 准备 希望
+
+unit:   u17 | 球 | Sport e hobby | Sport and hobbies | tasks:
+goal:   Parli dei tuoi hobby e degli sport che fai, e dici quanto sei bravo. | Talk about your hobbies and the sports you play, and say how well you do them.
+lesson: Il mio hobby | My hobby | grammar: G73 G75
+words:  爱好 运动 跑 跑步 帮 帮忙
+lesson: Calcio e basket | Football and basketball | grammar: G111 G144
+words:  球 足球 篮球 踢 打
+lesson: Nuotare e ballare | Swimming and dancing | grammar: G122
+words:  游 游泳 跳舞 画 得
+
+unit:   u18 | 色 | Colori e acquisti | Colours and shopping | tasks:
+goal:   Descrivi colori e vestiti e confronti prezzi e prodotti. | Describe colours and clothes, and compare prices and products.
+lesson: Colori | Colours | grammar: G105
+words:  颜色 白色 黑色 红色 绿色
+lesson: Vestiti e borse | Clothes and bags | grammar: G81 G82
+words:  裤子 条 间 包 手表
+lesson: Al centro commerciale | At the shopping centre | grammar: G80 G84 G95 G129
+words:  商场 万 花 比 最
+lesson: Più lungo, più lento | Longer, slower | grammar: G124 G128 G131 G132
+words:  长 慢 不错 坏
+
+unit:   u19 | 鱼 | Al ristorante | Eating out | tasks:
+goal:   Scegli tra più cose da bere e da mangiare e ordini al ristorante. | Choose between drinks and dishes, and order at a restaurant.
+lesson: Tè o caffè? | Tea or coffee? | grammar: G126 G138
+words:  咖啡 红茶 绿茶 奶茶 还是
+lesson: Carne o pesce? | Meat or fish? | grammar: G89 G90 G112 G141
+words:  肉 鱼 饭馆 就
+
+unit:   u20 | 考 | Scuola ed esami | School and exams | tasks:
+goal:   Parli delle lezioni e degli esami, di cosa capisci e di cosa hai dimenticato. | Talk about classes and exams, what you understand and what you forgot.
+lesson: In classe | In class | grammar: G109 G146
+words:  教室 班 教 词 题
+lesson: Gli esami | Exams | grammar: G114 G134
+words:  考 考试 开学 高中
+lesson: Hai capito? | Did you understand? | grammar: G104 G118
+words:  懂 意思 有意思 没意思 错
+lesson: Penne e quaderni | Pens and notebooks | grammar: G108 G147
+words:  本子 笔 书包 记得 忘 告诉
+
+unit:   u21 | 药 | Salute e meteo | Health and weather | tasks:
+goal:   Dici come ti senti, dove ti fa male, e com'è il cielo. | Say how you feel and where it hurts, and what the sky is like.
+lesson: Non sto bene | I don't feel well | grammar: G110
+words:  舒服 疼 累 药 药店
+lesson: Sereno o nuvoloso? | Sunny or cloudy? | grammar: G88 G127
+words:  晴 阴 别 不好意思
+
+unit:   u22 | 床 | Casa e internet | Home and the internet | tasks:
+goal:   Descrivi la casa e quello che succede intorno a te, e parli di internet. | Describe your home and what is going on around you, and talk about the internet.
+lesson: In casa | At home | grammar: G100 G102 G130 G142
+words:  床 洗 洗手间 着 地
+lesson: Online | Online | grammar: G96 G98 G107 G143
+words:  上网 网上 鸟 让 跟
+
+unit:   u23 | 因 | Perché? | Why? | tasks:
+goal:   Spieghi perché, fai ipotesi e colleghi le frasi con «ma» e «quindi». | Explain why, make guesses, and link sentences with "but" and "so".
+lesson: Perché? | Why? | grammar: G74 G76 G97 G140
+words:  为什么 因为 所以 可能
+lesson: Anche se… | Although… | grammar: G99 G103 G139
+words:  但 但是 虽然 啊
+lesson: Così! | Like this! | grammar: G78 G133
+words:  那么 那样 这么 这样

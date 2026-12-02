@@ -1,0 +1,1484 @@
+[
+  {
+    "id": "G71",
+    "ref": 71,
+    "label_zh": "后缀：面",
+    "title": {
+      "it": "Suffisso 面: 前面, 后面…",
+      "en": "Suffix 面: 前面, 后面…"
+    },
+    "explanation": {
+      "it": "面 dopo una parola di luogo indica un lato o una posizione: 前面 (davanti), 后面 (dietro), 里面 (dentro), 外面 (fuori). Si usano come le forme con 边.",
+      "en": "面 after a place word marks a side or a position: 前面 (in front), 后面 (behind), 里面 (inside), 外面 (outside). They work like the forms with 边."
+    },
+    "example": {
+      "zh": "学校后面有一个超市。",
+      "pinyin": "Xuéxiào hòumiàn yǒu yí gè chāoshì.",
+      "it": "Dietro la scuola c'è un supermercato.",
+      "en": "There's a supermarket behind the school."
+    }
+  },
+  {
+    "id": "G72",
+    "ref": 72,
+    "label_zh": "方位名词：左、右",
+    "title": {
+      "it": "Sinistra e destra: 左, 右",
+      "en": "Left and right: 左, 右"
+    },
+    "explanation": {
+      "it": "左 (sinistra) e 右 (destra) di solito prendono 边 o 面: 左边, 右边. «Alla destra di X» si dice X + 右边.",
+      "en": "左 (left) and 右 (right) usually take 边 or 面: 左边, 右边. 'On X's right' is X + 右边."
+    },
+    "example": {
+      "zh": "你右边那个人是谁？",
+      "pinyin": "Nǐ yòubian nàge rén shì shéi?",
+      "it": "Chi è quella persona alla tua destra?",
+      "en": "Who's that person on your right?"
+    }
+  },
+  {
+    "id": "G73",
+    "ref": 73,
+    "label_zh": "动词重叠：AA、A一A、A了A、ABAB",
+    "title": {
+      "it": "Verbi raddoppiati: 看看, 说一说",
+      "en": "Reduplicated verbs: 看看, 说一说"
+    },
+    "explanation": {
+      "it": "Ripetere un verbo (看看, 说一说, 休息休息) rende l'azione breve e leggera, come «dare un'occhiata». Al passato si dice A了A: 看了看.",
+      "en": "Repeating a verb (看看, 说一说, 休息休息) makes the action short and light, like 'have a look'. In the past it becomes A了A: 看了看."
+    },
+    "example": {
+      "zh": "请大家说一说自己的爱好。",
+      "pinyin": "Qǐng dàjiā shuō yi shuō zìjǐ de àihào.",
+      "it": "Ognuno racconti i propri hobby.",
+      "en": "Everyone, please tell us about your hobbies."
+    }
+  },
+  {
+    "id": "G74",
+    "ref": 74,
+    "label_zh": "能愿动词：可能",
+    "title": {
+      "it": "可能: forse",
+      "en": "可能: maybe"
+    },
+    "explanation": {
+      "it": "可能 davanti al verbo esprime una supposizione: 他可能不来 = forse non viene.",
+      "en": "可能 before the verb expresses a guess: 他可能不来 = he may not come."
+    },
+    "example": {
+      "zh": "她可能回家了。",
+      "pinyin": "Tā kěnéng huí jiā le.",
+      "it": "Forse è tornata a casa.",
+      "en": "She may have gone home."
+    }
+  },
+  {
+    "id": "G75",
+    "ref": 75,
+    "label_zh": "离合词：帮忙、游泳、跳舞、跑步",
+    "title": {
+      "it": "Verbi separabili: 帮忙, 跑步",
+      "en": "Separable verbs: 帮忙, 跑步"
+    },
+    "explanation": {
+      "it": "Alcuni verbi sono formati da verbo + oggetto (帮+忙, 跑+步, 游+泳, 跳+舞) e si possono separare: 帮我一个忙, 跑跑步. Non prendono un altro oggetto: si dice 帮我的忙, non 帮忙我.",
+      "en": "Some verbs are verb + object (帮+忙, 跑+步, 游+泳, 跳+舞) and can be split: 帮我一个忙, 跑跑步. They take no other object: say 帮我的忙, not 帮忙我."
+    },
+    "example": {
+      "zh": "你能帮我一个忙吗？",
+      "pinyin": "Nǐ néng bāng wǒ yí gè máng ma?",
+      "it": "Mi puoi fare un favore?",
+      "en": "Can you do me a favour?"
+    }
+  },
+  {
+    "id": "G76",
+    "ref": 76,
+    "label_zh": "疑问代词：为什么",
+    "title": {
+      "it": "为什么: perché?",
+      "en": "为什么: why?"
+    },
+    "explanation": {
+      "it": "为什么 chiede la causa e va prima del verbo. Si risponde con 因为…",
+      "en": "为什么 asks for the reason and goes before the verb. The answer starts with 因为…"
+    },
+    "example": {
+      "zh": "你为什么想学中文？",
+      "pinyin": "Nǐ wèi shénme xiǎng xué Zhōngwén?",
+      "it": "Perché vuoi studiare cinese?",
+      "en": "Why do you want to learn Chinese?"
+    }
+  },
+  {
+    "id": "G77",
+    "ref": 77,
+    "label_zh": "人称代词：自己",
+    "title": {
+      "it": "自己: sé stesso, da solo",
+      "en": "自己: oneself, on one's own"
+    },
+    "explanation": {
+      "it": "自己 rimanda al soggetto (我自己 = io stesso). Davanti al verbo significa «da solo, senza aiuto»: 你自己去 = vai da solo.",
+      "en": "自己 refers back to the subject (我自己 = myself). Before a verb it means 'on your own': 你自己去 = go by yourself."
+    },
+    "example": {
+      "zh": "下午我有事，你自己去吧。",
+      "pinyin": "Xiàwǔ wǒ yǒu shì, nǐ zìjǐ qù ba.",
+      "it": "Oggi pomeriggio ho da fare, vai da solo.",
+      "en": "I'm busy this afternoon, go by yourself."
+    }
+  },
+  {
+    "id": "G78",
+    "ref": 78,
+    "label_zh": "指示代词：那么、那样、这么、这样、每",
+    "title": {
+      "it": "这么, 那么, 这样, 那样",
+      "en": "这么, 那么, 这样, 那样"
+    },
+    "explanation": {
+      "it": "这么 / 那么 + aggettivo = «così»: 这么多 (così tanti). 这样 / 那样 = «in questo / quel modo»: 这样写 (si scrive così). Con 这 la cosa è vicina, con 那 è lontana. Allo stesso gruppo appartiene 每 (ogni).",
+      "en": "这么 / 那么 + adjective = 'so': 这么多 (so many). 这样 / 那样 = 'this / that way': 这样写 (write it like this). 这 is for things near, 那 for things far away. 每 (every) belongs to the same group."
+    },
+    "example": {
+      "zh": "这个字这样写，对吗？",
+      "pinyin": "Zhège zì zhèyàng xiě, duì ma?",
+      "it": "Questo carattere si scrive così, giusto?",
+      "en": "Is this how you write this character?"
+    }
+  },
+  {
+    "id": "G79",
+    "ref": 79,
+    "label_zh": "形容词重叠：AA、AABB",
+    "title": {
+      "it": "Aggettivi raddoppiati: 大大的",
+      "en": "Reduplicated adjectives: 大大的"
+    },
+    "explanation": {
+      "it": "Ripetere un aggettivo lo rende più vivo: 大大的眼睛 (occhi grandi grandi). Quelli di due sillabe diventano AABB: 高高兴兴.",
+      "en": "Repeating an adjective makes it more vivid: 大大的眼睛 (big, big eyes). Two-syllable adjectives become AABB: 高高兴兴."
+    },
+    "example": {
+      "zh": "她高高的个子，大大的眼睛。",
+      "pinyin": "Tā gāogāo de gèzi, dàdà de yǎnjing.",
+      "it": "È alta, con due occhi grandi grandi.",
+      "en": "She's tall, with big, big eyes."
+    }
+  },
+  {
+    "id": "G80",
+    "ref": 80,
+    "label_zh": "数词：万、好多、多",
+    "title": {
+      "it": "Numeri grandi: 万; 好多",
+      "en": "Big numbers: 万; 好多"
+    },
+    "explanation": {
+      "it": "万 = diecimila: 两万 = 20.000, 三万五千 = 35.000. 好多 = moltissimi: 好多人.",
+      "en": "万 = ten thousand: 两万 = 20,000, 三万五千 = 35,000. 好多 = lots of: 好多人."
+    },
+    "example": {
+      "zh": "这块手表两万块钱。",
+      "pinyin": "Zhè kuài shǒubiǎo liǎng wàn kuài qián.",
+      "it": "Questo orologio costa ventimila yuan.",
+      "en": "This watch costs twenty thousand yuan."
+    }
+  },
+  {
+    "id": "G81",
+    "ref": 81,
+    "label_zh": "名量词：专用名量词：条、位、间、名",
+    "title": {
+      "it": "Classificatori 条, 位, 间, 名",
+      "en": "Measure words 条, 位, 间, 名"
+    },
+    "explanation": {
+      "it": "条 si usa per cose lunghe (一条裤子, 一条鱼), 位 per le persone, in modo cortese (一位老师), 间 per le stanze (一间教室), 名 per persone in un ruolo (一名学生).",
+      "en": "条 is for long things (一条裤子, 一条鱼), 位 for people, politely (一位老师), 间 for rooms (一间教室), 名 for people in a role (一名学生)."
+    },
+    "example": {
+      "zh": "我想买一条黑色的裤子。",
+      "pinyin": "Wǒ xiǎng mǎi yì tiáo hēisè de kùzi.",
+      "it": "Vorrei comprare un paio di pantaloni neri.",
+      "en": "I'd like to buy a pair of black trousers."
+    }
+  },
+  {
+    "id": "G82",
+    "ref": 82,
+    "label_zh": "名量词：借用名量词：包",
+    "title": {
+      "it": "包 come classificatore",
+      "en": "包 as a measure word"
+    },
+    "explanation": {
+      "it": "Alcuni contenitori fanno da classificatore: 一包东西 (un pacco di cose), 一杯水 (un bicchiere d'acqua).",
+      "en": "Some containers work as measure words: 一包东西 (a bag of things), 一杯水 (a glass of water)."
+    },
+    "example": {
+      "zh": "我给你拿了一包东西。",
+      "pinyin": "Wǒ gěi nǐ ná le yì bāo dōngxi.",
+      "it": "Ti ho portato un pacco di cose.",
+      "en": "I've brought you a bag of things."
+    }
+  },
+  {
+    "id": "G83",
+    "ref": 83,
+    "label_zh": "动量词：次",
+    "title": {
+      "it": "次: quante volte",
+      "en": "次: how many times"
+    },
+    "explanation": {
+      "it": "次 conta le volte che si fa un'azione e va dopo il verbo: 去一次 (andare una volta), 看两次 (guardare due volte).",
+      "en": "次 counts how many times an action happens and goes after the verb: 去一次 (go once), 看两次 (watch twice)."
+    },
+    "example": {
+      "zh": "这个电影我看过两次。",
+      "pinyin": "Zhège diànyǐng wǒ kàn guo liǎng cì.",
+      "it": "Questo film l'ho visto due volte.",
+      "en": "I've seen this film twice."
+    }
+  },
+  {
+    "id": "G84",
+    "ref": 84,
+    "label_zh": "程度副词：多、好、最",
+    "title": {
+      "it": "最; 多 e 好 nelle esclamazioni",
+      "en": "最; 多 and 好 in exclamations"
+    },
+    "explanation": {
+      "it": "最 = il più: 最喜欢 (preferire). 多 e 好 davanti a un aggettivo, con 啊, esprimono meraviglia: 好大啊! (com'è grande!).",
+      "en": "最 = the most: 最喜欢 (like best). 多 and 好 before an adjective, with 啊, express surprise: 好大啊! (how big!)."
+    },
+    "example": {
+      "zh": "我最喜欢红色。",
+      "pinyin": "Wǒ zuì xǐhuan hóngsè.",
+      "it": "Il mio colore preferito è il rosso.",
+      "en": "Red is my favourite colour."
+    }
+  },
+  {
+    "id": "G85",
+    "ref": 85,
+    "label_zh": "范围副词：一起",
+    "title": {
+      "it": "一起: insieme",
+      "en": "一起: together"
+    },
+    "explanation": {
+      "it": "一起 va prima del verbo: 一起去, 一起吃饭. «Insieme a qualcuno» si dice 和… 一起.",
+      "en": "一起 goes before the verb: 一起去, 一起吃饭. 'Together with someone' is 和… 一起."
+    },
+    "example": {
+      "zh": "晚上我们一起吃饭吧。",
+      "pinyin": "Wǎnshang wǒmen yìqǐ chī fàn ba.",
+      "it": "Stasera mangiamo insieme.",
+      "en": "Let's have dinner together tonight."
+    }
+  },
+  {
+    "id": "G86",
+    "ref": 86,
+    "label_zh": "时间副词：还2、已经、有时（候）、快、快要、正",
+    "title": {
+      "it": "Avverbi di tempo: 已经, 还, 正, 有时",
+      "en": "Time adverbs: 已经, 还, 正, 有时"
+    },
+    "explanation": {
+      "it": "已经 = già, 还 = ancora, 有时 = a volte, 快 / 快要 = presto, stare per, 正 = proprio in quel momento (spesso con 呢). Vanno dopo il soggetto e prima del verbo.",
+      "en": "已经 = already, 还 = still, 有时 = sometimes, 快 / 快要 = soon, about to, 正 = right then (often with 呢). They go after the subject, before the verb."
+    },
+    "example": {
+      "zh": "我出来的时候，他正睡觉呢。",
+      "pinyin": "Wǒ chūlái de shíhou, tā zhèng shuìjiào ne.",
+      "it": "Quando sono uscito, lui stava dormendo.",
+      "en": "When I came out, he was sleeping."
+    }
+  },
+  {
+    "id": "G87",
+    "ref": 87,
+    "label_zh": "频率副词：常、经常",
+    "title": {
+      "it": "经常: spesso",
+      "en": "经常: often"
+    },
+    "explanation": {
+      "it": "经常 (o 常) dice che un'azione si ripete spesso. La negazione è 不常: 我不常坐地铁.",
+      "en": "经常 (or 常) says an action happens often. The negative is 不常: 我不常坐地铁."
+    },
+    "example": {
+      "zh": "我经常坐地铁去学校。",
+      "pinyin": "Wǒ jīngcháng zuò dìtiě qù xuéxiào.",
+      "it": "Vado spesso a scuola in metro.",
+      "en": "I often take the underground to school."
+    }
+  },
+  {
+    "id": "G88",
+    "ref": 88,
+    "label_zh": "否定副词：别",
+    "title": {
+      "it": "别: non… (divieto)",
+      "en": "别: don't…"
+    },
+    "explanation": {
+      "it": "别 + verbo vieta o sconsiglia qualcosa: 别去 (non andare). Ha lo stesso senso di 不要.",
+      "en": "别 + verb forbids or advises against something: 别去 (don't go). It means the same as 不要."
+    },
+    "example": {
+      "zh": "下雨了，别出去了。",
+      "pinyin": "Xià yǔ le, bié chūqù le.",
+      "it": "Piove, non uscire.",
+      "en": "It's raining, don't go out."
+    }
+  },
+  {
+    "id": "G89",
+    "ref": 89,
+    "label_zh": "关联副词：再2、就1",
+    "title": {
+      "it": "再 e 就: dopo, subito",
+      "en": "再 and 就: then, right away"
+    },
+    "explanation": {
+      "it": "再 = «e poi», per un'azione futura: 吃完饭再去. 就 dice che la seconda azione segue subito o di conseguenza: 我吃完饭就去.",
+      "en": "再 = 'and then', for a future action: 吃完饭再去. 就 says the second action follows right away or as a result: 我吃完饭就去."
+    },
+    "example": {
+      "zh": "你吃完饭再看电视吧。",
+      "pinyin": "Nǐ chī wán fàn zài kàn diànshì ba.",
+      "it": "Guarda la TV dopo aver mangiato.",
+      "en": "Watch TV after you've eaten."
+    }
+  },
+  {
+    "id": "G90",
+    "ref": 90,
+    "label_zh": "语气副词：都2、就2、还是1",
+    "title": {
+      "it": "就, 都, 还是 per dare enfasi",
+      "en": "就, 都, 还是 for emphasis"
+    },
+    "explanation": {
+      "it": "就 sottolinea «proprio»: 就在那儿 (è proprio là), 就买这个 (prendo proprio questo). 都…了 = «è già…». 还是 = «meglio»: 还是多穿一点儿吧.",
+      "en": "就 stresses 'exactly': 就在那儿 (it's right there), 就买这个 (I'll take this one). 都…了 = 'it's already…'. 还是 = 'better': 还是多穿一点儿吧."
+    },
+    "example": {
+      "zh": "饭馆就在车站旁边。",
+      "pinyin": "Fànguǎn jiù zài chēzhàn pángbiān.",
+      "it": "Il ristorante è proprio accanto alla stazione.",
+      "en": "The restaurant is right next to the station."
+    }
+  },
+  {
+    "id": "G91",
+    "ref": 91,
+    "label_zh": "引出时间、处所：从1",
+    "title": {
+      "it": "从: da (tempo e luogo)",
+      "en": "从: from (time and place)"
+    },
+    "explanation": {
+      "it": "从 indica il punto di partenza, nel tempo o nello spazio. Con 到 forma «da… a…»: 从八点到十二点.",
+      "en": "从 marks the starting point, in time or space. With 到 it makes 'from… to…': 从八点到十二点."
+    },
+    "example": {
+      "zh": "我们从八点到十二点上课。",
+      "pinyin": "Wǒmen cóng bā diǎn dào shí'èr diǎn shàngkè.",
+      "it": "Abbiamo lezione dalle otto a mezzogiorno.",
+      "en": "We have class from eight to twelve."
+    }
+  },
+  {
+    "id": "G92",
+    "ref": 92,
+    "label_zh": "引出方向、路径：往",
+    "title": {
+      "it": "往: verso",
+      "en": "往: towards"
+    },
+    "explanation": {
+      "it": "往 + direzione indica dove ci si muove: 往前走 (andare dritto), 往左走 (andare a sinistra).",
+      "en": "往 + direction shows which way you move: 往前走 (go straight on), 往左走 (go left)."
+    },
+    "example": {
+      "zh": "你从这儿往前走。",
+      "pinyin": "Nǐ cóng zhèr wǎng qián zǒu.",
+      "it": "Da qui vai dritto.",
+      "en": "Go straight on from here."
+    }
+  },
+  {
+    "id": "G93",
+    "ref": 93,
+    "label_zh": "引出方向、路径：从2",
+    "title": {
+      "it": "从: passando per",
+      "en": "从: through, via"
+    },
+    "explanation": {
+      "it": "从 indica anche il passaggio da cui ci si muove: 从后面的门进去 (entrare dalla porta sul retro).",
+      "en": "从 also shows the way through which you move: 从后面的门进去 (go in through the back door)."
+    },
+    "example": {
+      "zh": "我们从后面的门进去吧。",
+      "pinyin": "Wǒmen cóng hòumiàn de mén jìnqù ba.",
+      "it": "Entriamo dalla porta sul retro.",
+      "en": "Let's go in through the back door."
+    }
+  },
+  {
+    "id": "G94",
+    "ref": 94,
+    "label_zh": "引出对象：给",
+    "title": {
+      "it": "给: a, per (qualcuno)",
+      "en": "给: to, for (someone)"
+    },
+    "explanation": {
+      "it": "给 + persona prima del verbo indica a chi è rivolta l'azione: 给妈妈打电话 (telefonare alla mamma).",
+      "en": "给 + person before the verb shows who the action is for: 给妈妈打电话 (call Mum)."
+    },
+    "example": {
+      "zh": "晚上我给奶奶打电话。",
+      "pinyin": "Wǎnshang wǒ gěi nǎinai dǎ diànhuà.",
+      "it": "Stasera telefono alla nonna.",
+      "en": "I'll call Grandma tonight."
+    }
+  },
+  {
+    "id": "G95",
+    "ref": 95,
+    "label_zh": "引出对象：比",
+    "title": {
+      "it": "比: più… di",
+      "en": "比: …er than"
+    },
+    "explanation": {
+      "it": "Per i paragoni: A 比 B + aggettivo = A è più… di B. Davanti all'aggettivo non si mette 很.",
+      "en": "For comparisons: A 比 B + adjective = A is more… than B. Don't put 很 before the adjective."
+    },
+    "example": {
+      "zh": "这个商场比那个贵。",
+      "pinyin": "Zhège shāngchǎng bǐ nàge guì.",
+      "it": "Questo centro commerciale è più caro di quello.",
+      "en": "This shopping centre is more expensive than that one."
+    }
+  },
+  {
+    "id": "G96",
+    "ref": 96,
+    "label_zh": "引出对象：跟1",
+    "title": {
+      "it": "跟: con",
+      "en": "跟: with"
+    },
+    "explanation": {
+      "it": "跟 + persona = «con qualcuno»: 跟朋友一起去. Con 说 significa «a»: 跟我说说 (raccontami).",
+      "en": "跟 + person = 'with someone': 跟朋友一起去. With 说 it means 'to': 跟我说说 (tell me)."
+    },
+    "example": {
+      "zh": "跟我说说你的爱好吧。",
+      "pinyin": "Gēn wǒ shuōshuo nǐ de àihào ba.",
+      "it": "Parlami dei tuoi hobby.",
+      "en": "Tell me about your hobbies."
+    }
+  },
+  {
+    "id": "G97",
+    "ref": 97,
+    "label_zh": "引出原因：因为1",
+    "title": {
+      "it": "因为 + nome: per via di",
+      "en": "因为 + noun: because of"
+    },
+    "explanation": {
+      "it": "因为 può introdurre anche solo un nome: 因为中国电影 = per via dei film cinesi.",
+      "en": "因为 can also introduce just a noun phrase: 因为中国电影 = because of Chinese films."
+    },
+    "example": {
+      "zh": "因为中国电影，我开始学习中文。",
+      "pinyin": "Yīnwèi Zhōngguó diànyǐng, wǒ kāishǐ xuéxí Zhōngwén.",
+      "it": "Ho cominciato a studiare cinese grazie ai film cinesi.",
+      "en": "I started learning Chinese because of Chinese films."
+    }
+  },
+  {
+    "id": "G98",
+    "ref": 98,
+    "label_zh": "连接词或短语：跟2",
+    "title": {
+      "it": "跟: e (tra nomi)",
+      "en": "跟: and (between nouns)"
+    },
+    "explanation": {
+      "it": "跟 collega due nomi, come 和: 爸爸跟妈妈. Non collega due frasi.",
+      "en": "跟 joins two nouns, like 和: 爸爸跟妈妈. It doesn't join two clauses."
+    },
+    "example": {
+      "zh": "爸爸跟妈妈都不在家。",
+      "pinyin": "Bàba gēn māma dōu bú zài jiā.",
+      "it": "Né papà né mamma sono a casa.",
+      "en": "Neither Dad nor Mum is at home."
+    }
+  },
+  {
+    "id": "G99",
+    "ref": 99,
+    "label_zh": "连接分句或者句子：但、但是、那、虽然、还是2、因为2、所以",
+    "title": {
+      "it": "Congiunzioni: 但是, 所以, 还是, 那",
+      "en": "Conjunctions: 但是, 所以, 还是, 那"
+    },
+    "explanation": {
+      "it": "但 / 但是 = ma; 所以 = quindi; 因为 = perché; 虽然 = anche se; 还是 = oppure (nelle domande); 那 = allora (a inizio frase).",
+      "en": "但 / 但是 = but; 所以 = so; 因为 = because; 虽然 = although; 还是 = or (in questions); 那 = then (at the start of a sentence)."
+    },
+    "example": {
+      "zh": "这个饭馆的菜很好吃，但是有点儿贵。",
+      "pinyin": "Zhège fànguǎn de cài hěn hǎochī, dànshì yǒudiǎnr guì.",
+      "it": "In questo ristorante si mangia bene, ma è un po' caro.",
+      "en": "The food in this restaurant is good, but a bit expensive."
+    }
+  },
+  {
+    "id": "G100",
+    "ref": 100,
+    "label_zh": "结构助词：得、地",
+    "title": {
+      "it": "得 e 地",
+      "en": "得 and 地"
+    },
+    "explanation": {
+      "it": "得 va dopo il verbo e dice come si fa l'azione: 说得很好. 地 va dopo un aggettivo e lo trasforma in avverbio davanti al verbo: 高兴地唱歌. Si leggono tutti e due de.",
+      "en": "得 follows the verb and says how the action is done: 说得很好. 地 follows an adjective and turns it into an adverb before the verb: 高兴地唱歌. Both are read de."
+    },
+    "example": {
+      "zh": "孩子们高兴地唱歌。",
+      "pinyin": "Háizimen gāoxìng de chàng gē.",
+      "it": "I bambini cantano allegri.",
+      "en": "The children are singing happily."
+    }
+  },
+  {
+    "id": "G101",
+    "ref": 101,
+    "label_zh": "动态助词：过",
+    "title": {
+      "it": "过: l'hai mai fatto?",
+      "en": "过: have you ever…?"
+    },
+    "explanation": {
+      "it": "Verbo + 过 dice che un'esperienza è avvenuta almeno una volta nel passato. La negazione è 没有 + verbo + 过.",
+      "en": "Verb + 过 says something has happened at least once in the past. The negative is 没有 + verb + 过."
+    },
+    "example": {
+      "zh": "你去过中国吗？",
+      "pinyin": "Nǐ qù guo Zhōngguó ma?",
+      "it": "Sei mai stato in Cina?",
+      "en": "Have you ever been to China?"
+    }
+  },
+  {
+    "id": "G102",
+    "ref": 102,
+    "label_zh": "动态助词：着",
+    "title": {
+      "it": "着: uno stato che dura",
+      "en": "着: a lasting state"
+    },
+    "explanation": {
+      "it": "Verbo + 着 descrive uno stato che dura o un'azione in corso: 穿着 (avere addosso), 开着 (essere aperto).",
+      "en": "Verb + 着 describes a lasting state or an ongoing action: 穿着 (be wearing), 开着 (be open)."
+    },
+    "example": {
+      "zh": "他穿着一条黑色的裤子。",
+      "pinyin": "Tā chuān zhe yì tiáo hēisè de kùzi.",
+      "it": "Indossa un paio di pantaloni neri.",
+      "en": "He's wearing black trousers."
+    }
+  },
+  {
+    "id": "G103",
+    "ref": 103,
+    "label_zh": "语气助词：呢4、吧2、的2、啊1",
+    "title": {
+      "it": "Particelle finali: 呢, 吧, 的, 啊",
+      "en": "Final particles: 呢, 吧, 的, 啊"
+    },
+    "explanation": {
+      "it": "呢 ammorbidisce una domanda (怎么不在家呢?). 吧 chiede conferma (这是你的吧?). 的 conferma un fatto (我是去年来的). 啊 aggiunge emozione: 真好啊!",
+      "en": "呢 softens a question (怎么不在家呢?). 吧 asks for confirmation (这是你的吧?). 的 confirms a fact (我是去年来的). 啊 adds feeling: 真好啊!"
+    },
+    "example": {
+      "zh": "你汉语说得真好啊！",
+      "pinyin": "Nǐ Hànyǔ shuō de zhēn hǎo a!",
+      "it": "Parli davvero bene cinese!",
+      "en": "Your Chinese is really good!"
+    }
+  },
+  {
+    "id": "G104",
+    "ref": 104,
+    "label_zh": "基本结构类型：动补短语1",
+    "title": {
+      "it": "Verbo + complemento: 听懂, 等一下",
+      "en": "Verb + complement: 听懂, 等一下"
+    },
+    "explanation": {
+      "it": "Un verbo può essere seguito da un complemento che ne dice il risultato (听懂 = capire ascoltando), la direzione (回去) o la durata (等一下).",
+      "en": "A verb can be followed by a complement giving its result (听懂 = understand by listening), direction (回去) or duration (等一下)."
+    },
+    "example": {
+      "zh": "老师说的你听懂了吗？",
+      "pinyin": "Lǎoshī shuō de nǐ tīng dǒng le ma?",
+      "it": "Hai capito quello che ha detto il professore?",
+      "en": "Did you understand what the teacher said?"
+    }
+  },
+  {
+    "id": "G105",
+    "ref": 105,
+    "label_zh": "其他结构类型：“的”字短语",
+    "title": {
+      "it": "的 senza nome: 白色的",
+      "en": "的 without a noun: 白色的"
+    },
+    "explanation": {
+      "it": "Se il nome è chiaro dal contesto, dopo 的 si può omettere: 白色的 (quello bianco), 妈妈做的 (quello fatto dalla mamma).",
+      "en": "If the noun is clear from the context, it can be dropped after 的: 白色的 (the white one), 妈妈做的 (the one Mum made)."
+    },
+    "example": {
+      "zh": "我不要黑色的，我要白色的。",
+      "pinyin": "Wǒ búyào hēisè de, wǒ yào báisè de.",
+      "it": "Non voglio quello nero, voglio quello bianco.",
+      "en": "I don't want the black one, I want the white one."
+    }
+  },
+  {
+    "id": "G106",
+    "ref": 106,
+    "label_zh": "其他结构类型：连谓短语",
+    "title": {
+      "it": "Due verbi in fila: 坐地铁去",
+      "en": "Verbs in a series: 坐地铁去"
+    },
+    "explanation": {
+      "it": "Due azioni si mettono in fila nell'ordine in cui avvengono: 坐地铁去学校 (andare a scuola in metro), 去中国旅游 (andare in Cina in vacanza).",
+      "en": "Two actions are placed in the order they happen: 坐地铁去学校 (go to school by underground), 去中国旅游 (go to China on holiday)."
+    },
+    "example": {
+      "zh": "我坐地铁去公司。",
+      "pinyin": "Wǒ zuò dìtiě qù gōngsī.",
+      "it": "Vado in ufficio in metro.",
+      "en": "I go to the office by underground."
+    }
+  },
+  {
+    "id": "G107",
+    "ref": 107,
+    "label_zh": "其他结构类型：兼语短语",
+    "title": {
+      "it": "Far fare a qualcuno: 让, 叫, 请",
+      "en": "Getting someone to do something: 让, 叫, 请"
+    },
+    "explanation": {
+      "it": "In 让妈妈洗衣服 la persona (妈妈) è insieme l'oggetto del primo verbo e il soggetto del secondo.",
+      "en": "In 让妈妈洗衣服 the person (妈妈) is both the object of the first verb and the subject of the second."
+    },
+    "example": {
+      "zh": "妈妈让我洗衣服。",
+      "pinyin": "Māma ràng wǒ xǐ yīfu.",
+      "it": "La mamma mi fa lavare i vestiti.",
+      "en": "Mum makes me wash the clothes."
+    }
+  },
+  {
+    "id": "G108",
+    "ref": 108,
+    "label_zh": "名词性短语",
+    "title": {
+      "it": "Gruppi nominali",
+      "en": "Noun phrases"
+    },
+    "explanation": {
+      "it": "In un gruppo nominale il nome sta alla fine e le parole che lo descrivono vengono prima: 新本子, 老师的书, 一个男孩儿, 这间教室.",
+      "en": "In a noun phrase the noun comes last and the words describing it come first: 新本子, 老师的书, 一个男孩儿, 这间教室."
+    },
+    "example": {
+      "zh": "这是我的新本子。",
+      "pinyin": "Zhè shì wǒ de xīn běnzi.",
+      "it": "Questo è il mio quaderno nuovo.",
+      "en": "This is my new notebook."
+    }
+  },
+  {
+    "id": "G109",
+    "ref": 109,
+    "label_zh": "动词性短语",
+    "title": {
+      "it": "Gruppi verbali",
+      "en": "Verb phrases"
+    },
+    "explanation": {
+      "it": "In un gruppo verbale gli avverbi e i verbi modali stanno prima del verbo (经常, 可以), l'oggetto o il complemento dopo: 经常写汉字, 可以进去.",
+      "en": "In a verb phrase adverbs and modal verbs come before the verb (经常, 可以), the object or complement after it: 经常写汉字, 可以进去."
+    },
+    "example": {
+      "zh": "老师经常教我们写汉字。",
+      "pinyin": "Lǎoshī jīngcháng jiāo wǒmen xiě Hànzì.",
+      "it": "Il professore ci insegna spesso a scrivere i caratteri.",
+      "en": "The teacher often teaches us to write characters."
+    }
+  },
+  {
+    "id": "G110",
+    "ref": 110,
+    "label_zh": "形容词性短语",
+    "title": {
+      "it": "Gruppi aggettivali",
+      "en": "Adjective phrases"
+    },
+    "explanation": {
+      "it": "Un aggettivo può avere un avverbio davanti (很累, 非常忙) o un complemento dopo (慢一点儿).",
+      "en": "An adjective can take an adverb before it (很累, 非常忙) or a complement after it (慢一点儿)."
+    },
+    "example": {
+      "zh": "我今天非常累。",
+      "pinyin": "Wǒ jīntiān fēicháng lèi.",
+      "it": "Oggi sono stanchissimo.",
+      "en": "I'm really tired today."
+    }
+  },
+  {
+    "id": "G111",
+    "ref": 111,
+    "label_zh": "其他：什么的",
+    "title": {
+      "it": "什么的: eccetera",
+      "en": "什么的: and so on"
+    },
+    "explanation": {
+      "it": "什么的 alla fine di un elenco significa «eccetera, e cose così».",
+      "en": "什么的 at the end of a list means 'and so on, and things like that'."
+    },
+    "example": {
+      "zh": "足球、篮球什么的，我都喜欢。",
+      "pinyin": "Zúqiú, lánqiú shénme de, wǒ dōu xǐhuan.",
+      "it": "Calcio, basket e così via: mi piacciono tutti.",
+      "en": "Football, basketball and so on: I like them all."
+    }
+  },
+  {
+    "id": "G112",
+    "ref": 112,
+    "label_zh": "固定格式：还是……吧",
+    "title": {
+      "it": "还是…吧: è meglio",
+      "en": "还是…吧: you'd better"
+    },
+    "explanation": {
+      "it": "还是 + verbo + 吧 dà un consiglio dopo averci pensato: «è meglio che…».",
+      "en": "还是 + verb + 吧 gives advice after some thought: 'you'd better…'."
+    },
+    "example": {
+      "zh": "你还是去医院看看吧。",
+      "pinyin": "Nǐ háishi qù yīyuàn kànkan ba.",
+      "it": "È meglio che tu vada in ospedale a farti vedere.",
+      "en": "You'd better go to the hospital and get checked."
+    }
+  },
+  {
+    "id": "G113",
+    "ref": 113,
+    "label_zh": "固定格式：要/快要/就要……了",
+    "title": {
+      "it": "快要…了: sta per",
+      "en": "快要…了: about to"
+    },
+    "explanation": {
+      "it": "要…了, 快要…了 e 就要…了 dicono che qualcosa sta per succedere. Con un'ora precisa si usa 就要, non 快要.",
+      "en": "要…了, 快要…了 and 就要…了 say something is about to happen. With a precise time use 就要, not 快要."
+    },
+    "example": {
+      "zh": "电影快要开始了。",
+      "pinyin": "Diànyǐng kuàiyào kāishǐ le.",
+      "it": "Il film sta per cominciare.",
+      "en": "The film is about to start."
+    }
+  },
+  {
+    "id": "G114",
+    "ref": 114,
+    "label_zh": "固定格式：都……了",
+    "title": {
+      "it": "都…了: è già…",
+      "en": "都…了: it's already…"
+    },
+    "explanation": {
+      "it": "都 + tempo + 了 sottolinea che è già tardi o che è passato molto tempo: 都十二点了!",
+      "en": "都 + time + 了 stresses that it's already late or that a lot of time has passed: 都十二点了!"
+    },
+    "example": {
+      "zh": "都十一点了，快睡觉吧。",
+      "pinyin": "Dōu shíyī diǎn le, kuài shuìjiào ba.",
+      "it": "Sono già le undici, vai a dormire.",
+      "en": "It's already eleven, go to sleep."
+    }
+  },
+  {
+    "id": "G115",
+    "ref": 115,
+    "label_zh": "主语：受事主语",
+    "title": {
+      "it": "Prima l'oggetto",
+      "en": "The object first"
+    },
+    "explanation": {
+      "it": "La cosa su cui si agisce può stare all'inizio, come argomento della frase: 水果都吃完了 (la frutta è stata mangiata tutta).",
+      "en": "The thing acted upon can come first, as the topic of the sentence: 水果都吃完了 (the fruit has all been eaten)."
+    },
+    "example": {
+      "zh": "水果都吃完了。",
+      "pinyin": "Shuǐguǒ dōu chī wán le.",
+      "it": "La frutta è finita.",
+      "en": "The fruit's all gone."
+    }
+  },
+  {
+    "id": "G116",
+    "ref": 116,
+    "label_zh": "谓语：名词性短语作谓语",
+    "title": {
+      "it": "Un nome come predicato",
+      "en": "A noun phrase as the predicate"
+    },
+    "explanation": {
+      "it": "Per età, provenienza o aspetto il predicato può essere un nome, senza 是: 她高个子 (è alta), 他二十岁.",
+      "en": "For age, origin or looks the predicate can be a noun phrase, without 是: 她高个子 (she's tall), 他二十岁."
+    },
+    "example": {
+      "zh": "我爷爷八十多岁。",
+      "pinyin": "Wǒ yéye bāshí duō suì.",
+      "it": "Mio nonno ha più di ottant'anni.",
+      "en": "My grandpa is over eighty."
+    }
+  },
+  {
+    "id": "G117",
+    "ref": 117,
+    "label_zh": "定语：动词或动词性短语、主谓短语作定语",
+    "title": {
+      "it": "Frase + 的 + nome",
+      "en": "Clause + 的 + noun"
+    },
+    "explanation": {
+      "it": "Anche un verbo o una frase intera può descrivere un nome, con 的: 唱歌的女孩儿 (la ragazza che canta).",
+      "en": "A verb or a whole clause can describe a noun, with 的: 唱歌的女孩儿 (the girl who is singing)."
+    },
+    "example": {
+      "zh": "那个唱歌的女孩儿是谁？",
+      "pinyin": "Nàge chàng gē de nǚháir shì shéi?",
+      "it": "Chi è quella ragazza che canta?",
+      "en": "Who's that girl who's singing?"
+    }
+  },
+  {
+    "id": "G118",
+    "ref": 118,
+    "label_zh": "结果补语1：动词+错/懂/好/会/完",
+    "title": {
+      "it": "Il risultato: 写错, 学会, 做完",
+      "en": "Result complements: 写错, 学会, 做完"
+    },
+    "explanation": {
+      "it": "Verbo + 错 / 懂 / 好 / 会 / 完 dice il risultato dell'azione: 写错 (scrivere sbagliato), 学会 (imparare a fare), 做完 (finire di fare).",
+      "en": "Verb + 错 / 懂 / 好 / 会 / 完 gives the result of the action: 写错 (write wrongly), 学会 (learn how to), 做完 (finish doing)."
+    },
+    "example": {
+      "zh": "这个字你写错了。",
+      "pinyin": "Zhège zì nǐ xiě cuò le.",
+      "it": "Questo carattere l'hai scritto sbagliato.",
+      "en": "You wrote this character wrong."
+    }
+  },
+  {
+    "id": "G119",
+    "ref": 119,
+    "label_zh": "趋向补语1：简单趋向补语的趋向意义用法：动词+来/去",
+    "title": {
+      "it": "Verbo + 来 / 去",
+      "en": "Verb + 来 / 去"
+    },
+    "explanation": {
+      "it": "来 dopo un verbo indica un movimento verso chi parla, 去 un movimento che si allontana: 回来 (tornare qui), 回去 (tornare là).",
+      "en": "来 after a verb shows movement towards the speaker, 去 movement away: 回来 (come back), 回去 (go back)."
+    },
+    "example": {
+      "zh": "太晚了，你回去吧。",
+      "pinyin": "Tài wǎn le, nǐ huíqù ba.",
+      "it": "È troppo tardi, torna a casa.",
+      "en": "It's too late, you should go back."
+    }
+  },
+  {
+    "id": "G120",
+    "ref": 120,
+    "label_zh": "趋向补语1：简单趋向补语的趋向意义用法：动词+上/下/进/出/过/回",
+    "title": {
+      "it": "Verbo + 上, 下, 进, 出, 过, 回",
+      "en": "Verb + 上, 下, 进, 出, 过, 回"
+    },
+    "explanation": {
+      "it": "上, 下, 进, 出, 过, 回 dopo un verbo di movimento indicano la direzione: 走进 (entrare camminando), 拿出 (tirare fuori).",
+      "en": "上, 下, 进, 出, 过, 回 after a verb of movement show the direction: 走进 (walk in), 拿出 (take out)."
+    },
+    "example": {
+      "zh": "我们走回学校吧。",
+      "pinyin": "Wǒmen zǒu huí xuéxiào ba.",
+      "it": "Torniamo a scuola a piedi.",
+      "en": "Let's walk back to school."
+    }
+  },
+  {
+    "id": "G121",
+    "ref": 121,
+    "label_zh": "趋向补语1：复合趋向补语的趋向意义用法：动词+出来/出去/过来/过去/回来/回去/进来/进去/起来/上来/上去/下来/下去",
+    "title": {
+      "it": "Verbo + 下来, 出去, 回来…",
+      "en": "Verb + 下来, 出去, 回来…"
+    },
+    "explanation": {
+      "it": "Due parole di direzione dopo il verbo (出来, 下去, 回来…) dicono dove va il movimento e se si avvicina o si allontana da chi parla: 走下来, 拿出来.",
+      "en": "Two direction words after the verb (出来, 下去, 回来…) say where the movement goes and whether it comes towards the speaker or away: 走下来, 拿出来."
+    },
+    "example": {
+      "zh": "他们从楼上走下来了。",
+      "pinyin": "Tāmen cóng lóu shang zǒu xiàlái le.",
+      "it": "Sono scesi dal piano di sopra.",
+      "en": "They came down from upstairs."
+    }
+  },
+  {
+    "id": "G122",
+    "ref": 122,
+    "label_zh": "状态补语1：动词+得+形容词性短语",
+    "title": {
+      "it": "Verbo + 得 + aggettivo",
+      "en": "Verb + 得 + adjective"
+    },
+    "explanation": {
+      "it": "Verbo + 得 + aggettivo giudica come si fa un'azione: 跑得很快 (corre veloce). Se c'è un oggetto, lo si mette prima: 他篮球打得很好.",
+      "en": "Verb + 得 + adjective comments on how an action is done: 跑得很快 (runs fast). If there is an object, put it first: 他篮球打得很好."
+    },
+    "example": {
+      "zh": "他篮球打得很好。",
+      "pinyin": "Tā lánqiú dǎ de hěn hǎo.",
+      "it": "Gioca molto bene a basket.",
+      "en": "He plays basketball very well."
+    }
+  },
+  {
+    "id": "G123",
+    "ref": 123,
+    "label_zh": "数量补语2：表示动作持续的时间",
+    "title": {
+      "it": "Quanto dura: 学了两年",
+      "en": "How long: 学了两年"
+    },
+    "explanation": {
+      "it": "La durata va dopo il verbo: 等了一个小时. Con un secondo 了 alla fine, l'azione continua ancora: 我学了两年中文了.",
+      "en": "The duration goes after the verb: 等了一个小时. With a second 了 at the end, the action is still going on: 我学了两年中文了."
+    },
+    "example": {
+      "zh": "我学了两年中文了。",
+      "pinyin": "Wǒ xué le liǎng nián Zhōngwén le.",
+      "it": "Studio cinese da due anni.",
+      "en": "I've been learning Chinese for two years."
+    }
+  },
+  {
+    "id": "G124",
+    "ref": 124,
+    "label_zh": "数量补语2：形容词+数量补语",
+    "title": {
+      "it": "Aggettivo + quantità",
+      "en": "Adjective + amount"
+    },
+    "explanation": {
+      "it": "Nei paragoni la differenza va dopo l'aggettivo: 大两岁 (due anni più grande), 快一些 (un po' più veloce).",
+      "en": "In comparisons the difference goes after the adjective: 大两岁 (two years older), 快一些 (a bit faster)."
+    },
+    "example": {
+      "zh": "坐地铁比坐公交车快一些。",
+      "pinyin": "Zuò dìtiě bǐ zuò gōngjiāochē kuài yìxiē.",
+      "it": "La metro è un po' più veloce dell'autobus.",
+      "en": "The underground is a bit faster than the bus."
+    }
+  },
+  {
+    "id": "G125",
+    "ref": 125,
+    "label_zh": "单句：主谓句4：主谓谓语句",
+    "title": {
+      "it": "Argomento + frase: 她个子很高",
+      "en": "Topic + clause: 她个子很高"
+    },
+    "explanation": {
+      "it": "Il predicato può essere una piccola frase: 她 + 个子很高 = è alta (lett. «lei, la statura è alta»).",
+      "en": "The predicate can be a small clause: 她 + 个子很高 = she's tall (lit. 'she, her height is tall')."
+    },
+    "example": {
+      "zh": "她个子很高。",
+      "pinyin": "Tā gèzi hěn gāo.",
+      "it": "È molto alta.",
+      "en": "She's very tall."
+    }
+  },
+  {
+    "id": "G126",
+    "ref": 126,
+    "label_zh": "疑问句：用“还是”连接的选择问句",
+    "title": {
+      "it": "Domande con 还是: o…?",
+      "en": "Questions with 还是: or…?"
+    },
+    "explanation": {
+      "it": "Per far scegliere tra due cose in una domanda si usa 还是: 你喝茶还是喝咖啡?",
+      "en": "To ask someone to choose between two things, use 还是: 你喝茶还是喝咖啡?"
+    },
+    "example": {
+      "zh": "你喝红茶还是喝绿茶？",
+      "pinyin": "Nǐ hē hóngchá háishi hē lǜchá?",
+      "it": "Bevi tè nero o tè verde?",
+      "en": "Will you have black tea or green tea?"
+    }
+  },
+  {
+    "id": "G127",
+    "ref": 127,
+    "label_zh": "祈使句：用“别”的祈使句",
+    "title": {
+      "it": "Ordini negativi con 别",
+      "en": "Negative commands with 别"
+    },
+    "explanation": {
+      "it": "别 + verbo (+ 了) è il modo più comune per dire a qualcuno di non fare qualcosa: 别忘了! (non dimenticare!).",
+      "en": "别 + verb (+ 了) is the usual way to tell someone not to do something: 别忘了! (don't forget!)."
+    },
+    "example": {
+      "zh": "别忘了，明天有考试。",
+      "pinyin": "Bié wàng le, míngtiān yǒu kǎoshì.",
+      "it": "Non dimenticare, domani c'è l'esame.",
+      "en": "Don't forget, there's an exam tomorrow."
+    }
+  },
+  {
+    "id": "G128",
+    "ref": 128,
+    "label_zh": "“是”字句2：表示说明或特征",
+    "title": {
+      "it": "是…的 per descrivere",
+      "en": "是…的 for describing"
+    },
+    "explanation": {
+      "it": "是 + aggettivo + 的 descrive una caratteristica: 这件衣服是新的 (questo vestito è nuovo).",
+      "en": "是 + adjective + 的 describes a feature: 这件衣服是新的 (this piece of clothing is new)."
+    },
+    "example": {
+      "zh": "这块手表是坏的。",
+      "pinyin": "Zhè kuài shǒubiǎo shì huài de.",
+      "it": "Questo orologio è rotto.",
+      "en": "This watch is broken."
+    }
+  },
+  {
+    "id": "G129",
+    "ref": 129,
+    "label_zh": "“有”字句2：表示达到",
+    "title": {
+      "it": "有: arrivare a una misura",
+      "en": "有: reaching an amount"
+    },
+    "explanation": {
+      "it": "有 + quantità chiede o dice se si arriva a una certa misura: 他有三十岁吗? (avrà trent'anni?).",
+      "en": "有 + amount asks or says whether something reaches a certain measure: 他有三十岁吗? (is he thirty yet?)."
+    },
+    "example": {
+      "zh": "这些东西有一万块钱吗？",
+      "pinyin": "Zhèxiē dōngxi yǒu yíwàn kuài qián ma?",
+      "it": "Queste cose arrivano a diecimila yuan?",
+      "en": "Do these things come to ten thousand yuan?"
+    }
+  },
+  {
+    "id": "G130",
+    "ref": 130,
+    "label_zh": "存现句2：处所+动词+着(+数量短语)+名词",
+    "title": {
+      "it": "Luogo + verbo + 着 + cosa",
+      "en": "Place + verb + 着 + thing"
+    },
+    "explanation": {
+      "it": "Per dire cosa c'è in un posto: luogo + verbo + 着 + quantità + nome. 门口站着一个人 = all'ingresso c'è una persona in piedi.",
+      "en": "To say what is in a place: place + verb + 着 + amount + noun. 门口站着一个人 = someone is standing at the door."
+    },
+    "example": {
+      "zh": "教室里坐着很多学生。",
+      "pinyin": "Jiàoshì li zuò zhe hěn duō xuésheng.",
+      "it": "In aula sono seduti molti studenti.",
+      "en": "Many students are sitting in the classroom."
+    }
+  },
+  {
+    "id": "G131",
+    "ref": 131,
+    "label_zh": "比较句1：A比B+形容词",
+    "title": {
+      "it": "A 比 B + aggettivo",
+      "en": "A 比 B + adjective"
+    },
+    "explanation": {
+      "it": "È la struttura base del paragone. La negazione si fa con 没有: A 没有 B + aggettivo.",
+      "en": "This is the basic comparison pattern. The negative uses 没有: A 没有 B + adjective."
+    },
+    "example": {
+      "zh": "姐姐比我高。",
+      "pinyin": "Jiějie bǐ wǒ gāo.",
+      "it": "Mia sorella è più alta di me.",
+      "en": "My older sister is taller than me."
+    }
+  },
+  {
+    "id": "G132",
+    "ref": 132,
+    "label_zh": "比较句1：A比B+形容词+数量补语/程度补语",
+    "title": {
+      "it": "比: di quanto",
+      "en": "比: by how much"
+    },
+    "explanation": {
+      "it": "Dopo l'aggettivo si può dire di quanto: 一点儿 (un po'), 多了 / 得多 (molto), o un numero: 大两岁.",
+      "en": "After the adjective you can say by how much: 一点儿 (a bit), 多了 / 得多 (much), or a number: 大两岁."
+    },
+    "example": {
+      "zh": "今天比昨天冷多了。",
+      "pinyin": "Jīntiān bǐ zuótiān lěng duō le.",
+      "it": "Oggi fa molto più freddo di ieri.",
+      "en": "It's much colder today than yesterday."
+    }
+  },
+  {
+    "id": "G133",
+    "ref": 133,
+    "label_zh": "比较句1：A有/没有B（+这么/那么）+形容词",
+    "title": {
+      "it": "A 没有 B (那么) + aggettivo",
+      "en": "A 没有 B (那么) + adjective"
+    },
+    "explanation": {
+      "it": "A 有 B + aggettivo = A è come B; A 没有 B (那么) + aggettivo = A non è così… come B.",
+      "en": "A 有 B + adjective = A is as… as B; A 没有 B (那么) + adjective = A is not as… as B."
+    },
+    "example": {
+      "zh": "今天没有昨天那么冷。",
+      "pinyin": "Jīntiān méiyǒu zuótiān nàme lěng.",
+      "it": "Oggi non fa freddo come ieri.",
+      "en": "Today isn't as cold as yesterday."
+    }
+  },
+  {
+    "id": "G134",
+    "ref": 134,
+    "label_zh": "比较句1：A比B+动词+得+形容词/A+动词+得+比+B+形容词",
+    "title": {
+      "it": "比 con 得: chi lo fa meglio",
+      "en": "比 with 得: who does it better"
+    },
+    "explanation": {
+      "it": "Per confrontare come si fa un'azione: A 比 B + verbo + 得 + aggettivo, oppure A + verbo + 得 + 比 B + aggettivo.",
+      "en": "To compare how an action is done: A 比 B + verb + 得 + adjective, or A + verb + 得 + 比 B + adjective."
+    },
+    "example": {
+      "zh": "她考得比我好。",
+      "pinyin": "Tā kǎo de bǐ wǒ hǎo.",
+      "it": "Le è andato l'esame meglio che a me.",
+      "en": "She did better than me in the exam."
+    }
+  },
+  {
+    "id": "G135",
+    "ref": 135,
+    "label_zh": "“是……的”句1：强调时间、地点、方式、动作者",
+    "title": {
+      "it": "是…的: quando, dove, come",
+      "en": "是…的: when, where, how"
+    },
+    "explanation": {
+      "it": "Per un fatto già avvenuto, 是…的 mette in risalto quando, dove, come o chi: 我是去年来的 (sono venuto l'anno scorso).",
+      "en": "For something that has already happened, 是…的 highlights when, where, how or who: 我是去年来的 (I came last year)."
+    },
+    "example": {
+      "zh": "我是去年九月来中国的。",
+      "pinyin": "Wǒ shì qùnián jiǔ yuè lái Zhōngguó de.",
+      "it": "Sono venuto in Cina lo scorso settembre.",
+      "en": "I came to China last September."
+    }
+  },
+  {
+    "id": "G136",
+    "ref": 136,
+    "label_zh": "兼语句1：表使令：主语+请/叫/让……+宾语1+动词+宾语2",
+    "title": {
+      "it": "请, 叫, 让 + persona + verbo",
+      "en": "请, 叫, 让 + person + verb"
+    },
+    "explanation": {
+      "it": "Per far fare qualcosa a qualcuno: 请 (invitare, gentile), 叫 (dire di), 让 (far fare, lasciare) + persona + verbo.",
+      "en": "To get someone to do something: 请 (invite, polite), 叫 (tell to), 让 (make, let) + person + verb."
+    },
+    "example": {
+      "zh": "老师请我介绍一下自己。",
+      "pinyin": "Lǎoshī qǐng wǒ jièshào yíxià zìjǐ.",
+      "it": "Il professore mi chiede di presentarmi.",
+      "en": "The teacher asks me to introduce myself."
+    }
+  },
+  {
+    "id": "G137",
+    "ref": 137,
+    "label_zh": "双宾语句2：主语+动词+给+宾语1+宾语2",
+    "title": {
+      "it": "送给 + persona + cosa",
+      "en": "送给 + person + thing"
+    },
+    "explanation": {
+      "it": "Con verbi come 送 e 卖, 给 introduce chi riceve, poi viene la cosa: 送给我一本书 (mi regala un libro).",
+      "en": "With verbs like 送 and 卖, 给 introduces who receives, then comes the thing: 送给我一本书 (gives me a book)."
+    },
+    "example": {
+      "zh": "爸爸送给我一个新手机。",
+      "pinyin": "Bàba sòng gěi wǒ yí gè xīn shǒujī.",
+      "it": "Papà mi ha regalato un cellulare nuovo.",
+      "en": "Dad gave me a new phone."
+    }
+  },
+  {
+    "id": "G138",
+    "ref": 138,
+    "label_zh": "选择复句：（是）……，还是……",
+    "title": {
+      "it": "(是)…, 还是…?",
+      "en": "(是)…, 还是…?"
+    },
+    "explanation": {
+      "it": "Una domanda a scelta può cominciare con 是: 你是喝茶，还是喝咖啡? Il 是 si può omettere.",
+      "en": "A choice question can start with 是: 你是喝茶，还是喝咖啡? 是 can be left out."
+    },
+    "example": {
+      "zh": "你是喜欢咖啡，还是喜欢奶茶？",
+      "pinyin": "Nǐ shì xǐhuan kāfēi, háishi xǐhuan nǎichá?",
+      "it": "Ti piace di più il caffè o il tè al latte?",
+      "en": "Do you prefer coffee or milk tea?"
+    }
+  },
+  {
+    "id": "G139",
+    "ref": 139,
+    "label_zh": "转折复句：虽然……，但是……",
+    "title": {
+      "it": "虽然…, 但是…: anche se",
+      "en": "虽然…, 但是…: although"
+    },
+    "explanation": {
+      "it": "虽然 (anche se) apre la prima frase e 但是 o 但 la seconda. In cinese si usano tutti e due.",
+      "en": "虽然 (although) opens the first clause and 但是 or 但 the second. Chinese uses both."
+    },
+    "example": {
+      "zh": "虽然有点儿贵，但是很好吃。",
+      "pinyin": "Suīrán yǒudiǎnr guì, dànshì hěn hǎochī.",
+      "it": "Anche se è un po' caro, è buonissimo.",
+      "en": "Although it's a bit expensive, it's delicious."
+    }
+  },
+  {
+    "id": "G140",
+    "ref": 140,
+    "label_zh": "因果复句：因为……，所以……",
+    "title": {
+      "it": "因为…, 所以…",
+      "en": "因为…, 所以…"
+    },
+    "explanation": {
+      "it": "因为 introduce la causa, 所以 la conseguenza. In cinese spesso si usano tutti e due.",
+      "en": "因为 introduces the cause, 所以 the result. Chinese often uses both."
+    },
+    "example": {
+      "zh": "因为机票太贵了，所以我坐火车去。",
+      "pinyin": "Yīnwèi jīpiào tài guì le, suǒyǐ wǒ zuò huǒchē qù.",
+      "it": "Siccome il biglietto aereo costa troppo, ci vado in treno.",
+      "en": "Because the plane ticket is too expensive, I'm going by train."
+    }
+  },
+  {
+    "id": "G141",
+    "ref": 141,
+    "label_zh": "紧缩复句：一……就……",
+    "title": {
+      "it": "一…就…: appena…",
+      "en": "一…就…: as soon as…"
+    },
+    "explanation": {
+      "it": "一 + prima azione, 就 + seconda azione: la seconda segue subito la prima.",
+      "en": "一 + first action, 就 + second action: the second follows right after the first."
+    },
+    "example": {
+      "zh": "我一到家就吃饭。",
+      "pinyin": "Wǒ yí dào jiā jiù chī fàn.",
+      "it": "Appena arrivo a casa, mangio.",
+      "en": "As soon as I get home, I eat."
+    }
+  },
+  {
+    "id": "G142",
+    "ref": 142,
+    "label_zh": "持续态：动词+着：表示状态的持续",
+    "title": {
+      "it": "开着, 坐着: uno stato",
+      "en": "开着, 坐着: a state"
+    },
+    "explanation": {
+      "it": "Verbo + 着 indica lo stato che resta dopo un'azione: 门开着 (la porta è aperta), 坐着 (stare seduto).",
+      "en": "Verb + 着 shows the state left by an action: 门开着 (the door is open), 坐着 (be sitting)."
+    },
+    "example": {
+      "zh": "门开着，你进去吧。",
+      "pinyin": "Mén kāi zhe, nǐ jìnqù ba.",
+      "it": "La porta è aperta, entra pure.",
+      "en": "The door's open, go on in."
+    }
+  },
+  {
+    "id": "G143",
+    "ref": 143,
+    "label_zh": "持续态：动词+着：表示动作的持续",
+    "title": {
+      "it": "正…着呢: un'azione in corso",
+      "en": "正…着呢: an ongoing action"
+    },
+    "explanation": {
+      "it": "Con 正 e 呢, verbo + 着 descrive un'azione che si sta svolgendo: 他们正吃着饭呢 (stanno mangiando).",
+      "en": "With 正 and 呢, verb + 着 describes an action in progress: 他们正吃着饭呢 (they're eating)."
+    },
+    "example": {
+      "zh": "他们正吃着饭呢。",
+      "pinyin": "Tāmen zhèng chī zhe fàn ne.",
+      "it": "Stanno mangiando.",
+      "en": "They're eating right now."
+    }
+  },
+  {
+    "id": "G144",
+    "ref": 144,
+    "label_zh": "经历态：用动态助词“过”表示",
+    "title": {
+      "it": "Mai fatto: 没有…过",
+      "en": "Never done: 没有…过"
+    },
+    "explanation": {
+      "it": "Per dire che non si è mai fatto qualcosa: 没有 + verbo + 过, spesso con 还 (non ancora).",
+      "en": "To say you have never done something: 没有 + verb + 过, often with 还 (not yet)."
+    },
+    "example": {
+      "zh": "我还没有踢过足球。",
+      "pinyin": "Wǒ hái méiyǒu tī guo zúqiú.",
+      "it": "Non ho mai giocato a calcio.",
+      "en": "I've never played football."
+    }
+  },
+  {
+    "id": "G145",
+    "ref": 145,
+    "label_zh": "数的表达法：序数表示法2：数词+量词",
+    "title": {
+      "it": "Numero + classificatore come ordinale",
+      "en": "Number + measure word as an ordinal"
+    },
+    "explanation": {
+      "it": "Per piani, autobus e stanze il numero da solo fa da ordinale, senza 第: 三楼 (terzo piano), 304路 (linea 304).",
+      "en": "For floors, buses and rooms the number alone works as an ordinal, without 第: 三楼 (third floor), 304路 (bus 304)."
+    },
+    "example": {
+      "zh": "我家在三楼。",
+      "pinyin": "Wǒ jiā zài sān lóu.",
+      "it": "Abito al terzo piano.",
+      "en": "I live on the third floor."
+    }
+  },
+  {
+    "id": "G146",
+    "ref": 146,
+    "label_zh": "数的表达法：概数表达法1：用“几”表示概数",
+    "title": {
+      "it": "几: alcuni",
+      "en": "几: a few, several"
+    },
+    "explanation": {
+      "it": "In una frase affermativa 几 significa «alcuni, qualche»: 几个人, 几百名学生 (qualche centinaio di studenti).",
+      "en": "In a statement 几 means 'a few, several': 几个人, 几百名学生 (a few hundred students)."
+    },
+    "example": {
+      "zh": "我们学校有几百名外国学生。",
+      "pinyin": "Wǒmen xuéxiào yǒu jǐ bǎi míng wàiguó xuésheng.",
+      "it": "Nella nostra scuola ci sono qualche centinaio di studenti stranieri.",
+      "en": "Our school has a few hundred foreign students."
+    }
+  },
+  {
+    "id": "G147",
+    "ref": 147,
+    "label_zh": "数的表达法：概数表达法1：数词+多+量词",
+    "title": {
+      "it": "二十多个: più di venti",
+      "en": "二十多个: over twenty"
+    },
+    "explanation": {
+      "it": "Numero tondo + 多 + classificatore = «più di»: 二十多个学生 (più di venti studenti), 五千多块 (più di cinquemila yuan).",
+      "en": "Round number + 多 + measure word = 'over': 二十多个学生 (over twenty students), 五千多块 (over five thousand yuan)."
+    },
+    "example": {
+      "zh": "教室里有二十多个学生。",
+      "pinyin": "Jiàoshì li yǒu èrshí duō gè xuésheng.",
+      "it": "In aula ci sono più di venti studenti.",
+      "en": "There are over twenty students in the classroom."
+    }
+  },
+  {
+    "id": "G148",
+    "ref": 148,
+    "label_zh": "数的表达法：概数表达法1：数词+量词+多",
+    "title": {
+      "it": "三年多: più di tre anni",
+      "en": "三年多: over three years"
+    },
+    "explanation": {
+      "it": "Con i numeri sotto il dieci, 多 va dopo il classificatore: 三年多 (più di tre anni), 六岁多 (più di sei anni).",
+      "en": "With numbers under ten, 多 goes after the measure word: 三年多 (over three years), 六岁多 (over six years old)."
+    },
+    "example": {
+      "zh": "我来中国已经三年多了。",
+      "pinyin": "Wǒ lái Zhōngguó yǐjīng sān nián duō le.",
+      "it": "Sono in Cina da più di tre anni.",
+      "en": "I've been in China for over three years."
+    }
+  }
+]

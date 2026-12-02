@@ -1,0 +1,323 @@
+# HSK 4 course structure, based on the 2025 HSK syllabus (1000 new words, 95 grammar points).
+# Edit this file by hand, then run:  python -I -X utf8 tools/build_course.py --level 4
+#   unit:   <id> | <icon character> | <title in Italian> | <title in English> | tasks: <syllabus task numbers>
+#   goal:   <can-do goal in Italian> | <can-do goal in English>
+#   lesson: <title in Italian> | <title in English> | grammar: <grammar ids from grammar.json>
+#   words:  <words introduced in the lesson, separated by spaces>
+# Unit ids continue the HSK 3 numbering (u24-u40). The HSK 1-3 words are known and can be used anywhere.
+unit:   u41 | 家 | Famiglia e generazioni | Family and generations | tasks:
+goal:   Parli dei tuoi familiari, delle età della vita e delle differenze tra generazioni. | Talk about your family, the stages of life and the differences between generations.
+lesson: Genitori e figli | Parents and children | grammar: G299
+words:  父母 父亲 母亲 父子 父女 母子 母女 家长 家庭
+lesson: Parenti | Relatives | grammar: G286
+words:  孙子 孙女 兄弟 亲戚 俩 老家 家乡 姑娘 小伙子
+lesson: Le età della vita | The stages of life | grammar: G277
+words:  儿童 童年 少年 青年 中年 老年 年龄 一生 人生
+lesson: Uomini e donne | Men and women | grammar: G300
+words:  男士 男性 女性 性别 性 者 生 生命 死
+unit:   u42 | 性 | Carattere e aspetto | Character and looks | tasks:
+goal:   Descrivi il carattere e l'aspetto delle persone, con pregi e difetti. | Describe people's character and looks, with their strengths and weaknesses.
+lesson: Che tipo è? | What is he like? | grammar: G245
+words:  性格 脾气 诚实 害羞 活泼 幽默 勇敢 敢
+lesson: Pregi e difetti | Strengths and weaknesses | grammar: G301
+words:  优点 缺点 粗心 细心 仔细 耐心 懒 笨 粗 细
+lesson: Atteggiamenti | Attitudes | grammar: G302
+words:  态度 积极 冷静 自信 骄傲 得意 礼貌 客气 友好
+lesson: L'aspetto | Looks | grammar: G303
+words:  帅 美 美丽 样子 印象 皮肤 戴 镜子 眼镜
+unit:   u43 | 心 | Sentimenti | Feelings | tasks:
+goal:   Esprimi emozioni, gratitudine e scuse, e racconti cosa ti ha commosso. | Express emotions, thanks and apologies, and tell what moved you.
+lesson: Emozioni forti | Strong emotions | grammar: G295
+words:  感动 感人 激动 兴奋 紧张 吃惊 竟然 厉害
+lesson: Giorni tristi | Sad days | grammar: G281
+words:  伤心 失望 难受 烦 烦恼 后悔 难忘 心 心情
+lesson: Amore e amicizia | Love and friendship | grammar: G289
+words:  爱情 爱心 浪漫 约会 友情 友谊 感情 内心 幸福 愉快
+lesson: Mi piace, non mi piace | Likes and dislikes | grammar: G285
+words:  羡慕 讨厌 无聊 有趣 好笑 笑话 开玩笑 受不了 感觉 感受
+lesson: Grazie e scusa (1) | Thanks and sorry (1) | grammar:
+words:  感谢 表示 祝 祝贺 庆祝 红包
+lesson: Grazie e scusa (2) | Thanks and sorry (2) | grammar: G267
+words:  抱 抱歉 道歉 原谅 误会 嗯
+unit:   u44 | 身 | Corpo e salute | Body and health | tasks:
+goal:   Descrivi come ti senti, parli con il medico e delle tue abitudini sane. | Say how you feel, talk to a doctor and about healthy habits.
+lesson: Il corpo (1) | The body (1) | grammar:
+words:  鼻子 胳膊 肚子 血 汗 全身
+lesson: Il corpo (2) | The body (2) | grammar: G248
+words:  身 力气 抬 抬头 点头
+lesson: Dal medico | At the doctor's | grammar: G296
+words:  大夫 护士 体检 体温 体重 打针 咳 咳嗽 头痛 痛
+lesson: Stare bene | Keeping well | grammar: G293
+words:  健身 健身房 散步 放松 受伤 困 醒 做梦 梦 晚安
+unit:   u45 | 味 | Cibo e sapori | Food and flavours | tasks:
+goal:   Descrivi sapori e piatti, cucini e ordini da mangiare e da bere. | Describe flavours and dishes, cook, and order food and drinks.
+lesson: I sapori | Flavours | grammar: G268
+words:  味 味道 辣 咸 酸 苦 香 鲜 盐 油
+lesson: In cucina | In the kitchen | grammar: G290
+words:  厨房 厨师 刀 烤 汤 熟 馒头 西红柿 月饼 饼干
+lesson: Da bere | Drinks | grammar: G271
+words:  白酒 葡萄酒 葡萄 果汁 汽水 酸奶 茶叶 干杯 巧克力
+lesson: Mangiare fuori (1) | Eating out (1) | grammar:
+words:  餐厅 食堂 快餐 中餐 早餐 午餐 晚餐
+lesson: Mangiare fuori (2) | Eating out (2) | grammar: G294
+words:  聚餐 顿 小吃 美食 零食 食物 食品
+unit:   u46 | 屋 | La casa | Home | tasks:
+goal:   Descrivi la tua casa, le faccende di casa e parli di affitto e riparazioni. | Describe your home and housework, and talk about rent and repairs.
+lesson: Le stanze | The rooms | grammar: G291
+words:  客厅 窗 窗户 院子 家具 钥匙 桶 盒子 袋子
+lesson: Le faccende | Housework | grammar: G282
+words:  擦 收拾 整理 扔 垃圾 卫生 乱 弄
+lesson: Riparare | Repairs | grammar: G284
+words:  修 修理 装 挂 掉 破 推 拉 压
+lesson: In affitto | Renting | grammar: G292
+words:  房东 房租 租 出租 入住 上门 毛巾 牙膏 纸巾
+unit:   u47 | 买 | Fare acquisti | Shopping | tasks:
+goal:   Confronti prezzi, compri online e nei negozi, paghi e parli di risparmio. | Compare prices, shop online and in stores, pay and talk about saving money.
+lesson: I prezzi | Prices | grammar: G273
+words:  价格 价钱 高价 低价 打折 降价 费 费用 免费 收费
+lesson: Comprare | Buying | grammar:
+words:  购买 购物 网购 逛 顾客 商品 货 质量 牌子 牌
+lesson: Pagare | Paying | grammar: G275
+words:  付 支付 现金 零钱 零花钱 扫码 结账 存 节约 浪费
+lesson: I vestiti | Clothes | grammar:
+words:  毛衣 外套 袜子 帽子 皮鞋 脱 适合 合格
+unit:   u48 | 工 | Il lavoro | Work | tasks:
+goal:   Parli del tuo lavoro, cerchi un impiego, descrivi mestieri, compiti e risultati. | Talk about your job, look for work, describe professions, tasks and results.
+lesson: In ufficio (1) | At the office (1) | grammar:
+words:  单位 部门 办公 办事 办理 加班
+lesson: In ufficio (2) | At the office (2) | grammar: G280
+words:  出差 文件 打印 打印机 复印
+lesson: Cercare lavoro (1) | Looking for work (1) | grammar:
+words:  招聘 应聘 面试 申请 职业 专业
+lesson: Cercare lavoro (2) | Looking for work (2) | grammar: G287
+words:  打工 工资 收入 奖金 赚
+lesson: I mestieri | Jobs | grammar: G305
+words:  工人 工厂 厂 师傅 律师 记者 警察 交警 售票员 院长
+lesson: Responsabilità | Responsibilities | grammar: G298
+words:  负责 负责人 责任 任务 人员 管 管理 安排 计划 总结
+lesson: Successi e fallimenti | Success and failure | grammar: G309
+words:  生意 经济 市场 竞争 成功 失败 获得 取得 达到 目标
+unit:   u49 | 学 | Studiare | Studying | tasks:
+goal:   Parli di università, esami e lezioni, e di come impari il cinese. | Talk about university, exams and classes, and how you learn Chinese.
+lesson: All'università | At university | grammar:
+words:  本科 博士 硕士 研究生 研究 学院 学费 奖学金 毕业 毕业生
+lesson: Gli esami | Exams | grammar: G332
+words:  高考 报考 报名 考生 笔试 试题 分数 答 答案
+lesson: Le lezioni (1) | Classes (1) | grammar:
+words:  课程 课堂 功课 预习 自习 自学
+lesson: Le lezioni (2) | Classes (2) | grammar: G335
+words:  作文 点名 期中 期末 期
+lesson: La lingua | Language | grammar: G336
+words:  语法 口语 听力 词语 阅读 普通话 流利 文字 翻译 说法
+lesson: Il sapere (1) | Knowledge (1) | grammar:
+words:  知识 能力 基础 技术 科技 科学
+lesson: Il sapere (2) | Knowledge (2) | grammar: G269
+words:  教育 教学 教师 教授 教练
+unit:   u50 | 行 | Viaggiare | Travelling | tasks:
+goal:   Prendi aerei, treni e auto, ti orienti per strada e organizzi una vacanza. | Take planes, trains and cars, find your way and plan a holiday.
+lesson: In aereo | Flying | grammar: G337
+words:  航班 登机 安检 降落 转机 签证 国籍 旅客 乘客
+lesson: Treni e pullman | Trains and coaches | grammar:
+words:  动车 大巴 乘 乘坐 换乘 时间表 出行 外出 列 趟
+lesson: In macchina | By car | grammar:
+words:  车速 车位 停车 停车场 堵车 加油 加油站 公路 高速 电动车
+lesson: Per strada | In the street | grammar:
+words:  道路 街道 十字路口 桥 对面 前方 路过 交通 距离 公里
+lesson: In vacanza (1) | On holiday (1) | grammar:
+words:  旅行 旅馆 导游 景点 景区 景色
+lesson: In vacanza (2) | On holiday (2) | grammar:
+words:  风景 美景 度假 游玩 目的地
+unit:   u51 | 天 | Natura e clima | Nature and climate | tasks:
+goal:   Descrivi paesaggi, animali e clima, e parli di ambiente. | Describe landscapes, animals and climate, and talk about the environment.
+lesson: La natura | Nature | grammar:
+words:  大自然 自然 地球 海洋 江 森林 树林 植物 叶子 土
+lesson: Il cielo | The sky | grammar:
+words:  云 星星 阳光 亮 火 烟 着火 吹
+lesson: Il clima (1) | Climate (1) | grammar:
+words:  气候 气温 温度 低温 高温 降温
+lesson: Il clima (2) | Climate (2) | grammar: G339
+words:  寒冷 暖和 凉 摄氏度 零下
+lesson: L'ambiente | The environment | grammar:
+words:  熊 老虎 环保 污染 保护 空气 危险 远离
+unit:   u52 | 网 | Internet e media | Internet and media | tasks:
+goal:   Usi internet e i messaggi, ricevi notizie e parli di radio e TV. | Use the internet and messages, get news, and talk about radio and TV.
+lesson: Online | Online | grammar:
+words:  互联网 网页 网址 网友 视频 线上 线下 密码 信号
+lesson: Messaggi | Messages | grammar:
+words:  短信 信息 消息 发送 回复 回信 转发 通知 寄 快递
+lesson: Radio e TV | Radio and TV | grammar:
+words:  广播 广告 播放 收听 电视剧 观看 观众 听众 发出
+unit:   u53 | 艺 | Arte, libri e sport | Arts, books and sport | tasks:
+goal:   Parli di spettacoli, musica, letture e sport, e commenti una partita. | Talk about shows, music, reading and sport, and comment on a match.
+lesson: Spettacoli | Shows | grammar: G249
+words:  话剧 京剧 剧院 演 演出 演员 演唱 歌手 歌声 场
+lesson: Musica e arte | Music and art | grammar:
+words:  钢琴 琴 弹 艺术 作品 幅 图 图片 拍
+lesson: Libri | Books | grammar:
+words:  小说 杂志 文章 篇 作家 作者 读者 首 部
+lesson: Lo sport (1) | Sport (1) | grammar:
+words:  排球 乒乓球 球队 球迷 队 队员 队长
+lesson: Lo sport (2) | Sport (2) | grammar:
+words:  大赛 参赛 赢 赢得 输 打败
+unit:   u54 | 社 | La società | Society | tasks:
+goal:   Parli di città e campagna, regole e leggi, e del mondo. | Talk about town and country, rules and laws, and the world.
+lesson: Città e campagna | Town and country | grammar:
+words:  城 村 农村 郊区 市区 区 省 首都 民族 社会
+lesson: Regole e leggi (1) | Rules and laws (1) | grammar:
+words:  法 法律 规定 禁止 允许 标准 条件
+lesson: Regole e leggi (2) | Rules and laws (2) | grammar:
+words:  符合 严格 证 证件 身份证 证明
+lesson: Il mondo (1) | The world (1) | grammar:
+words:  公共 国际 世纪 全球 亚洲 东部
+lesson: Il mondo (2) | The world (2) | grammar:
+words:  西部 南部 北部 各地 使馆
+unit:   u55 | 想 | Opinioni e idee | Opinions and ideas | tasks:
+goal:   Dai la tua opinione, discuti, porti esempi e prendi decisioni. | Give your opinion, discuss, give examples and make decisions.
+lesson: Opinioni | Opinions | grammar:
+words:  看法 想法 意见 主意 建议 反对 支持 怀疑 判断
+lesson: Pensare | Thinking | grammar:
+words:  考虑 估计 猜 理解 解释 说明 说明书 肯定 确实
+lesson: Discutere (1) | Discussing (1) | grammar:
+words:  讨论 商量 谈 交流 提 提出
+lesson: Discutere (2) | Discussing (2) | grammar:
+words:  提到 指 指出 举例 例如 例子
+lesson: Decidere | Deciding | grammar: G304
+words:  定 放弃 拒绝 答应 接受 邀请 陪 鼓励 批评 表扬
+unit:   u56 | 时 | Il tempo | Time | tasks:
+goal:   Parli di date, scadenze e ritardi, e di prima, dopo e adesso. | Talk about dates, deadlines and delays, and about before, after and now.
+lesson: Date e vacanze (1) | Dates and holidays (1) | grammar:
+words:  日期 月份 年底 末 假日 节假日 寒假
+lesson: Date e vacanze (2) | Dates and holidays (2) | grammar: G274
+words:  暑假 日子 夜 夜晚 早晨 秒
+lesson: Prima e dopo | Before and after | grammar:
+words:  之前 之后 当时 将来 今后 目前 暂时 从此 同时 前后
+lesson: In orario (1) | On time (1) | grammar:
+words:  按时 准时 迟 提前 推迟 及时
+lesson: In orario (2) | On time (2) | grammar: G272
+words:  来得及 来不及 赶 赶上 错过
+lesson: Veloce (1) | Fast (1) | grammar:
+words:  赶紧 赶快 快速 速度 加快 忽然
+lesson: Veloce (2) | Fast (2) | grammar: G252
+words:  不断 继续 停 停止 暂停
+unit:   u57 | 数 | Quantità e misure | Quantities and measures | tasks:
+goal:   Esprimi quantità, misure e cambiamenti di numeri. | Express quantities, measures and changes in numbers.
+lesson: Quanti? (1) | How many? (1) | grammar:
+words:  数 数量 数字 人数 多数 少数 少量
+lesson: Quanti? (2) | How many? (2) | grammar:
+words:  大量 许多 全部 所有 整 整个 一切
+lesson: Misure (1) | Measures (1) | grammar:
+words:  克 千克 倍 量 份 片 台
+lesson: Misure (2) | Measures (2) | grammar: G247 G338
+words:  棵 座 道 项 大约 左右
+lesson: Di più, di meno (1) | More and less (1) | grammar:
+words:  增加 增长 减 减少 减轻 降 降低
+lesson: Di più, di meno (2) | More and less (2) | grammar:
+words:  下降 超过 高于 低于 缺 缺少
+unit:   u58 | 生 | La vita di tutti i giorni | Everyday life | tasks:
+goal:   Racconti la tua giornata, le esperienze passate e i tuoi programmi. | Tell about your day, past experiences and your plans.
+lesson: La giornata | The day | grammar:
+words:  日常 平常 日记 偶尔 往往 老是 好好 随便 顺便 正好
+lesson: Esperienze | Experiences | grammar:
+words:  经历 经验 回忆 过程 结果 原因 效果 作用 起到
+lesson: Sogni e progetti | Dreams and plans | grammar:
+words:  梦想 理想 目的 将要 将 信心 养成 留 留下 永远
+lesson: Problemi | Problems | grammar:
+words:  麻烦 困难 压力 辛苦 打扰 严重 关键 重点 情况 错误
+unit:   u59 | 友 | Persone e incontri | People and encounters | tasks:
+goal:   Saluti, partecipi a incontri e feste, e mantieni i rapporti con gli altri. | Greet people, join meetings and parties, and keep in touch with others.
+lesson: Incontri | Meetings | grammar: G279
+words:  打招呼 对方 各位 会员 聚 聚会 活动 举办 举行 够
+lesson: Rapporti | Relationships | grammar: G254
+words:  联系 提醒 尊重 重视 熟悉 适应 交 互相 相互 故意
+lesson: Feste e premi | Parties and prizes | grammar: G306
+words:  热闹 精彩 鲜花 获奖 奖 排 排队 满 使
+unit:   u60 | 动 | Azioni | Actions | tasks:
+goal:   Descrivi azioni e movimenti, sbrighi pratiche e racconti cosa cambia. | Describe actions and movements, deal with forms and tell what changes.
+lesson: Movimenti (1) | Movements (1) | grammar:
+words:  躺 敲 喊 闻 吸 响
+lesson: Movimenti (2) | Movements (2) | grammar:
+words:  倒 落 流 转 背 背包
+lesson: Moduli e servizi (1) | Forms and services (1) | grammar:
+words:  取 取消 订 填写 查看 查找
+lesson: Moduli e servizi (2) | Forms and services (2) | grammar: G259
+words:  提供 使用 用来 用于 由
+lesson: Fare e cambiare (1) | Doing and changing (1) | grammar:
+words:  剩 待 算 改 改变 动作
+lesson: Fare e cambiare (2) | Doing and changing (2) | grammar:
+words:  理发 干活儿 通 通过 进行
+lesson: Entrare e uscire (1) | Coming in and going out (1) | grammar:
+words:  入 入口 进入 入学 出口 出现
+lesson: Entrare e uscire (2) | Coming in and going out (2) | grammar:
+words:  到来 加入 推出 失去 产生 引起
+lesson: Pro e contro (1) | Pros and cons (1) | grammar:
+words:  保证 便于 不便 不满 不够 共同
+lesson: Pro e contro (2) | Pros and cons (2) | grammar:
+words:  步 重 感 表现 面对 约
+lesson: Parole dai molti usi | Words with many uses | grammar:
+words:  假 举 空 活 气 顺序 现有 吸引 流行
+unit:   u61 | 物 | Descrivere le cose | Describing things | tasks:
+goal:   Descrivi e confronti oggetti, materiali, luoghi e progetti. | Describe and compare objects, materials, places and projects.
+lesson: Com'è? (1) | What is it like? (1) | grammar:
+words:  厚 深 轻 轻松 强 低 巧
+lesson: Com'è? (2) | What is it like? (2) | grammar: G307
+words:  准 正常 正确 正式 准确 不如
+lesson: Qualità (1) | Qualities (1) | grammar:
+words:  复杂 丰富 多样 普遍 普通 少见
+lesson: Qualità (2) | Qualities (2) | grammar: G308
+words:  著名 优秀 美好 有效 棒 相比
+lesson: Somiglianze e differenze (1) | Similarities and differences (1) | grammar:
+words:  好处 坏处 特点 区别 相同 相反
+lesson: Somiglianze e differenze (2) | Similarities and differences (2) | grammar: G312 G278
+words:  同样 详细 顺利 方面 另
+lesson: Materiali e documenti (1) | Materials and documents (1) | grammar:
+words:  材料 资料 塑料 内容 方式 做法
+lesson: Materiali e documenti (2) | Materials and documents (2) | grammar:
+words:  表 表格 地址 部分 分为
+lesson: Dove si trova (1) | Where it is (1) | grammar:
+words:  大厅 操场 厕所 座位 周围 底 底下
+lesson: Dove si trova (2) | Where it is (2) | grammar:
+words:  内 以内 之间 之中 其中 眼前
+lesson: Progetti di gruppo (1) | Group projects (1) | grammar:
+words:  调查 积累 获取 加强 组 小组
+lesson: Progetti di gruppo (2) | Group projects (2) | grammar:
+words:  师生 参观 功夫 值得 值
+lesson: In realtà | Actually | grammar:
+words:  基本 基本上 实际 实际上 直接 专门 有着 再说 叫作 成为
+unit:   u62 | 但 | Ma, però, anche se | But, however, even if | tasks:
+goal:   Esprimi contrasti, concessioni e condizioni. | Express contrast, concessions and conditions.
+lesson: Ma e però | But and however | grammar: G255 G322 G323
+words:  却 不过 然而 可惜 实在
+lesson: Anche se | Even if | grammar: G321 G324 G333 G334
+words:  尽管 仍 仍然 就是 即使
+lesson: Altrimenti | Otherwise | grammar: G325 G326 G327 G276
+words:  否则 要是 不必 只好 千万
+unit:   u63 | 并 | Collegare le idee | Linking ideas | tasks:
+goal:   Colleghi frasi e idee, aggiungi informazioni e metti in ordine i passaggi. | Link sentences and ideas, add information and put steps in order.
+lesson: E, inoltre | And, moreover | grammar: G263 G318 G310 G283
+words:  并 并且 而 与
+lesson: Non solo | Not only | grammar: G317 G316 G319 G320
+words:  不仅 不光 甚至 连 另外 此外 加上
+lesson: Prima, poi | First, then | grammar: G313 G314 G315 G288
+words:  首先 其次 接着 于是 最终
+unit:   u64 | 因 | Cause e condizioni | Causes and conditions | tasks:
+goal:   Spieghi cause e conseguenze e dici cosa vale in ogni caso. | Explain causes and consequences and say what holds in any case.
+lesson: Perché e quindi | Because and so | grammar: G260 G331 G330 G311
+words:  由于 因此 既然 既 不得不
+lesson: In ogni caso | In any case | grammar: G328 G329 G270 G264
+words:  不管 无论 不论 无 无法 任何
+unit:   u65 | 于 | Preposizioni | Prepositions | tasks:
+goal:   Usi le preposizioni e i pronomi della lingua scritta. | Use the prepositions and pronouns of written Chinese.
+lesson: Secondo, riguardo a | According to, regarding | grammar: G261 G262 G258 G265
+words:  对于 作为 按 按照 自 当 随着 等到
+lesson: Ogni, questo | Each, this | grammar: G246 G266
+words:  各 各个 各种 此 此次 之 从中
+unit:   u66 | 竟 | Avverbi | Adverbs | tasks:
+goal:   Dai sfumature alle frasi: dubbio, sorpresa, frequenza, quantità e grado. | Add nuance to sentences: doubt, surprise, frequency, amount and degree.
+lesson: Dubbi e sorprese | Doubt and surprise | grammar: G257 G297 G256
+words:  究竟 到底 难道 差点儿 也许 恐怕 是否 能否 能够
+lesson: Di nuovo | Again | grammar: G253
+words:  从来 已 再次 重新 本来 原来
+lesson: Quanto | How much | grammar: G251
+words:  共 全 全都 光 仅 仅仅 至少 大大
+lesson: Molto, un po' | Very, a little | grammar: G250
+words:  完全 稍 稍微 十分 更加 多么 尤其 真正

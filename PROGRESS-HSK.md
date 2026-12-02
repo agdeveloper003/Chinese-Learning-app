@@ -1,0 +1,28 @@
+# HSK 2 … 7-9 courses: progress log
+
+Autonomous overnight job (scheduled task `mo-hsk-courses-night`). Updated after every finished step.
+
+## Done
+
+- **Step 1 · syllabus lists.** `data/hsk2025/` = `words.csv` (词汇.csv), `grammar.csv` (语法.csv), README, LICENSE from https://github.com/ofou/HSK3.0 (MIT, mirror of the official 2025 query system). Recorded in `data/README.md`. Official counts: HSK 2 = 200 words / 78 grammar points, HSK 3 = 500 / 96, HSK 4 = 1000 / 95, HSK 5 = 1600 / 70, HSK 6 = 1800 / 50, 7-9 = 5600 / 134.
+- **Step 2 · build.** `tools/build_course.py --level N` works for any level (7 = band 7-9). HSK 1 output (`app/data/course.js`, `content/hsk1/course.json`, `REPORT.md`) verified byte-identical with `cmp` after every change. New in the build: known words of lower levels, context rules for polyphones (过 guo/guò, 得, 地, 着, 长, 只, 打, 还, 种, 干, 玩笑) using the syllabus parts of speech, apostrophes in sentence pinyin (kě'ài) from HSK 2 on, Tatoeba sentences already used by a lower level are skipped (shared ids in the app), authored sentence ids `a{N}-{n}` for N > 1, character count = new characters only.
+- **Step 3 · app integration.** `app/core.js` `buildPath(course, level)`: HSK 1 keeps `u0-l1` / `final`, higher levels have no tones node and `hsk{N}-final`. `app/app.js`: courses merged for lookups, path per level, `S.level` / `S.levels` in the saved state (old saves get level 1), level chip on Home + level picker modal, clickable level row in Profile, course files of opened levels loaded at boot. `READY = [1, 2, 3]` in `app.js` lists the levels with a built course file. i18n strings in it + en. VERSION 1.1.0 in `app.js`, `sw.js`, `?v=` in `index.html`; `sw.js` caches `data/course-hsk{N}.js` (network first, offline copy in the data cache). Browser preview was declined in this unattended run; a Node smoke test with a stub DOM (Home, Profile, Dictionary, word cards, switching 1 → 2 → 3 → 1) passes.
+- **Step 4 · HSK 2.** `content/hsk2/`: 197 words, 12 units u12-u23, 39 lessons, G71-G148, 86 hand-written + 151 Tatoeba sentences. Build: 0 errors, 4 warnings (examples practised a few lessons later, by design). `docs/06-hsk2-course.md`.
+- **Step 5 · HSK 3.** `content/hsk3/`: 491 words, 17 units u24-u40, 63 lessons, G149-G244, 279 hand-written + 265 Tatoeba sentences, 284 new characters (= syllabus). Build: 0 errors, 3 warnings (one personal name in G149, two examples practised later). `docs/07-hsk3-course.md`.
+- **Step 6 · HSK 1 pinyin fix (interactive session, 2 Dec 2026).** Browser check of the level chip and picker done. `LEVEL > 1` guards removed in `build_course.py`: HSK 1 rebuilt, the two 只 zhǐ Tatoeba sentences replaced, apostrophes (nǚ'ér) applied.
+- **Step 7 · HSK 4.** `content/hsk4/`: 990 words, 26 units u41-u66, 132 lessons, G245-G339, 781 hand-written + 278 Tatoeba sentences, 990/990 word examples. Build: 0 errors, 11 warnings (examples practised a few lessons later). `READY = [1, 2, 3, 4]`, VERSION 1.2.0. Checked in the browser: level 4 path loads (159 nodes). `docs/08-hsk4-course.md`.
+- **Step 8 · HSK 5.** `content/hsk5/`: 1579 words, 35 units u67-u101, 174 lessons, G340-G409, 1400 hand-written + 206 Tatoeba sentences, 1579/1579 word examples. Build: 0 errors, 99 warnings (98 examples practised in a later lesson, the 没 of G362). `READY = [1, 2, 3, 4, 5]`, VERSION 1.3.0. Checked in the browser: switching to HSK 5 opens unit u67, no console errors. `docs/09-hsk5-course.md`.
+- **Step 9 · HSK 6.** `content/hsk6/`: 1777 words, 41 units u102-u142, 235 lessons, G410-G459, 1650 hand-written + 132 Tatoeba sentences, 1777/1777 word examples, 413 new characters. Build: 0 errors, 58 warnings (examples practised in a later lesson). `READY = [1, 2, 3, 4, 5, 6]`, VERSION 1.4.0. Checked in the browser: switching to HSK 6 opens unit u102 and the first word card shows its example, no console errors. `docs/10-hsk6-course.md`.
+- **Step 10 · HSK 7-9 (interactive session, 2 Dec 2026).** `content/hsk7/`: 5562 words, 72 units u143-u214, 695 lessons, G460-G593, 5417 hand-written + 106 Tatoeba sentences, 5562/5562 word examples, 1148 new characters. Sentences written in 18 batches and checked until each had 0 problems; about 95 pinyin corrections for polyphones. Build: 0 errors, 197 warnings (188 examples practised in a later lesson, 9 grammar examples whose pattern needs a character that is not a course word). `READY = [1, 2, 3, 4, 5, 6, 7]`, VERSION 1.5.0. Checked in the browser: switching to HSK 7-9 opens unit u143 and the first word card shows its example, no console errors. `docs/11-hsk7-9-course.md`. The generator of `course.txt` and the topic tags stay in `work/hsk7/` (see the doc).
+- **Tests.** `tests/level-checks.js` (shared checks) + `tests/hsk2.test.js` … `tests/hsk7.test.js`. `node --test tests/` → 45/45 pass.
+- **Docs.** README, docs/README.md, data/README.md updated.
+
+## Status
+
+All levels, HSK 1 to 7-9, are done. The scheduled task `mo-hsk-courses-night` is no longer needed.
+
+## Open doubts
+
+- **Homographs / second readings.** A course word is identified by its characters. HSK 2: 点2 = HSK 1 点 (not new), 花1/花2 and 过 guò/guo merged (200 entries = 197 words). HSK 3: 9 entries share characters with lower-level words (得 dé/děi, 地 dì, 过去 "past", 还 huán, 会 "meeting", 站 "to stand", 长 zhǎng, 只 zhǐ) → 491 words. Important readings such as 只 zhǐ and 还 huán therefore have no card of their own. Proposal for the user: sense-aware ids (e.g. `只#2`, displayed as 只) in build, app and saved progress.
+- **Syllabus tasks.** The `tasks:` field of HSK 2+ units is empty: the task list (任务.csv) of the 2025 syllabus was not in the approved downloads.
+- HSK 2 has 123 new characters in the course vs 125 in the syllabus (汉字.csv not downloaded to compare).

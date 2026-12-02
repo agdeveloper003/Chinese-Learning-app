@@ -1,0 +1,1332 @@
+[
+  {
+    "id": "G1",
+    "ref": 1,
+    "label_zh": "前缀：小—、第—",
+    "title": {
+      "it": "Prefissi 小 e 第",
+      "en": "Prefixes 小 and 第"
+    },
+    "explanation": {
+      "it": "小 davanti a un cognome è un modo amichevole di chiamare una persona più giovane (小王). 第 + numero forma gli ordinali (第一 = primo).",
+      "en": "小 before a surname is a friendly way to address a younger person (小王). 第 + number makes an ordinal (第一 = first)."
+    },
+    "example": {
+      "zh": "小王是第一个。",
+      "pinyin": "Xiǎo Wáng shì dì yī gè.",
+      "it": "Xiao Wang è il primo.",
+      "en": "Xiao Wang is the first one."
+    }
+  },
+  {
+    "id": "G2",
+    "ref": 2,
+    "label_zh": "后缀：—们、—边",
+    "title": {
+      "it": "Suffissi 们 e 边",
+      "en": "Suffixes 们 and 边"
+    },
+    "explanation": {
+      "it": "们 forma il plurale dei pronomi e dei nomi di persona (我们, 同学们). 边 indica un lato (这边, 外边).",
+      "en": "们 makes pronouns and nouns for people plural (我们, 同学们). 边 means a side (这边, 外边)."
+    },
+    "example": {
+      "zh": "你们好！我们是学生。",
+      "pinyin": "Nǐmen hǎo! Wǒmen shì xuésheng.",
+      "it": "Ciao a tutti! Siamo studenti.",
+      "en": "Hello, everyone! We are students."
+    }
+  },
+  {
+    "id": "G3",
+    "ref": 3,
+    "label_zh": "方位名词",
+    "title": {
+      "it": "Parole di posizione",
+      "en": "Position words"
+    },
+    "explanation": {
+      "it": "上, 下, 里, 外, 前, 后 indicano la posizione e si mettono dopo il nome: 桌子上 = sul tavolo.",
+      "en": "上, 下, 里, 外, 前, 后 give a position and go after the noun: 桌子上 = on the table."
+    },
+    "example": {
+      "zh": "家里有一只猫。",
+      "pinyin": "Jiā li yǒu yì zhī māo.",
+      "it": "In casa c’è un gatto.",
+      "en": "There is a cat at home."
+    }
+  },
+  {
+    "id": "G4",
+    "ref": 4,
+    "label_zh": "能愿动词：会、能",
+    "title": {
+      "it": "会 e 能: saper fare, potere",
+      "en": "会 and 能: can"
+    },
+    "explanation": {
+      "it": "会 + verbo = saper fare qualcosa che si è imparato. 能 + verbo = essere in grado o avere la possibilità di farlo.",
+      "en": "会 + verb = to know how to do something you have learned. 能 + verb = to be able to, or to have the chance to."
+    },
+    "example": {
+      "zh": "我会说中文。",
+      "pinyin": "Wǒ huì shuō Zhōngwén.",
+      "it": "So parlare cinese.",
+      "en": "I can speak Chinese."
+    }
+  },
+  {
+    "id": "G5",
+    "ref": 5,
+    "label_zh": "能愿动词：想、要",
+    "title": {
+      "it": "想 e 要: volere",
+      "en": "想 and 要: to want"
+    },
+    "explanation": {
+      "it": "想 + verbo = avere voglia di fare qualcosa. 要 + verbo o nome = volere, in modo più deciso.",
+      "en": "想 + verb = to feel like doing something. 要 + verb or noun = to want, more firmly."
+    },
+    "example": {
+      "zh": "我想吃面条儿，他要喝茶。",
+      "pinyin": "Wǒ xiǎng chī miàntiáor, tā yào hē chá.",
+      "it": "Vorrei mangiare dei noodles, lui vuole bere del tè.",
+      "en": "I’d like to eat noodles; he wants to drink tea."
+    }
+  },
+  {
+    "id": "G6",
+    "ref": 6,
+    "label_zh": "能愿动词：可以",
+    "title": {
+      "it": "可以: avere il permesso",
+      "en": "可以: may"
+    },
+    "explanation": {
+      "it": "可以 + verbo = potere (avere il permesso). 不可以 = non si può.",
+      "en": "可以 + verb = may, to be allowed to. 不可以 = not allowed."
+    },
+    "example": {
+      "zh": "我可以吃一个苹果吗？",
+      "pinyin": "Wǒ kěyǐ chī yí gè píngguǒ ma?",
+      "it": "Posso mangiare una mela?",
+      "en": "May I eat an apple?"
+    }
+  },
+  {
+    "id": "G7",
+    "ref": 7,
+    "label_zh": "离合词",
+    "title": {
+      "it": "Verbi separabili",
+      "en": "Separable verbs"
+    },
+    "explanation": {
+      "it": "Verbi come 睡觉, 上课, 看病, 说话 sono formati da verbo + oggetto e in alcune frasi si separano. Per ora basta riconoscerli come un'unica parola.",
+      "en": "Verbs like 睡觉, 上课, 看病, 说话 are built from verb + object and can be split in some sentences. For now, just recognise them as one word."
+    },
+    "example": {
+      "zh": "他去医院看病了。",
+      "pinyin": "Tā qù yīyuàn kànbìng le.",
+      "it": "È andato in ospedale a farsi visitare.",
+      "en": "He went to the hospital to see a doctor."
+    }
+  },
+  {
+    "id": "G8",
+    "ref": 8,
+    "label_zh": "疑问代词",
+    "title": {
+      "it": "Parole interrogative",
+      "en": "Question words"
+    },
+    "explanation": {
+      "it": "什么, 谁, 哪, 哪儿, 几, 多少, 怎么, 怎么样… stanno nello stesso posto della risposta: 你叫什么？→ 我叫小王。 Con 几 si chiedono numeri piccoli, con 多少 quelli grandi.",
+      "en": "什么, 谁, 哪, 哪儿, 几, 多少, 怎么, 怎么样… sit where the answer will be: 你叫什么？→ 我叫小王。 Use 几 for small numbers and 多少 for large ones."
+    },
+    "example": {
+      "zh": "她是谁？她叫什么名字？",
+      "pinyin": "Tā shì shéi? Tā jiào shénme míngzi?",
+      "it": "Chi è lei? Come si chiama?",
+      "en": "Who is she? What is her name?"
+    }
+  },
+  {
+    "id": "G9",
+    "ref": 9,
+    "label_zh": "人称代词",
+    "title": {
+      "it": "Pronomi personali",
+      "en": "Personal pronouns"
+    },
+    "explanation": {
+      "it": "我 io, 你 tu, 您 Lei (cortese), 他 lui, 她 lei, 它 esso. Il plurale si fa con 们: 我们, 你们, 他们. 大家 = tutti.",
+      "en": "我 I, 你 you, 您 you (polite), 他 he, 她 she, 它 it. Add 们 for the plural: 我们, 你们, 他们. 大家 = everybody."
+    },
+    "example": {
+      "zh": "您好！谢谢你！",
+      "pinyin": "Nín hǎo! Xièxie nǐ!",
+      "it": "Buongiorno! Grazie a te!",
+      "en": "Hello! Thank you!"
+    }
+  },
+  {
+    "id": "G10",
+    "ref": 10,
+    "label_zh": "指示代词",
+    "title": {
+      "it": "Dimostrativi",
+      "en": "Demonstratives"
+    },
+    "explanation": {
+      "it": "这 questo, 那 quello; 这儿 / 这里 qui, 那儿 / 那里 là; 这些 / 那些 questi / quelli; 有的 / 有些 alcuni.",
+      "en": "这 this, 那 that; 这儿 / 这里 here, 那儿 / 那里 there; 这些 / 那些 these / those; 有的 / 有些 some."
+    },
+    "example": {
+      "zh": "这个是我的，那个是你的。",
+      "pinyin": "Zhège shì wǒ de, nàge shì nǐ de.",
+      "it": "Questo è mio, quello è tuo.",
+      "en": "This one is mine, that one is yours."
+    }
+  },
+  {
+    "id": "G11",
+    "ref": 11,
+    "label_zh": "数词",
+    "title": {
+      "it": "I numeri",
+      "en": "Numbers"
+    },
+    "explanation": {
+      "it": "I numeri si combinano in modo regolare: 十一 = 11, 二十 = 20, 一百零六 = 106. Davanti a un classificatore si usa 两 invece di 二: 两个.",
+      "en": "Numbers combine regularly: 十一 = 11, 二十 = 20, 一百零六 = 106. Before a measure word use 两 instead of 二: 两个."
+    },
+    "example": {
+      "zh": "八十六",
+      "pinyin": "bāshíliù",
+      "it": "ottantasei",
+      "en": "eighty-six"
+    }
+  },
+  {
+    "id": "G12",
+    "ref": 12,
+    "label_zh": "专用名量词",
+    "title": {
+      "it": "Classificatori",
+      "en": "Measure words"
+    },
+    "explanation": {
+      "it": "Tra un numero (o 这 / 那) e un nome serve un classificatore: 一个人, 一本书, 一件衣服, 一只猫, 三口人, 五块钱. 个 è il più comune.",
+      "en": "Between a number (or 这 / 那) and a noun you need a measure word: 一个人, 一本书, 一件衣服, 一只猫, 三口人, 五块钱. 个 is the most common."
+    },
+    "example": {
+      "zh": "这本书是中文书。",
+      "pinyin": "Zhè běn shū shì Zhōngwén shū.",
+      "it": "Questo libro è in cinese.",
+      "en": "This book is in Chinese."
+    }
+  },
+  {
+    "id": "G13",
+    "ref": 13,
+    "label_zh": "借用名量词：杯",
+    "title": {
+      "it": "Contenitori come classificatori",
+      "en": "Containers as measure words"
+    },
+    "explanation": {
+      "it": "Alcuni nomi di contenitori fanno da classificatore: 一杯茶 = una tazza di tè.",
+      "en": "Some container nouns work as measure words: 一杯茶 = a cup of tea."
+    },
+    "example": {
+      "zh": "我喝一杯水。",
+      "pinyin": "Wǒ hē yì bēi shuǐ.",
+      "it": "Bevo un bicchiere d’acqua.",
+      "en": "I drink a glass of water."
+    }
+  },
+  {
+    "id": "G14",
+    "ref": 14,
+    "label_zh": "时量词",
+    "title": {
+      "it": "Unità di tempo ed età",
+      "en": "Time and age units"
+    },
+    "explanation": {
+      "it": "日 / 号 (giorno), 年, 天, 点, 分, 岁 si usano direttamente con il numero, senza 个: 三天, 五岁.",
+      "en": "日 / 号 (day), 年, 天, 点, 分, 岁 go straight after the number, without 个: 三天, 五岁."
+    },
+    "example": {
+      "zh": "今天几月几号？",
+      "pinyin": "Jīntiān jǐ yuè jǐ hào?",
+      "it": "Che giorno è oggi?",
+      "en": "What's the date today?"
+    }
+  },
+  {
+    "id": "G15",
+    "ref": 15,
+    "label_zh": "程度副词",
+    "title": {
+      "it": "Avverbi di grado",
+      "en": "Degree adverbs"
+    },
+    "explanation": {
+      "it": "很, 非常, 真, 太…了, 有点儿 vanno prima dell'aggettivo: 很好, 太贵了. 有点儿 ha di solito un senso negativo.",
+      "en": "很, 非常, 真, 太…了, 有点儿 go before the adjective: 很好, 太贵了. 有点儿 is usually negative."
+    },
+    "example": {
+      "zh": "这件衣服非常漂亮。",
+      "pinyin": "Zhè jiàn yīfu fēicháng piàoliang.",
+      "it": "Questo vestito è molto bello.",
+      "en": "These clothes are really pretty."
+    }
+  },
+  {
+    "id": "G16",
+    "ref": 16,
+    "label_zh": "范围副词：都",
+    "title": {
+      "it": "都: tutti",
+      "en": "都: all"
+    },
+    "explanation": {
+      "it": "都 va prima del verbo e si riferisce a ciò che viene prima nella frase: 我们都是学生 = siamo tutti studenti.",
+      "en": "都 goes before the verb and refers to what comes before it: 我们都是学生 = we are all students."
+    },
+    "example": {
+      "zh": "我们都是中国人。",
+      "pinyin": "Wǒmen dōu shì Zhōngguó rén.",
+      "it": "Siamo tutti cinesi.",
+      "en": "We are all Chinese."
+    }
+  },
+  {
+    "id": "G17",
+    "ref": 17,
+    "label_zh": "时间副词：在、正在",
+    "title": {
+      "it": "在 / 正在: stare facendo",
+      "en": "在 / 正在: doing right now"
+    },
+    "explanation": {
+      "it": "在 o 正在 prima del verbo indicano un'azione in corso.",
+      "en": "在 or 正在 before the verb shows an action in progress."
+    },
+    "example": {
+      "zh": "他们在做什么？",
+      "pinyin": "Tāmen zài zuò shénme?",
+      "it": "Cosa stanno facendo?",
+      "en": "What are they doing?"
+    }
+  },
+  {
+    "id": "G18",
+    "ref": 18,
+    "label_zh": "频率副词：再",
+    "title": {
+      "it": "再: di nuovo",
+      "en": "再: again"
+    },
+    "explanation": {
+      "it": "再 + verbo = rifare qualcosa in futuro. 再见 vuol dire letteralmente «ci rivediamo».",
+      "en": "再 + verb = to do something again in the future. 再见 literally means \"see you again\"."
+    },
+    "example": {
+      "zh": "我明天再来。",
+      "pinyin": "Wǒ míngtiān zài lái.",
+      "it": "Torno domani.",
+      "en": "I’ll come again tomorrow."
+    }
+  },
+  {
+    "id": "G19",
+    "ref": 19,
+    "label_zh": "关联副词：还、也",
+    "title": {
+      "it": "也 e 还: anche",
+      "en": "也 and 还: also"
+    },
+    "explanation": {
+      "it": "也 = anche (la stessa cosa vale per un altro soggetto). 还 = inoltre (si aggiunge un'altra cosa). Entrambi vanno prima del verbo.",
+      "en": "也 = also (the same is true of another subject). 还 = in addition (one more thing). Both go before the verb."
+    },
+    "example": {
+      "zh": "认识你，我也很高兴。",
+      "pinyin": "Rènshi nǐ, wǒ yě hěn gāoxìng.",
+      "it": "Anch’io sono felice di conoscerti.",
+      "en": "I’m glad to meet you too."
+    }
+  },
+  {
+    "id": "G20",
+    "ref": 20,
+    "label_zh": "否定副词：不、没（有）、不要",
+    "title": {
+      "it": "La negazione",
+      "en": "Negation"
+    },
+    "explanation": {
+      "it": "不 nega il presente, il futuro e 是. 没(有) nega 有 e le azioni passate. 不要 + verbo = non fare!",
+      "en": "不 negates the present, the future and 是. 没(有) negates 有 and past actions. 不要 + verb = don't!"
+    },
+    "example": {
+      "zh": "她不是老师。",
+      "pinyin": "Tā bú shì lǎoshī.",
+      "it": "Non è un'insegnante.",
+      "en": "She isn't a teacher."
+    }
+  },
+  {
+    "id": "G21",
+    "ref": 21,
+    "label_zh": "介词：在",
+    "title": {
+      "it": "在 + luogo",
+      "en": "在 + place"
+    },
+    "explanation": {
+      "it": "在 + luogo prima del verbo dice dove si fa qualcosa: 在学校学习 = studiare a scuola.",
+      "en": "在 + place before the verb says where something happens: 在学校学习 = to study at school."
+    },
+    "example": {
+      "zh": "我想在中国工作。",
+      "pinyin": "Wǒ xiǎng zài Zhōngguó gōngzuò.",
+      "it": "Vorrei lavorare in Cina.",
+      "en": "I'd like to work in China."
+    }
+  },
+  {
+    "id": "G22",
+    "ref": 22,
+    "label_zh": "介词：和、对",
+    "title": {
+      "it": "和 e 对: con, a",
+      "en": "和 and 对: with, to"
+    },
+    "explanation": {
+      "it": "和 + persona prima del verbo = con qualcuno. 对 + persona = (dire, fare) a qualcuno.",
+      "en": "和 + person before the verb = with someone. 对 + person = (say, do) to someone."
+    },
+    "example": {
+      "zh": "我想和你说话。",
+      "pinyin": "Wǒ xiǎng hé nǐ shuōhuà.",
+      "it": "Vorrei parlare con te.",
+      "en": "I'd like to talk with you."
+    }
+  },
+  {
+    "id": "G23",
+    "ref": 23,
+    "label_zh": "连词：和",
+    "title": {
+      "it": "和: e",
+      "en": "和: and"
+    },
+    "explanation": {
+      "it": "和 unisce nomi e pronomi, non frasi intere: 我和姐姐 = io e mia sorella.",
+      "en": "和 joins nouns and pronouns, not whole sentences: 我和姐姐 = my sister and I."
+    },
+    "example": {
+      "zh": "我和姐姐都是学生。",
+      "pinyin": "Wǒ hé jiějie dōu shì xuésheng.",
+      "it": "Io e mia sorella siamo tutte e due studentesse.",
+      "en": "My sister and I are both students."
+    }
+  },
+  {
+    "id": "G24",
+    "ref": 24,
+    "label_zh": "结构助词：的",
+    "title": {
+      "it": "的: il possesso",
+      "en": "的: possession"
+    },
+    "explanation": {
+      "it": "A 的 B = B di A: 我的手机 = il mio cellulare. Con familiari e amici stretti il 的 spesso si omette: 我妈妈.",
+      "en": "A 的 B = A's B: 我的手机 = my phone. With family and close friends 的 is often dropped: 我妈妈."
+    },
+    "example": {
+      "zh": "你的名字叫什么？",
+      "pinyin": "Nǐ de míngzi jiào shénme?",
+      "it": "Qual è il tuo nome?",
+      "en": "What is your name?"
+    }
+  },
+  {
+    "id": "G25",
+    "ref": 25,
+    "label_zh": "动态助词：了1",
+    "title": {
+      "it": "了 dopo il verbo",
+      "en": "了 after the verb"
+    },
+    "explanation": {
+      "it": "Verbo + 了 indica che l'azione si è compiuta: 学了十个汉字 = ho imparato dieci caratteri.",
+      "en": "Verb + 了 shows that the action is completed: 学了十个汉字 = learned ten characters."
+    },
+    "example": {
+      "zh": "我今天工作了八个小时。",
+      "pinyin": "Wǒ jīntiān gōngzuò le bā gè xiǎoshí.",
+      "it": "Oggi ho lavorato otto ore.",
+      "en": "I worked eight hours today."
+    }
+  },
+  {
+    "id": "G26",
+    "ref": 26,
+    "label_zh": "语气助词：吧、了、吗、呢",
+    "title": {
+      "it": "Particelle a fine frase",
+      "en": "Sentence-final particles"
+    },
+    "explanation": {
+      "it": "吗 trasforma una frase in domanda sì/no; 呢 = «e tu?» o un'azione in corso; 吧 propone o chiede conferma; 了 indica un cambiamento.",
+      "en": "吗 turns a sentence into a yes/no question; 呢 = \"and you?\" or an ongoing action; 吧 suggests or asks for confirmation; 了 marks a change."
+    },
+    "example": {
+      "zh": "我是中国人，你呢？",
+      "pinyin": "Wǒ shì Zhōngguó rén, nǐ ne?",
+      "it": "Io sono cinese, e tu?",
+      "en": "I’m Chinese, and you?"
+    }
+  },
+  {
+    "id": "G27",
+    "ref": 27,
+    "label_zh": "叹词：喂",
+    "title": {
+      "it": "喂 al telefono",
+      "en": "喂 on the phone"
+    },
+    "explanation": {
+      "it": "喂 = «pronto?» quando si risponde o si chiama al telefono.",
+      "en": "喂 = \"hello?\" when you answer or make a phone call."
+    },
+    "example": {
+      "zh": "喂，请问，李老师在吗？",
+      "pinyin": "Wèi, qǐngwèn, Lǐ lǎoshī zài ma?",
+      "it": "Pronto, scusi, c'è il professor Li?",
+      "en": "Hello, excuse me, is Teacher Li there?"
+    }
+  },
+  {
+    "id": "G28",
+    "ref": 28,
+    "label_zh": "联合短语",
+    "title": {
+      "it": "Coppie di parole",
+      "en": "Coordinated phrases"
+    },
+    "explanation": {
+      "it": "Due parole sullo stesso piano, con o senza 和: 哥哥姐姐, 今天和明天, 有没有.",
+      "en": "Two words on the same level, with or without 和: 哥哥姐姐, 今天和明天, 有没有."
+    },
+    "example": {
+      "zh": "我有哥哥姐姐。",
+      "pinyin": "Wǒ yǒu gēge jiějie.",
+      "it": "Ho fratelli e sorelle maggiori.",
+      "en": "I have older brothers and sisters."
+    }
+  },
+  {
+    "id": "G29",
+    "ref": 29,
+    "label_zh": "偏正短语",
+    "title": {
+      "it": "Prima chi descrive",
+      "en": "Modifier before the head"
+    },
+    "explanation": {
+      "it": "In cinese chi descrive viene prima di ciò che è descritto: 好朋友 = buon amico, 我的书, 很喜欢.",
+      "en": "In Chinese the describing word comes first: 好朋友 = good friend, 我的书, 很喜欢."
+    },
+    "example": {
+      "zh": "她是我的好朋友。",
+      "pinyin": "Tā shì wǒ de hǎo péngyou.",
+      "it": "È una mia cara amica.",
+      "en": "She's my good friend."
+    }
+  },
+  {
+    "id": "G30",
+    "ref": 30,
+    "label_zh": "动宾短语",
+    "title": {
+      "it": "Verbo + oggetto",
+      "en": "Verb + object"
+    },
+    "explanation": {
+      "it": "L'oggetto segue il verbo, come in italiano: 买东西 = fare acquisti, 回学校 = tornare a scuola.",
+      "en": "The object follows the verb, as in English: 买东西 = to buy things, 回学校 = to go back to school."
+    },
+    "example": {
+      "zh": "我去买东西。",
+      "pinyin": "Wǒ qù mǎi dōngxi.",
+      "it": "Vado a fare spese.",
+      "en": "I’m going shopping."
+    }
+  },
+  {
+    "id": "G31",
+    "ref": 31,
+    "label_zh": "主谓短语",
+    "title": {
+      "it": "Soggetto + predicato",
+      "en": "Subject + predicate"
+    },
+    "explanation": {
+      "it": "Un soggetto con il suo predicato forma il nucleo della frase: 孩子高兴, 房间很大.",
+      "en": "A subject with its predicate forms the core of a sentence: 孩子高兴, 房间很大."
+    },
+    "example": {
+      "zh": "这只猫很小。",
+      "pinyin": "Zhè zhī māo hěn xiǎo.",
+      "it": "Questo gatto è piccolo.",
+      "en": "This cat is small."
+    }
+  },
+  {
+    "id": "G32",
+    "ref": 32,
+    "label_zh": "数量短语",
+    "title": {
+      "it": "Numero + classificatore",
+      "en": "Number + measure word"
+    },
+    "explanation": {
+      "it": "Numero + classificatore + nome: 一杯茶, 两个人. Il nome si può omettere se è chiaro.",
+      "en": "Number + measure word + noun: 一杯茶, 两个人. The noun can be left out when it is clear."
+    },
+    "example": {
+      "zh": "你们几个人？两个。",
+      "pinyin": "Nǐmen jǐ gè rén? Liǎng gè.",
+      "it": "In quanti siete? Due.",
+      "en": "How many of you are there? Two."
+    }
+  },
+  {
+    "id": "G33",
+    "ref": 33,
+    "label_zh": "介宾短语",
+    "title": {
+      "it": "Preposizione + luogo o persona",
+      "en": "Prepositional phrases"
+    },
+    "explanation": {
+      "it": "在学校, 对老师, 和朋友 si mettono prima del verbo: 和朋友说汉语 = parlare cinese con gli amici.",
+      "en": "在学校, 对老师, 和朋友 go before the verb: 和朋友说汉语 = to speak Chinese with friends."
+    },
+    "example": {
+      "zh": "我在家吃饭。",
+      "pinyin": "Wǒ zài jiā chī fàn.",
+      "it": "Mangio a casa.",
+      "en": "I eat at home."
+    }
+  },
+  {
+    "id": "G34",
+    "ref": 34,
+    "label_zh": "方位短语",
+    "title": {
+      "it": "Nome + posizione",
+      "en": "Noun + position word"
+    },
+    "explanation": {
+      "it": "桌子上 = sul tavolo, 饭店里 = nel ristorante, 椅子下边 = sotto la sedia.",
+      "en": "桌子上 = on the table, 饭店里 = in the restaurant, 椅子下边 = under the chair."
+    },
+    "example": {
+      "zh": "猫在商店外边。",
+      "pinyin": "Māo zài shāngdiàn wàibian.",
+      "it": "Il gatto è fuori dal negozio.",
+      "en": "The cat is outside the shop."
+    }
+  },
+  {
+    "id": "G35",
+    "ref": 35,
+    "label_zh": "主语",
+    "title": {
+      "it": "Il soggetto",
+      "en": "The subject"
+    },
+    "explanation": {
+      "it": "Il soggetto (un nome, un pronome o un gruppo di parole) sta all'inizio della frase.",
+      "en": "The subject (a noun, a pronoun or a noun phrase) comes at the start of the sentence."
+    },
+    "example": {
+      "zh": "我们学校很大。",
+      "pinyin": "Wǒmen xuéxiào hěn dà.",
+      "it": "La nostra scuola è grande.",
+      "en": "Our school is big."
+    }
+  },
+  {
+    "id": "G36",
+    "ref": 36,
+    "label_zh": "名词、数量短语作谓语",
+    "title": {
+      "it": "Età e date senza verbo",
+      "en": "Age and dates without a verb"
+    },
+    "explanation": {
+      "it": "Con età, date e prezzi il verbo 是 si può omettere: 我二十岁 = ho vent'anni.",
+      "en": "With age, dates and prices the verb 是 can be left out: 我二十岁 = I'm twenty."
+    },
+    "example": {
+      "zh": "我二十岁。",
+      "pinyin": "Wǒ èrshí suì.",
+      "it": "Ho vent'anni.",
+      "en": "I'm twenty years old."
+    }
+  },
+  {
+    "id": "G37",
+    "ref": 37,
+    "label_zh": "动词、形容词作谓语",
+    "title": {
+      "it": "Verbo o aggettivo come predicato",
+      "en": "Verb or adjective as predicate"
+    },
+    "explanation": {
+      "it": "Il predicato può essere un verbo (老师来了) o un aggettivo (他很忙), senza 是.",
+      "en": "The predicate can be a verb (老师来了) or an adjective (他很忙), without 是."
+    },
+    "example": {
+      "zh": "爸爸工作，妈妈休息。",
+      "pinyin": "Bàba gōngzuò, māma xiūxi.",
+      "it": "Papà lavora, mamma riposa.",
+      "en": "Dad works, Mum rests."
+    }
+  },
+  {
+    "id": "G38",
+    "ref": 38,
+    "label_zh": "宾语",
+    "title": {
+      "it": "L'oggetto",
+      "en": "The object"
+    },
+    "explanation": {
+      "it": "L'oggetto va dopo il verbo: 我喝茶 = bevo tè.",
+      "en": "The object goes after the verb: 我喝茶 = I drink tea."
+    },
+    "example": {
+      "zh": "我喝茶。",
+      "pinyin": "Wǒ hē chá.",
+      "it": "Bevo tè.",
+      "en": "I drink tea."
+    }
+  },
+  {
+    "id": "G39",
+    "ref": 39,
+    "label_zh": "定语",
+    "title": {
+      "it": "Le parole che descrivono un nome",
+      "en": "Words that describe a noun"
+    },
+    "explanation": {
+      "it": "Ciò che descrive un nome sta prima del nome: 中文歌 = canzone cinese, 新衣服 = vestiti nuovi, 两本书.",
+      "en": "Whatever describes a noun comes before it: 中文歌 = Chinese song, 新衣服 = new clothes, 两本书."
+    },
+    "example": {
+      "zh": "这是我妈妈的商店。",
+      "pinyin": "Zhè shì wǒ māma de shāngdiàn.",
+      "it": "Questo è il negozio di mia mamma.",
+      "en": "This is my mum’s shop."
+    }
+  },
+  {
+    "id": "G40",
+    "ref": 40,
+    "label_zh": "状语",
+    "title": {
+      "it": "Quando e dove prima del verbo",
+      "en": "When and where before the verb"
+    },
+    "explanation": {
+      "it": "Ordine tipico: soggetto + quando + dove + verbo. 我们十二点下课; 我妈妈在医院工作.",
+      "en": "Typical order: subject + when + where + verb. 我们十二点下课; 我妈妈在医院工作."
+    },
+    "example": {
+      "zh": "我明天上午有时间。",
+      "pinyin": "Wǒ míngtiān shàngwǔ yǒu shíjiān.",
+      "it": "Domani mattina ho tempo.",
+      "en": "I have time tomorrow morning."
+    }
+  },
+  {
+    "id": "G41",
+    "ref": 41,
+    "label_zh": "动量补语：一下",
+    "title": {
+      "it": "Verbo + 一下",
+      "en": "Verb + 一下"
+    },
+    "explanation": {
+      "it": "Verbo + 一下 = fare qualcosa per un attimo; rende la richiesta più leggera e cortese.",
+      "en": "Verb + 一下 = to do something for a moment; it makes a request softer and more polite."
+    },
+    "example": {
+      "zh": "我们休息一下。",
+      "pinyin": "Wǒmen xiūxi yíxià.",
+      "it": "Riposiamoci un attimo.",
+      "en": "Let’s rest for a moment."
+    }
+  },
+  {
+    "id": "G42",
+    "ref": 42,
+    "label_zh": "动词谓语句",
+    "title": {
+      "it": "Frasi con un verbo",
+      "en": "Sentences with a verb"
+    },
+    "explanation": {
+      "it": "Lo schema base è soggetto + verbo + oggetto: 我买了一个面包.",
+      "en": "The basic pattern is subject + verb + object: 我买了一个面包."
+    },
+    "example": {
+      "zh": "我喝牛奶，他喝茶。",
+      "pinyin": "Wǒ hē niúnǎi, tā hē chá.",
+      "it": "Io bevo latte, lui beve tè.",
+      "en": "I drink milk; he drinks tea."
+    }
+  },
+  {
+    "id": "G43",
+    "ref": 43,
+    "label_zh": "形容词谓语句",
+    "title": {
+      "it": "Frasi con un aggettivo",
+      "en": "Sentences with an adjective"
+    },
+    "explanation": {
+      "it": "Soggetto + 很 + aggettivo, senza 是: 今天天气很热. Qui 很 spesso non vuol dire davvero «molto».",
+      "en": "Subject + 很 + adjective, without 是: 今天天气很热. Here 很 often doesn't really mean \"very\"."
+    },
+    "example": {
+      "zh": "我很高兴。",
+      "pinyin": "Wǒ hěn gāoxìng.",
+      "it": "Sono contento.",
+      "en": "I'm happy."
+    }
+  },
+  {
+    "id": "G44",
+    "ref": 44,
+    "label_zh": "名词谓语句",
+    "title": {
+      "it": "Giorni e date come predicato",
+      "en": "Days and dates as predicate"
+    },
+    "explanation": {
+      "it": "Per giorni, date e ore il verbo 是 si può omettere: 今天星期一.",
+      "en": "For days, dates and times the verb 是 can be left out: 今天星期一."
+    },
+    "example": {
+      "zh": "今天十月一号。",
+      "pinyin": "Jīntiān shí yuè yī hào.",
+      "it": "Oggi è il primo ottobre.",
+      "en": "Today is the first of October."
+    }
+  },
+  {
+    "id": "G45",
+    "ref": 45,
+    "label_zh": "非主谓句",
+    "title": {
+      "it": "Frasi senza soggetto",
+      "en": "Sentences without a subject"
+    },
+    "explanation": {
+      "it": "Saluti ed espressioni fisse non hanno bisogno di un soggetto: 谢谢！ 对不起！ 再见！",
+      "en": "Greetings and set phrases don't need a subject: 谢谢！ 对不起！ 再见！"
+    },
+    "example": {
+      "zh": "对不起！",
+      "pinyin": "Duìbuqǐ!",
+      "it": "Scusa!",
+      "en": "Sorry!"
+    }
+  },
+  {
+    "id": "G46",
+    "ref": 46,
+    "label_zh": "陈述句",
+    "title": {
+      "it": "Frasi affermative",
+      "en": "Statements"
+    },
+    "explanation": {
+      "it": "Soggetto + predicato, con il punto finale 。: 她是我的朋友。",
+      "en": "Subject + predicate, ending with the full stop 。: 她是我的朋友。"
+    },
+    "example": {
+      "zh": "她是我的老师。",
+      "pinyin": "Tā shì wǒ de lǎoshī.",
+      "it": "Lei è la mia insegnante.",
+      "en": "She is my teacher."
+    }
+  },
+  {
+    "id": "G47",
+    "ref": 47,
+    "label_zh": "是非问句",
+    "title": {
+      "it": "Domande con 吗",
+      "en": "Questions with 吗"
+    },
+    "explanation": {
+      "it": "Basta aggiungere 吗 alla fine di una frase per farne una domanda sì/no. L'ordine delle parole non cambia.",
+      "en": "Just add 吗 at the end of a sentence to make a yes/no question. The word order doesn't change."
+    },
+    "example": {
+      "zh": "你好吗？",
+      "pinyin": "Nǐ hǎo ma?",
+      "it": "Come stai?",
+      "en": "How are you?"
+    }
+  },
+  {
+    "id": "G48",
+    "ref": 48,
+    "label_zh": "特指问句",
+    "title": {
+      "it": "Domande con parola interrogativa",
+      "en": "Questions with a question word"
+    },
+    "explanation": {
+      "it": "La parola interrogativa prende il posto della risposta e non si usa 吗: 他是哪国人？",
+      "en": "The question word takes the place of the answer, and 吗 is not used: 他是哪国人？"
+    },
+    "example": {
+      "zh": "他是哪国人？",
+      "pinyin": "Tā shì nǎ guó rén?",
+      "it": "Di che nazionalità è?",
+      "en": "What nationality is he?"
+    }
+  },
+  {
+    "id": "G49",
+    "ref": 49,
+    "label_zh": "正反问句",
+    "title": {
+      "it": "Domande verbo-不-verbo",
+      "en": "Verb-不-verb questions"
+    },
+    "explanation": {
+      "it": "Si mettono uno dopo l'altro la forma affermativa e quella negativa: 你想不想学中文？ = vuoi studiare cinese?",
+      "en": "Put the positive and negative forms side by side: 你想不想学中文？ = do you want to learn Chinese?"
+    },
+    "example": {
+      "zh": "你想不想吃饺子？",
+      "pinyin": "Nǐ xiǎng bu xiǎng chī jiǎozi?",
+      "it": "Vuoi mangiare dei ravioli?",
+      "en": "Do you want to eat dumplings?"
+    }
+  },
+  {
+    "id": "G50",
+    "ref": 50,
+    "label_zh": "祈使句",
+    "title": {
+      "it": "Inviti e richieste",
+      "en": "Requests and commands"
+    },
+    "explanation": {
+      "it": "请 + verbo = per favore…; 不要 + verbo = non…!",
+      "en": "请 + verb = please…; 不要 + verb = don't…!"
+    },
+    "example": {
+      "zh": "您请坐。",
+      "pinyin": "Nín qǐng zuò.",
+      "it": "Prego, si accomodi.",
+      "en": "Please have a seat."
+    }
+  },
+  {
+    "id": "G51",
+    "ref": 51,
+    "label_zh": "感叹句",
+    "title": {
+      "it": "Esclamazioni",
+      "en": "Exclamations"
+    },
+    "explanation": {
+      "it": "真 + aggettivo (+ 啊)! = che…! Anche 太 + aggettivo + 了!",
+      "en": "真 + adjective (+ 啊)! = how…! Also 太 + adjective + 了!"
+    },
+    "example": {
+      "zh": "今天真冷啊！",
+      "pinyin": "Jīntiān zhēn lěng a!",
+      "it": "Che freddo oggi!",
+      "en": "It's so cold today!"
+    }
+  },
+  {
+    "id": "G52",
+    "ref": 52,
+    "label_zh": "“是”字句",
+    "title": {
+      "it": "Frasi con 是",
+      "en": "Sentences with 是"
+    },
+    "explanation": {
+      "it": "A 是 B = A è B (identità o categoria). 是 non si usa con gli aggettivi: si dice 我很忙, non 我是忙.",
+      "en": "A 是 B = A is B (identity or category). 是 is not used with adjectives: say 我很忙, not 我是忙."
+    },
+    "example": {
+      "zh": "他是老师，我是学生。",
+      "pinyin": "Tā shì lǎoshī, wǒ shì xuésheng.",
+      "it": "Lui è un insegnante, io sono uno studente.",
+      "en": "He is a teacher, I am a student."
+    }
+  },
+  {
+    "id": "G53",
+    "ref": 53,
+    "label_zh": "“有”字句",
+    "title": {
+      "it": "Frasi con 有",
+      "en": "Sentences with 有"
+    },
+    "explanation": {
+      "it": "有 = avere. La negazione è sempre 没有, mai 不有.",
+      "en": "有 = to have. The negative is always 没有, never 不有."
+    },
+    "example": {
+      "zh": "我有哥哥，没有姐姐。",
+      "pinyin": "Wǒ yǒu gēge, méiyǒu jiějie.",
+      "it": "Ho un fratello maggiore, ma non una sorella maggiore.",
+      "en": "I have an older brother but no older sister."
+    }
+  },
+  {
+    "id": "G54",
+    "ref": 54,
+    "label_zh": "存现句：处所＋是＋名词",
+    "title": {
+      "it": "Luogo + 是 + cosa",
+      "en": "Place + 是 + thing"
+    },
+    "explanation": {
+      "it": "Per dire che cosa si trova in un posto, identificandolo: 前边是电影院 = quello davanti è il cinema.",
+      "en": "To say what is in a place, identifying it: 前边是电影院 = the cinema is in front."
+    },
+    "example": {
+      "zh": "前边是超市。",
+      "pinyin": "Qiánbian shì chāoshì.",
+      "it": "Davanti c’è il supermercato.",
+      "en": "The supermarket is just ahead."
+    }
+  },
+  {
+    "id": "G55",
+    "ref": 55,
+    "label_zh": "存现句：处所＋有＋数量＋名词",
+    "title": {
+      "it": "Luogo + 有 + cosa",
+      "en": "Place + 有 + thing"
+    },
+    "explanation": {
+      "it": "Luogo + 有 + numero + nome = in un posto c'è / ci sono…",
+      "en": "Place + 有 + number + noun = in a place there is / there are…"
+    },
+    "example": {
+      "zh": "家里有三个房间。",
+      "pinyin": "Jiā li yǒu sān gè fángjiān.",
+      "it": "La casa ha tre stanze.",
+      "en": "There are three rooms in the house."
+    }
+  },
+  {
+    "id": "G56",
+    "ref": 56,
+    "label_zh": "连动句：目的",
+    "title": {
+      "it": "Due verbi: lo scopo",
+      "en": "Two verbs: purpose"
+    },
+    "explanation": {
+      "it": "Il secondo verbo dice lo scopo del primo: 来中国学汉语 = venire in Cina a studiare cinese.",
+      "en": "The second verb gives the purpose of the first: 来中国学汉语 = to come to China to study Chinese."
+    },
+    "example": {
+      "zh": "我来中国学汉语。",
+      "pinyin": "Wǒ lái Zhōngguó xué Hànyǔ.",
+      "it": "Sono venuto in Cina a studiare cinese.",
+      "en": "I came to China to study Chinese."
+    }
+  },
+  {
+    "id": "G57",
+    "ref": 57,
+    "label_zh": "连动句：方式",
+    "title": {
+      "it": "Due verbi: il mezzo",
+      "en": "Two verbs: the means"
+    },
+    "explanation": {
+      "it": "Il primo verbo dice come si fa il secondo: 坐飞机去北京 = andare a Pechino in aereo.",
+      "en": "The first verb says how the second is done: 坐飞机去北京 = to go to Beijing by plane."
+    },
+    "example": {
+      "zh": "我坐飞机去北京。",
+      "pinyin": "Wǒ zuò fēijī qù Běijīng.",
+      "it": "Vado a Pechino in aereo.",
+      "en": "I'm going to Beijing by plane."
+    }
+  },
+  {
+    "id": "G58",
+    "ref": 58,
+    "label_zh": "双宾语句",
+    "title": {
+      "it": "Due oggetti",
+      "en": "Two objects"
+    },
+    "explanation": {
+      "it": "给 + persona + cosa: 老师给我一本书 = l'insegnante mi dà un libro.",
+      "en": "给 + person + thing: 老师给我一本书 = the teacher gives me a book."
+    },
+    "example": {
+      "zh": "老师给我一本书。",
+      "pinyin": "Lǎoshī gěi wǒ yì běn shū.",
+      "it": "L'insegnante mi dà un libro.",
+      "en": "The teacher gives me a book."
+    }
+  },
+  {
+    "id": "G59",
+    "ref": 59,
+    "label_zh": "不用关联词语的复句",
+    "title": {
+      "it": "Frasi accostate",
+      "en": "Joined clauses"
+    },
+    "explanation": {
+      "it": "Due frasi collegate si possono accostare con una virgola, senza congiunzioni.",
+      "en": "Two related clauses can simply be joined with a comma, without a conjunction."
+    },
+    "example": {
+      "zh": "这是我哥哥，他是医生。",
+      "pinyin": "Zhè shì wǒ gēge, tā shì yīshēng.",
+      "it": "Questo è mio fratello maggiore, fa il medico.",
+      "en": "This is my older brother; he’s a doctor."
+    }
+  },
+  {
+    "id": "G60",
+    "ref": 60,
+    "label_zh": "并列复句：……，也……",
+    "title": {
+      "it": "…, anche…",
+      "en": "…, also…"
+    },
+    "explanation": {
+      "it": "La seconda frase con 也 dice che la stessa cosa vale per un altro soggetto.",
+      "en": "The second clause with 也 says that the same is true of another subject."
+    },
+    "example": {
+      "zh": "爸爸是老师，妈妈也是老师。",
+      "pinyin": "Bàba shì lǎoshī, māma yě shì lǎoshī.",
+      "it": "Papà è insegnante, e anche mamma è insegnante.",
+      "en": "Dad is a teacher, and Mum is a teacher too."
+    }
+  },
+  {
+    "id": "G61",
+    "ref": 61,
+    "label_zh": "并列复句：……，还……",
+    "title": {
+      "it": "…, e inoltre…",
+      "en": "…, and also…"
+    },
+    "explanation": {
+      "it": "还 nella seconda frase aggiunge un'altra qualità o azione dello stesso soggetto.",
+      "en": "还 in the second clause adds another quality or action of the same subject."
+    },
+    "example": {
+      "zh": "我吃了米饭，还吃了饺子。",
+      "pinyin": "Wǒ chī le mǐfàn, hái chī le jiǎozi.",
+      "it": "Ho mangiato del riso e anche dei ravioli.",
+      "en": "I ate rice, and dumplings too."
+    }
+  },
+  {
+    "id": "G62",
+    "ref": 62,
+    "label_zh": "完成态：了1",
+    "title": {
+      "it": "Azione compiuta con quantità",
+      "en": "Completed action with a quantity"
+    },
+    "explanation": {
+      "it": "Verbo + 了 + quantità + nome: 吃了两个包子 = ho mangiato due baozi.",
+      "en": "Verb + 了 + quantity + noun: 吃了两个包子 = ate two baozi."
+    },
+    "example": {
+      "zh": "我吃了三个苹果。",
+      "pinyin": "Wǒ chī le sān gè píngguǒ.",
+      "it": "Ho mangiato tre mele.",
+      "en": "I ate three apples."
+    }
+  },
+  {
+    "id": "G63",
+    "ref": 63,
+    "label_zh": "变化态：了2",
+    "title": {
+      "it": "了 a fine frase: un cambiamento",
+      "en": "Final 了: a change"
+    },
+    "explanation": {
+      "it": "了 alla fine della frase indica una situazione nuova: 八点了 = sono (già) le otto.",
+      "en": "了 at the end of the sentence marks a new situation: 八点了 = it's (already) eight o'clock."
+    },
+    "example": {
+      "zh": "现在八点了。",
+      "pinyin": "Xiànzài bā diǎn le.",
+      "it": "Adesso sono le otto.",
+      "en": "It’s eight o’clock now."
+    }
+  },
+  {
+    "id": "G64",
+    "ref": 64,
+    "label_zh": "进行态：在/正在＋动词",
+    "title": {
+      "it": "Azione in corso",
+      "en": "Action in progress"
+    },
+    "explanation": {
+      "it": "在 / 正在 + verbo = stare facendo qualcosa in questo momento.",
+      "en": "在 / 正在 + verb = to be doing something right now."
+    },
+    "example": {
+      "zh": "同学们正在上课。",
+      "pinyin": "Tóngxuémen zhèngzài shàngkè.",
+      "it": "I compagni sono a lezione.",
+      "en": "The students are in class."
+    }
+  },
+  {
+    "id": "G65",
+    "ref": 65,
+    "label_zh": "进行态：在/正在＋动词＋呢",
+    "title": {
+      "it": "在 / 正在 … 呢",
+      "en": "在 / 正在 … 呢"
+    },
+    "explanation": {
+      "it": "Si può aggiungere 呢 alla fine per sottolineare che l'azione sta succedendo adesso.",
+      "en": "You can add 呢 at the end to stress that the action is happening now."
+    },
+    "example": {
+      "zh": "妈妈正在看电视呢。",
+      "pinyin": "Māma zhèngzài kàn diànshì ne.",
+      "it": "La mamma sta guardando la TV.",
+      "en": "Mum is watching TV."
+    }
+  },
+  {
+    "id": "G66",
+    "ref": 66,
+    "label_zh": "进行态：……呢",
+    "title": {
+      "it": "Solo 呢",
+      "en": "Just 呢"
+    },
+    "explanation": {
+      "it": "Anche il solo 呢 a fine frase può indicare un'azione in corso.",
+      "en": "呢 alone at the end of a sentence can also show an action in progress."
+    },
+    "example": {
+      "zh": "我没看电视，学习呢。",
+      "pinyin": "Wǒ méi kàn diànshì, xuéxí ne.",
+      "it": "Non guardo la TV, sto studiando.",
+      "en": "I'm not watching TV, I'm studying."
+    }
+  },
+  {
+    "id": "G67",
+    "ref": 67,
+    "label_zh": "钱数表示法",
+    "title": {
+      "it": "I prezzi",
+      "en": "Prices"
+    },
+    "explanation": {
+      "it": "Numero + 块 (parlato) o 元 (scritto), spesso seguito da 钱: 二十四块钱 = 24 yuan.",
+      "en": "Number + 块 (spoken) or 元 (written), often followed by 钱: 二十四块钱 = 24 yuan."
+    },
+    "example": {
+      "zh": "一杯茶二十四块钱。",
+      "pinyin": "Yì bēi chá èrshísì kuài qián.",
+      "it": "Una tazza di tè costa ventiquattro yuan.",
+      "en": "A cup of tea costs 24 yuan."
+    }
+  },
+  {
+    "id": "G68",
+    "ref": 68,
+    "label_zh": "序数表达法：第＋数词",
+    "title": {
+      "it": "Numeri ordinali",
+      "en": "Ordinal numbers"
+    },
+    "explanation": {
+      "it": "第 + numero: 第一 = primo, 第六课 = sesta lezione.",
+      "en": "第 + number: 第一 = first, 第六课 = lesson six."
+    },
+    "example": {
+      "zh": "我是第三个，他是第四个。",
+      "pinyin": "Wǒ shì dì sān gè, tā shì dì sì gè.",
+      "it": "Io sono il terzo, lui è il quarto.",
+      "en": "I’m third, he’s fourth."
+    }
+  },
+  {
+    "id": "G69",
+    "ref": 69,
+    "label_zh": "年、月、日、星期表示法",
+    "title": {
+      "it": "Le date",
+      "en": "Dates"
+    },
+    "explanation": {
+      "it": "Si va dal grande al piccolo: anno → mese → giorno → giorno della settimana. 2026年12月1日 星期二.",
+      "en": "Go from big to small: year → month → day → weekday. 2026年12月1日 星期二."
+    },
+    "example": {
+      "zh": "今天是十二月一号，星期二。",
+      "pinyin": "Jīntiān shì shí'èr yuè yī hào, xīngqī'èr.",
+      "it": "Oggi è il primo dicembre, martedì.",
+      "en": "Today is the first of December, Tuesday."
+    }
+  },
+  {
+    "id": "G70",
+    "ref": 70,
+    "label_zh": "钟点表示法",
+    "title": {
+      "it": "Che ore sono",
+      "en": "Telling the time"
+    },
+    "explanation": {
+      "it": "点 = ore, 分 = minuti, 半 = e mezza: 两点, 七点零五, 九点二十, 十点半.",
+      "en": "点 = o'clock, 分 = minutes, 半 = half past: 两点, 七点零五, 九点二十, 十点半."
+    },
+    "example": {
+      "zh": "现在十点半。",
+      "pinyin": "Xiànzài shí diǎn bàn.",
+      "it": "Sono le dieci e mezza.",
+      "en": "It's half past ten."
+    }
+  }
+]

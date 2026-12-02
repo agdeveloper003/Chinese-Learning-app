@@ -1,0 +1,559 @@
+# HSK 6 course structure, based on the 2025 HSK syllabus (1800 syllabus entries, 50 grammar points).
+# Edit this file by hand, then run:  python -I -X utf8 tools/build_course.py --level 6
+#   unit:   <id> | <icon character> | <title in Italian> | <title in English> | tasks: <syllabus task numbers>
+#   goal:   <can-do goal in Italian> | <can-do goal in English>
+#   lesson: <title in Italian> | <title in English> | grammar: <grammar ids from grammar.json>
+#   words:  <words introduced in the lesson, separated by spaces>
+# Unit ids continue the HSK 5 numbering (u67-u101). The HSK 1-5 words are known and can be used anywhere.
+unit:   u102 | 亲 | Famiglia e rapporti | Family and relationships | tasks:
+goal:   Parli di parenti, matrimonio e rapporti con gli altri. | Talk about relatives, marriage and relationships.
+lesson: Parenti (1) | Relatives (1) | grammar:
+words:  夫人 姑姑 后代 家属 舅舅 老太太
+lesson: Parenti (2) | Relatives (2) | grammar:
+words:  亲属 外甥 媳妇 姨 长辈 侄子 祖先
+lesson: Matrimonio e figli | Marriage and children | grammar:
+words:  订婚 怀孕 婚姻 嫁 求婚 娶 娃娃 喜事 婴儿
+lesson: Rapporti tra persone (1) | Relationships (1) | grammar:
+words:  拜访 伴随 打交道 大伙儿 逗 关爱 好感 交际
+lesson: Rapporti tra persone (2) | Relationships (2) | grammar: G412
+words:  来往 面子 陪同 亲密 人家 同伴 往来 招待
+unit:   u103 | 情 | Emozioni | Emotions | tasks:
+goal:   Descrivi sentimenti, desideri e ricordi. | Describe feelings, wishes and memories.
+lesson: Emozioni negative (1) | Negative feelings (1) | grammar:
+words:  悲伤 不安 愁 大吃一惊 担忧 发愁 愤怒
+lesson: Emozioni negative (2) | Negative feelings (2) | grammar:
+words:  尴尬 孤独 恨 灰心 寂寞 焦虑 绝望
+lesson: Emozioni negative (3) | Negative feelings (3) | grammar:
+words:  可怜 恐惧 忍受 委屈 吓 嫌 心疼
+lesson: Emozioni positive (1) | Positive feelings (1) | grammar:
+words:  充实 打动 感激 欢乐 激情 惊讶
+lesson: Emozioni positive (2) | Positive feelings (2) | grammar:
+words:  乐于 趣味 痛快 笑容 心爱 自豪
+lesson: Desideri e ricordi (1) | Wishes and memories (1) | grammar:
+words:  怀念 回顾 急切 渴望 盼望 迫切
+lesson: Desideri e ricordi (2) | Wishes and memories (2) | grammar:
+words:  期望 思念 望 向往 心底 心愿 欲望
+unit:   u104 | 性 | Carattere e atteggiamenti | Character and attitudes | tasks:
+goal:   Descrivi il carattere delle persone e come giudichi gli altri. | Describe people's character and how you judge others.
+lesson: Pregi (1) | Good qualities (1) | grammar:
+words:  榜样 才华 才能 诚信 大方 单纯 多才多艺 高超
+lesson: Pregi (2) | Good qualities (2) | grammar:
+words:  高尚 好客 好学 活跃 坚定 坚决 杰出 老实 朴素
+lesson: Pregi (3) | Good qualities (3) | grammar:
+words:  气质 谦虚 勤劳 上进 素质 踏实 特长 天才
+lesson: Pregi (4) | Good qualities (4) | grammar:
+words:  天真 听话 顽强 温和 温柔 细致 勇于 周到 自律
+lesson: Difetti | Faults | grammar:
+words:  悲观 被动 不耐烦 冲动 狠 赖 马虎 弱点 淘气 小气
+lesson: Atteggiamenti (1) | Attitudes (1) | grammar:
+words:  崇拜 服 公认 看不起 看待 看得起 看好 看重 肯 立场
+lesson: Atteggiamenti (2) | Attitudes (2) | grammar:
+words:  倾向 认同 无所谓 心目 信赖 眼光 依赖 在意 赞同 主张
+lesson: Lodi e critiche (1) | Praise and blame (1) | grammar:
+words:  嘲笑 夸 夸奖 夸张 妙 佩服
+lesson: Lodi e critiche (2) | Praise and blame (2) | grammar:
+words:  巧妙 认可 严 严厉 赞赏 指责
+unit:   u105 | 身 | Il corpo | The body | tasks:
+goal:   Parli del corpo e dei sensi. | Talk about the body and the senses.
+lesson: Parti del corpo (1) | Body parts (1) | grammar:
+words:  脖子 部位 骨头 胡子 怀 肩膀 颈椎 眉毛
+lesson: Parti del corpo (2) | Body parts (2) | grammar:
+words:  面部 脑袋 脑子 皮 嗓子 舌头 手臂 胸 一身
+lesson: Organi e cellule (1) | Organs and cells (1) | grammar:
+words:  肠 肺 肝 基因 口腔 神经
+lesson: Organi e cellule (2) | Organs and cells (2) | grammar:
+words:  细胞 心脏 血管 血型 血液 遗传
+lesson: Sensi | Senses | grammar:
+words:  近视 气味 散发 视觉 视力 听觉 味觉 痒
+unit:   u106 | 医 | Salute e medicina | Health and medicine | tasks:
+goal:   Parli di malattie, cure e benessere. | Talk about illness, treatment and wellbeing.
+lesson: Malattie (1) | Illnesses (1) | grammar:
+words:  病毒 不适 传染 传染病 毒 恶心 发病
+lesson: Malattie (2) | Illnesses (2) | grammar: G427
+words:  发炎 肺炎 感染 患 患者 伤口 损伤 细菌
+lesson: Malattie (3) | Illnesses (3) | grammar:
+words:  血压 炎症 晕 晕车 症状 肿 中毒 中暑
+lesson: Cure (1) | Treatment (1) | grammar:
+words:  儿科 防治 服用 功效 急救 康复
+lesson: Cure (2) | Treatment (2) | grammar:
+words:  轮椅 免疫 内科 外科 消毒 医药
+lesson: Benessere (1) | Wellbeing (1) | grammar:
+words:  按摩 保健 长寿 蛋白质 肥胖 活力 减压 疲劳
+lesson: Benessere (2) | Wellbeing (2) | grammar:
+words:  强壮 身心 寿命 衰老 维生素 歇 益处 有劲 脂肪
+unit:   u107 | 食 | Cibo | Food | tasks:
+goal:   Parli di cibi, sapori e pasti. | Talk about food, flavours and meals.
+lesson: Cibi e condimenti (1) | Foods and seasonings (1) | grammar:
+words:  醋 花生 酱 酱油 辣椒 面粉
+lesson: Cibi e condimenti (2) | Foods and seasonings (2) | grammar:
+words:  奶粉 薯片 汤圆 糖果 香肠 粥 粽子
+lesson: Mangiare e gusto (1) | Eating and taste (1) | grammar:
+words:  变质 常温 盛 脆 家常 酒水 可口 口感 泡 品尝
+lesson: Mangiare e gusto (2) | Eating and taste (2) | grammar:
+words:  清淡 食欲 烫 套餐 吞 胃口 宴会 饮用水 用餐 自助
+unit:   u108 | 居 | Casa e vita quotidiana | Home and daily life | tasks:
+goal:   Descrivi la casa, gli oggetti e le faccende. | Describe the home, objects and chores.
+lesson: La casa (1) | The house (1) | grammar:
+words:  布置 插座 房价 隔壁 管道 家居 家园 开关 楼道
+lesson: La casa (2) | The house (2) | grammar:
+words:  暖气 墙壁 热水器 通风 浴室 照明 住宅 自来水 走廊
+lesson: Oggetti di casa (1) | Household objects (1) | grammar:
+words:  备用 叉 电饭锅 钢笔 罐 棍 壶
+lesson: Oggetti di casa (2) | Household objects (2) | grammar:
+words:  火柴 胶带 胶水 卡片 网 针 枕头
+lesson: Vestiti e gioielli (1) | Clothes and jewellery (1) | grammar: G430
+words:  保暖 背心 搭配 耳环 化妆 戒指 模特儿 内衣
+lesson: Vestiti e gioielli (2) | Clothes and jewellery (2) | grammar:
+words:  披 染 时尚 香水 项链 袖子 羽绒服 珍珠 珠宝
+lesson: Faccende | Chores | grammar:
+words:  灰尘 理 晾 清洁 清理 清扫 清洗 洗漱
+unit:   u109 | 城 | Città e trasporti | City and transport | tasks:
+goal:   Parli della città, del traffico e dei veicoli. | Talk about the city, traffic and vehicles.
+lesson: Città e strade (1) | City and streets (1) | grammar:
+words:  拆除 城镇 重建 出入 窗口 都市 港口
+lesson: Città e strade (2) | City and streets (2) | grammar:
+words:  建筑物 郊外 街头 空地 码头 桥梁 通道 镇
+lesson: Traffico (1) | Traffic (1) | grammar:
+words:  畅通 倒车 高峰 拐 拐弯 路况
+lesson: Traffico (2) | Traffic (2) | grammar:
+words:  路面 碰撞 人行道 刹车 时速 拥挤
+lesson: Veicoli (1) | Vehicles (1) | grammar:
+words:  船只 搭 航空 货车 机动车
+lesson: Veicoli (2) | Vehicles (2) | grammar:
+words:  客车 轮船 轮子 摩托车 输送 运送
+unit:   u110 | 旅 | Viaggi | Travel | tasks:
+goal:   Organizzi viaggi e visite turistiche. | Plan trips and sightseeing.
+lesson: Viaggiare (1) | Travelling (1) | grammar:
+words:  出境 出示 出游 抵达 路程 旅程 旅途
+lesson: Viaggiare (2) | Travelling (2) | grammar:
+words:  落地 冒险 民宿 全程 入境 托运 携带 预定
+lesson: Turismo (1) | Sightseeing (1) | grammar:
+words:  风光 宫 古迹 观光 观赏
+lesson: Turismo (2) | Sightseeing (2) | grammar:
+words:  景观 名胜 人山人海 塔 游人 园林
+unit:   u111 | 买 | Consumi | Shopping and consumption | tasks:
+goal:   Parli di acquisti, prodotti e negozi. | Talk about purchases, products and shops.
+lesson: Comprare (1) | Buying (1) | grammar:
+words:  昂贵 保修 采购 抽奖 订单 定价 发票 看中
+lesson: Comprare (2) | Buying (2) | grammar: G431
+words:  免税 券 实惠 投诉 退税 下单 性价比 折
+lesson: Prodotti e negozi | Products and shops | grammar:
+words:  百货 店铺 高端 款 款式 齐全 现货 新款 型号
+unit:   u112 | 钱 | Soldi e finanza | Money and finance | tasks:
+goal:   Parli di soldi, banche e investimenti. | Talk about money, banks and investment.
+lesson: Soldi (1) | Money (1) | grammar:
+words:  补贴 财产 财富 财物 彩票 持有 分期 富裕 汇
+lesson: Soldi (2) | Money (2) | grammar:
+words:  汇款 货币 金额 金钱 收取 余额 占有 账单 支出 中奖
+lesson: Finanza (1) | Finance (1) | grammar:
+words:  财务 炒股 储蓄 贷款 股票 股市 基金
+lesson: Finanza (2) | Finance (2) | grammar:
+words:  金融 亏损 理财 利息 收益 投资 资本 资产
+unit:   u113 | 职 | Lavoro | Work | tasks:
+goal:   Parli di professioni, assunzioni e doveri. | Talk about jobs, hiring and duties.
+lesson: Professioni (1) | Jobs (1) | grammar:
+words:  白领 从业 岗位 工地 顾问 兼职 会计 劳动力
+lesson: Professioni (2) | Jobs (2) | grammar:
+words:  同行 薪水 业 职位 职员 主管 助理 助手
+lesson: Assunzioni | Hiring | grammar:
+words:  录用 名额 求职 人事 选拔 用人 招 招收
+lesson: Doveri e ruoli (1) | Duties and roles (1) | grammar:
+words:  打卡 调动 繁忙 顾 汇报 考核
+lesson: Doveri e ruoli (2) | Duties and roles (2) | grammar:
+words:  履行 上级 事务 事项 值班 职务 职责
+unit:   u114 | 企 | Aziende | Companies | tasks:
+goal:   Parli di imprese, gestione, produzione e commercio. | Talk about firms, management, production and trade.
+lesson: Imprese (1) | Firms (1) | grammar:
+words:  创办 创建 创立 高层 合并
+lesson: Imprese (2) | Firms (2) | grammar:
+words:  集团 开创 开设 科 收购 总裁
+lesson: Gestione (1) | Management (1) | grammar:
+words:  承办 带领 分工 机制 协调
+lesson: Gestione (2) | Management (2) | grammar:
+words:  运营 指定 指挥 指示 主办 主导
+lesson: Produzione (1) | Production (1) | grammar:
+words:  仓库 产出 产地 厂家 厂商 储存 打造 定制
+lesson: Produzione (2) | Production (2) | grammar:
+words:  工序 国产 配备 配套 原材料 原料 制 制品 装备
+lesson: Commercio (1) | Trade (1) | grammar:
+words:  博览会 参展 畅销 成交 代理 供给 供应
+lesson: Commercio (2) | Trade (2) | grammar:
+words:  经商 流通 贸易 商标 上市 谈判 推销 转让
+unit:   u115 | 学 | Istruzione | Education | tasks:
+goal:   Parli di scuola, università e studio. | Talk about school, university and study.
+lesson: Scuola (1) | School (1) | grammar:
+words:  补课 补习 初等 辅导 纪律 就读
+lesson: Scuola (2) | School (2) | grammar:
+words:  科目 少儿 升学 文具 夏令营 学员
+lesson: Università ed esami | University and exams | grammar:
+words:  必修 导师 高等 理科 文科 选修 学会 学位 招生 专科
+lesson: Imparare (1) | Learning (1) | grammar:
+words:  抄 传授 巩固 技巧 教训 借鉴 精通
+lesson: Imparare (2) | Learning (2) | grammar:
+words:  朗读 模仿 难点 念书 启发 启示 入门 师父
+lesson: Imparare (3) | Learning (3) | grammar:
+words:  识 示范 徒弟 吸取 下功夫 学问 用功 专注
+unit:   u116 | 科 | Scienza | Science | tasks:
+goal:   Parli di scienze, ricerca e materiali. | Talk about sciences, research and materials.
+lesson: Scienze (1) | Sciences (1) | grammar:
+words:  地质 概率 构造 轨道 合成 化石 进化 科普
+lesson: Scienze (2) | Sciences (2) | grammar:
+words:  密度 频率 太空 天文 效应 元素 原理 月球
+lesson: Ricerca (1) | Research (1) | grammar: G433
+words:  采集 检测 检验 鉴定 考察 课题 模拟 模型
+lesson: Ricerca (2) | Research (2) | grammar:
+words:  搜集 探索 探讨 提取 文献 研讨 验证 仪器 专利
+lesson: Materia e materiali (1) | Matter and materials (1) | grammar:
+words:  布 材质 固体 混合 金属 金子 酒精 棉
+lesson: Materia e materiali (2) | Matter and materials (2) | grammar: G450
+words:  木材 气体 水泥 铜 物体 氧气 液体 银 砖
+unit:   u117 | 技 | Tecnologia | Technology | tasks:
+goal:   Parli di tecnologia, internet e dispositivi. | Talk about technology, the internet and devices.
+lesson: Tecnologia (1) | Technology (1) | grammar: G410
+words:  多媒体 高新技术 机械 人工智能 识别 实时 输出
+lesson: Tecnologia (2) | Technology (2) | grammar: G411
+words:  数字化 通信 通讯 性能 压缩 优化 远程 运行
+lesson: Internet | The internet | grammar:
+words:  传输 点击 附件 联网 链接 浏览器 流量 论坛 下线
+lesson: Dispositivi (1) | Devices (1) | grammar:
+words:  传真 存储 电源 定位 话筒 录像 麦克风
+lesson: Dispositivi (2) | Devices (2) | grammar:
+words:  启动 扫描 摄像 摄像头 图像 文档 粘贴
+unit:   u118 | 媒 | Media | Media | tasks:
+goal:   Parli di giornali, televisione e pubblicazioni. | Talk about newspapers, TV and publishing.
+lesson: Giornali e tv (1) | Press and TV (1) | grammar:
+words:  报刊 报社 播 访谈 焦点 解说 频道
+lesson: Giornali e tv (2) | Press and TV (2) | grammar:
+words:  评论 热点 热度 热门 热议 新媒体 主播 专题
+lesson: Pubblicare (1) | Publishing (1) | grammar:
+words:  版 版本 编 编辑 编写 发行
+lesson: Pubblicare (2) | Publishing (2) | grammar:
+words:  稿件 稿子 栏 目录 系列 修订 印
+unit:   u119 | 艺 | Arti | Arts | tasks:
+goal:   Parli di arte, musica e spettacoli. | Talk about art, music and shows.
+lesson: Arte (1) | Art (1) | grammar:
+words:  瓷器 大师 绘画 技艺 漫画 描绘
+lesson: Arte (2) | Art (2) | grammar: G436
+words:  审美 收藏 手法 书画 塑造 图案 文艺
+lesson: Musica (1) | Music (1) | grammar:
+words:  动听 歌唱 古典 节奏 录制
+lesson: Musica (2) | Music (2) | grammar:
+words:  民歌 曲 戏曲 演奏 乐器 乐曲
+lesson: Cinema e spettacolo (1) | Film and show business (1) | grammar:
+words:  扮演 悲剧 场次 场景 出场 动漫 镜头 剧本
+lesson: Cinema e spettacolo (2) | Film and show business (2) | grammar:
+words:  偶像 排练 上台 喜剧 相声 艺人 主角 主演 字幕
+unit:   u120 | 文 | Lingua e letteratura | Language and literature | tasks:
+goal:   Parli di lingue, scrittura e libri. | Talk about languages, writing and books.
+lesson: Lingua (1) | Language (1) | grammar:
+words:  称作 成语 定义 方言 符号 含义
+lesson: Lingua (2) | Language (2) | grammar:
+words:  命名 母语 声调 书面 书写 音节
+lesson: Letteratura (1) | Literature (1) | grammar:
+words:  改编 结尾 开头 科幻 描写 内涵 情节 散文
+lesson: Letteratura (2) | Literature (2) | grammar:
+words:  诗词 诗歌 书籍 题材 童话 叙述 章 著作
+unit:   u121 | 体 | Sport | Sport | tasks:
+goal:   Parli di sport e gare. | Talk about sports and competitions.
+lesson: Sport (1) | Sports (1) | grammar:
+words:  棒球 场地 场馆 钓鱼 滑冰 滑雪 俱乐部 棋子
+lesson: Sport (2) | Sports (2) | grammar:
+words:  射 射击 台球 体操 田径 跳水 围棋 象棋
+lesson: Gare (1) | Competitions (1) | grammar:
+words:  夺 高手 击败 季军 奖牌 奖品 金牌 竞赛
+lesson: Gare (2) | Competitions (2) | grammar:
+words:  排名 评选 入选 赛事 淘汰 铜牌 亚军 银牌 终点
+unit:   u122 | 地 | Geografia | Geography | tasks:
+goal:   Descrivi terre, mari e regioni del mondo. | Describe lands, seas and regions of the world.
+lesson: Terra e mari (1) | Land and sea (1) | grammar:
+words:  岸 草原 大地 岛 地形 地域 高原 沟
+lesson: Terra e mari (2) | Land and sea (2) | grammar: G437
+words:  广阔 海岸 海拔 海面 海域 两岸 泥 坡
+lesson: Terra e mari (3) | Land and sea (3) | grammar:
+words:  山顶 山峰 山坡 水库 水流 水面 沿海 野外
+lesson: Il mondo (1) | The world (1) | grammar:
+words:  北极 北美洲 大洋洲 海内外 联合国 两极
+lesson: Il mondo (2) | The world (2) | grammar:
+words:  南极洲 南美洲 天下 外来 移民 州
+unit:   u123 | 天 | Clima e disastri | Weather and disasters | tasks:
+goal:   Parli del tempo e dei disastri naturali. | Talk about the weather and natural disasters.
+lesson: Tempo (1) | Weather (1) | grammar:
+words:  彩虹 潮湿 打雷 风力 风雨 干燥 寒冬 雷
+lesson: Tempo (2) | Weather (2) | grammar:
+words:  淋 暖 晴朗 闪电 湿度 严寒 炎热 月光 阵雨
+lesson: Disastri (1) | Disasters (1) | grammar:
+words:  爆 爆炸 干旱 旱灾 洪水 火灾 救命
+lesson: Disastri (2) | Disasters (2) | grammar:
+words:  救援 救灾 扑灭 求救 伤亡 伤员 受灾 死亡
+lesson: Disastri (3) | Disasters (3) | grammar:
+words:  台风 消防 淹 淹没 灾 灾害 灾难 灾区
+unit:   u124 | 环 | Ambiente ed energia | Environment and energy | tasks:
+goal:   Parli di ambiente, inquinamento ed energia. | Talk about the environment, pollution and energy.
+lesson: Ambiente (1) | Environment (1) | grammar:
+words:  低碳 二氧化碳 绿化 排放 人为
+lesson: Ambiente (2) | Environment (2) | grammar:
+words:  生态 天然 万物 污水 再生 噪声
+lesson: Energia (1) | Energy (1) | grammar:
+words:  电力 动力 发电 节能 煤 能量
+lesson: Energia (2) | Energy (2) | grammar:
+words:  能源 燃料 石油 太阳能 天然气 消耗 新能源
+unit:   u125 | 农 | Agricoltura, animali e piante | Farming, animals and plants | tasks:
+goal:   Parli di campi, animali e piante. | Talk about fields, animals and plants.
+lesson: Agricoltura (1) | Farming (1) | grammar:
+words:  播种 村庄 肥沃 丰收 割 井 农产品 农田
+lesson: Agricoltura (2) | Farming (2) | grammar: G439
+words:  培育 水稻 田 土壤 小麦 有机 种地 庄稼
+lesson: Animali (1) | Animals (1) | grammar:
+words:  繁殖 公 狼 老鼠 蚂蚁 蜜蜂
+lesson: Animali (2) | Animals (2) | grammar:
+words:  母 鲨鱼 狮子 乌龟 野 野生
+lesson: Piante | Plants | grammar:
+words:  刺 花朵 菊花 兰花 梅花 枝
+unit:   u126 | 社 | Società | Society | tasks:
+goal:   Parli della società e della vita pubblica. | Talk about society and public life.
+lesson: Società (1) | Society (1) | grammar:
+words:  本土 潮流 多元 个体 公众 和谐 家家户户 聚集
+lesson: Società (2) | Society (2) | grammar:
+words:  口号 民众 平等 千家万户 群众 人士 融入 社
+lesson: Società (3) | Society (3) | grammar:
+words:  团结 团体 外界 协会 衣食住行 秩序 众人 主流
+lesson: Aiuti e beneficenza (1) | Welfare and charity (1) | grammar:
+words:  残疾 发放 奉献 福利 公益 饥饿 救助
+lesson: Aiuti e beneficenza (2) | Welfare and charity (2) | grammar:
+words:  捐款 捐赠 盲人 贫困 养老 养老院 自愿
+unit:   u127 | 政 | Stato e legge | State and law | tasks:
+goal:   Parli di governo, leggi e reati. | Talk about government, laws and crime.
+lesson: Governo (1) | Government (1) | grammar:
+words:  大使 当选 赋予 公民 官 官方 官员 国歌
+lesson: Governo (2) | Government (2) | grammar:
+words:  国旗 国情 号召 会见 局 民主 权力 势力
+lesson: Governo (3) | Government (3) | grammar:
+words:  投票 推行 外交 政策 治理 中央 总理 祖国
+lesson: Legge (1) | Law (1) | grammar:
+words:  案例 补偿 不得 不许 撤销 惩罚 处罚 法定 法官
+lesson: Legge (2) | Law (2) | grammar:
+words:  法规 公正 赔偿 释放 违规 未成年人 许可 严禁 正义 追究
+lesson: Reati (1) | Crime (1) | grammar: G440
+words:  暴力 捕 犯 公安 骗子 欺骗 杀
+lesson: Reati (2) | Crime (2) | grammar:
+words:  上当 逃跑 偷 线索 小偷儿 真相 自杀 罪
+unit:   u128 | 史 | Storia e tradizioni | History and traditions | tasks:
+goal:   Parli di storia, cultura e feste. | Talk about history, culture and festivals.
+lesson: Storia (1) | History (1) | grammar:
+words:  朝代 大臣 革命 公元 公主 古人 国宝
+lesson: Storia (2) | History (2) | grammar:
+words:  国王 后人 皇帝 解放 考古 起源 王子 文明
+lesson: Storia (3) | History (3) | grammar:
+words:  文物 现存 遗产 遗址 英雄 由来 原始 源于
+lesson: Tradizioni (1) | Traditions (1) | grammar:
+words:  拜年 传承 灯笼 典礼 吉祥 继承 民间 民俗
+lesson: Tradizioni (2) | Traditions (2) | grammar:
+words:  神 属 团圆 习俗 相传 仪式 元宵 祝福 祝愿
+unit:   u129 | 战 | Guerra e conflitti | War and conflict | tasks:
+goal:   Parli di guerre, lotte e litigi. | Talk about wars, struggles and quarrels.
+lesson: Guerra (1) | War (1) | grammar:
+words:  爆发 兵 部队 打仗 抵抗 夺取 攻击
+lesson: Guerra (2) | War (2) | grammar:
+words:  和平 基地 剑 箭 将军 军队 军人
+lesson: Guerra (3) | War (3) | grammar:
+words:  枪 士兵 率领 武器 消灭 战斗 战争
+lesson: Conflitti (1) | Conflicts (1) | grammar:
+words:  吵架 冲突 打架 斗争 对抗 对立
+lesson: Conflitti (2) | Conflicts (2) | grammar:
+words:  纠纷 误解 争吵 争夺 争论 争议
+unit:   u130 | 量 | Misure e quantità | Measures and amounts | tasks:
+goal:   Misuri e conti cose e quantità. | Measure and count things and amounts.
+lesson: Misure (1) | Measures (1) | grammar:
+words:  测量 长短 尺 尺寸 寸
+lesson: Misure (2) | Measures (2) | grammar:
+words:  毫米 毫升 平方 平方米 容量 体积
+lesson: Classificatori (1) | Measure words (1) | grammar: G441 G413 G414
+words:  串 滴 栋 番 户
+lesson: Classificatori (2) | Measure words (2) | grammar:
+words:  粒 轮 盘 艘 样 株
+lesson: Quantità (1) | Amounts (1) | grammar:
+words:  百分点 比重 不止 成 成千上万 次数 多余
+lesson: Quantità (2) | Amounts (2) | grammar:
+words:  共计 加倍 率 密集 人均 剩余 数目
+lesson: Quantità (3) | Amounts (3) | grammar:
+words:  相差 相等 一系列 占比 诸多 总计 足
+unit:   u131 | 时 | Tempo | Time | tasks:
+goal:   Parli di momenti e periodi. | Talk about moments and periods.
+lesson: Momenti (1) | Moments (1) | grammar:
+words:  此刻 当初 当下 当天 定时 工夫 过后 回头 来临
+lesson: Momenti (2) | Moments (2) | grammar:
+words:  凌晨 片刻 其间 起初 清晨 日后 日前 日夜 深夜
+lesson: Momenti (3) | Moments (3) | grammar: G452
+words:  时机 事后 瞬间 往后 先前 一时 一阵 以往 原先 钟头
+lesson: Periodi (1) | Periods (1) | grammar:
+words:  常年 当代 当今 后期 截止 近来 空闲 历年
+lesson: Periodi (2) | Periods (2) | grammar:
+words:  漫长 年度 年终 期限 前期 上旬 时光 岁月
+lesson: Periodi (3) | Periods (3) | grammar:
+words:  往年 为期 下旬 延期 一辈子 中旬 终身 周期
+unit:   u132 | 位 | Spazio e forme | Space and shapes | tasks:
+goal:   Descrivi posizioni e forme. | Describe positions and shapes.
+lesson: Posizione (1) | Position (1) | grammar:
+words:  遍地 侧 处处 顶 方位 分散 覆盖 跟前 间隔
+lesson: Posizione (2) | Position (2) | grammar:
+words:  角落 内外 贴近 相连 遥远 一带 远方 占据 周边
+lesson: Forme (1) | Shapes (1) | grammar: G442
+words:  垂直 对称 横 环 尖
+lesson: Forme (2) | Shapes (2) | grammar:
+words:  圈 竖 歪 弯曲 线 形态
+unit:   u133 | 形 | Descrivere | Describing things | tasks:
+goal:   Descrivi qualità e aspetto delle cose. | Describe the qualities and look of things.
+lesson: Qualità (1) | Qualities (1) | grammar:
+words:  便捷 薄弱 不宜 差异 沉重 持久 纯 脆弱
+lesson: Qualità (2) | Qualities (2) | grammar:
+words:  单调 地道 典型 恶劣 负面 贵重 过时 罕见 坚固
+lesson: Qualità (3) | Qualities (3) | grammar:
+words:  坚硬 间接 健全 结实 精确 精准 净 均匀 枯燥
+lesson: Qualità (4) | Qualities (4) | grammar:
+words:  快捷 烂 牢 密 平凡 恰当 切实 清 柔软
+lesson: Qualità (5) | Qualities (5) | grammar:
+words:  神奇 适宜 松 弹性 特定 特性 通用 透明 新颖
+lesson: Qualità (6) | Qualities (6) | grammar: G415
+words:  一流 异常 易于 用处 有序 杂 正规 正面 专用
+lesson: Aspetto (1) | Appearance (1) | grammar:
+words:  发光 肥 粉 黑暗 痕迹 脚印 精美 精致
+lesson: Aspetto (2) | Appearance (2) | grammar:
+words:  酷 美观 迷人 明亮 模样 清晰 闪 外表
+lesson: Aspetto (3) | Appearance (3) | grammar:
+words:  鲜明 鲜艳 显 一模一样 影子 造型 崭新 棕色
+lesson: Grado (1) | Degree (1) | grammar: G432
+words:  层次 层面 大幅 等级 分级 幅度 毫不 毫无 好不
+lesson: Grado (2) | Degree (2) | grammar:
+words:  宏大 极端 极为 较为 惊人 剧烈 力度 浓厚 庞大
+lesson: Grado (3) | Degree (3) | grammar: G449
+words:  十足 适度 首要 特 透 微小 显著 优先 至关重要 中等
+unit:   u134 | 动 | Azioni | Actions | tasks:
+goal:   Descrivi movimenti e gesti. | Describe movements and gestures.
+lesson: Movimenti (1) | Movement (1) | grammar: G444
+words:  奔跑 踩 穿过 闯 渡 蹲 浮 跟随
+lesson: Movimenti (2) | Movement (2) | grammar:
+words:  跪 后退 滑行 流动 流入 迈 漂 飘
+lesson: Movimenti (3) | Movement (3) | grammar:
+words:  扑 散 逃 旋转 仰 转身 转移 转动
+lesson: Azioni con le mani (1) | Hand actions (1) | grammar:
+words:  摆 摆放 吊 端 夹 卷 砍 扣 埋
+lesson: Azioni con le mani (2) | Hand actions (2) | grammar:
+words:  扭 抛 喷 捧 泼 铺 牵 撒 塞
+lesson: Azioni con le mani (3) | Hand actions (3) | grammar:
+words:  拾 掏 拖 挖 扎 粘 招手 捉 钻 撑
+lesson: Fare (1) | Doing (1) | grammar: G447
+words:  闭 呆 点燃 发动 放飞 归 归还
+lesson: Fare (2) | Doing (2) | grammar:
+words:  混 尽 举动 开启 立 冒 灭
+lesson: Fare (3) | Doing (3) | grammar: G443 G448
+words:  瞧 使劲 添 添加 吐 引 睁
+unit:   u135 | 言 | Comunicare | Communicating | tasks:
+goal:   Parli, chiedi e trasmetti informazioni. | Speak, ask and pass on information.
+lesson: Parlare (1) | Speaking (1) | grammar:
+words:  暗示 比方 称呼 承诺 答复 当面 讲解
+lesson: Parlare (2) | Speaking (2) | grammar:
+words:  交谈 警告 口头 倾听 求 实话 手势
+lesson: Parlare (3) | Speaking (3) | grammar:
+words:  谈论 听取 通话 言语 议论 征求 自言自语
+lesson: Informazioni (1) | Information (1) | grammar:
+words:  暴露 查询 呈现 传达 档案 得知 反馈 公告 公开
+lesson: Informazioni (2) | Information (2) | grammar:
+words:  简介 露 启事 渠道 热线 提示 透露 图表 要点 证实
+unit:   u136 | 思 | Pensare | Thinking | tasks:
+goal:   Esprimi idee, ipotesi e progetti. | Express ideas, guesses and plans.
+lesson: Pensare (1) | Thinking (1) | grammar: G445
+words:  本能 猜测 动机 反思 感想 衡量 幻想 假设 解读
+lesson: Pensare (2) | Thinking (2) | grammar:
+words:  看似 理性 联想 料 片面 评估 清醒 区分 认定
+lesson: Pensare (3) | Thinking (3) | grammar:
+words:  认知 思路 头脑 推测 心灵 疑惑 预料 质疑 智力 自我
+lesson: Progettare (1) | Planning (1) | grammar:
+words:  采纳 策划 策略 筹备 规划
+lesson: Progettare (2) | Planning (2) | grammar:
+words:  决策 可行 前景 设想 试图 预期
+lesson: Idee e principi (1) | Ideas and principles (1) | grammar:
+words:  常规 抽象 创意 道德 对应 关联 规范
+lesson: Idee e principi (2) | Ideas and principles (2) | grammar:
+words:  规矩 核心 类别 理念 例外 前提 确立
+lesson: Idee e principi (3) | Ideas and principles (3) | grammar:
+words:  涉及 实质 体系 同类 相应 信念 要素 重心
+unit:   u137 | 变 | Cambiamento | Change | tasks:
+goal:   Descrivi cambiamenti, crescita e processi. | Describe change, growth and processes.
+lesson: Cambiare (1) | Changing (1) | grammar:
+words:  倍增 撤回 冲击 跌 动态 放大 改造 还原 加剧
+lesson: Cambiare (2) | Changing (2) | grammar:
+words:  加重 减弱 简化 强化 取代 融合 融化 引入 转换
+lesson: Crescere (1) | Growth (1) | grammar:
+words:  诞生 发育 扩展 潜力 青春 青春期
+lesson: Crescere (2) | Growth (2) | grammar:
+words:  生命力 岁数 新兴 兴起 延伸 涌现
+lesson: Processi (1) | Processes (1) | grammar:
+words:  步骤 初步 对接 过渡 划分 进度 进展
+lesson: Processi (2) | Processes (2) | grammar:
+words:  历经 流程 起点 生成 循环 延续 中断
+unit:   u138 | 事 | Situazioni e problemi | Situations and problems | tasks:
+goal:   Descrivi situazioni, problemi e soluzioni. | Describe situations, problems and solutions.
+lesson: Situazioni | Situations | grammar: G446
+words:  场合 场面 氛围 景象 局面 气氛 情形 突发 引发
+lesson: Problemi (1) | Problems (1) | grammar:
+words:  耽误 短缺 妨碍 干扰 故障 害 忽略 混乱
+lesson: Problemi (2) | Problems (2) | grammar:
+words:  艰难 艰辛 局限 考验 困扰 漏洞 缺陷 损坏
+lesson: Problemi (3) | Problems (3) | grammar:
+words:  拖延 危机 为难 误 险 陷入 障碍 阻碍
+lesson: Soluzioni (1) | Solutions (1) | grammar:
+words:  摆脱 补 解 解答 纠正 弥补
+lesson: Soluzioni (2) | Solutions (2) | grammar:
+words:  排除 认错 筛选 途径 消除 修复 寻求
+unit:   u139 | 助 | Aiutare e proteggere | Helping and protecting | tasks:
+goal:   Parli di aiuto, protezione e controllo. | Talk about help, protection and control.
+lesson: Aiutare (1) | Helping (1) | grammar:
+words:  出力 辅助 鼓舞 关怀 互助 回报 激发
+lesson: Aiutare (2) | Helping (2) | grammar:
+words:  激励 给予 求助 委托 协助 引导 支撑 转交
+lesson: Proteggere | Protecting | grammar:
+words:  保管 保障 避 躲避 免 维护 隐藏 隐私
+lesson: Controllo (1) | Control (1) | grammar:
+words:  被迫 逼 封闭 服从 跟踪 监测 监督 拦
+lesson: Controllo (2) | Control (2) | grammar:
+words:  命令 强迫 调节 限 限度 限于 抑制 约束 阻挡
+unit:   u140 | 成 | Successo e fallimento | Success and failure | tasks:
+goal:   Parli di risultati, successi e fallimenti. | Talk about results, success and failure.
+lesson: Successo (1) | Success (1) | grammar:
+words:  超越 称号 成效 出名 机遇 名气 荣誉
+lesson: Successo (2) | Success (2) | grammar:
+words:  树立 突破 闻名 一帆风顺 优异 圆满 战胜
+lesson: Fallimento (1) | Failure (1) | grammar:
+words:  败 挫折 打击 代价 倒闭 黄
+lesson: Fallimento (2) | Failure (2) | grammar: G451
+words:  落后 破产 丧失 遭到 遭受 遭遇
+unit:   u141 | 竟 | Avverbi | Adverbs | tasks:
+goal:   Usi avverbi di tempo, modo e giudizio. | Use adverbs of time, manner and judgement.
+lesson: Avverbi di tempo (1) | Adverbs of time (1) | grammar:
+words:  不曾 不时 从未 当场 顿时 接连 频繁 仍旧 日益
+lesson: Avverbi di tempo (2) | Adverbs of time (2) | grammar: G417 G418 G421
+words:  率先 未 眼看 一贯 一向 一再 依旧 原本 再三 总算
+lesson: Avverbi di modo (1) | Adverbs of manner (1) | grammar:
+words:  白白 不顾 不禁 不已 匆匆 匆忙 飞速
+lesson: Avverbi di modo (2) | Adverbs of manner (2) | grammar:
+words:  干脆 赶忙 好容易 精心 轮流 勉强 默默 特地
+lesson: Avverbi di modo (3) | Adverbs of manner (3) | grammar: G419
+words:  特意 偷偷 一道 一口气 一同 一一 用心 只顾
+lesson: Avverbi di giudizio (1) | Adverbs of judgement (1) | grammar: G416 G426
+words:  不料 不至于 大都 大致 倒是 明明 难免
+lesson: Avverbi di giudizio (2) | Adverbs of judgement (2) | grammar: G420
+words:  恰好 恰恰 算是 未必 无疑 一律 只得
+unit:   u142 | 于 | Congiunzioni e preposizioni | Conjunctions and prepositions | tasks:
+goal:   Colleghi le frasi con congiunzioni e preposizioni scritte. | Link sentences with written conjunctions and prepositions.
+lesson: Congiunzioni (1) | Conjunctions (1) | grammar: G454 G456 G457
+words:  除非 即便 进而 就算 虽 为此
+lesson: Congiunzioni (2) | Conjunctions (2) | grammar: G453 G458 G459
+words:  要么 以便 以免 与其 则 之所以
+lesson: Preposizioni (1) | Prepositions (1) | grammar: G425
+words:  趁 出于 除 多亏 截至
+lesson: Preposizioni (2) | Prepositions (2) | grammar: G422 G423 G424
+words:  借助 透过 为止 因 于 至于
+lesson: Espressioni (1) | Expressions (1) | grammar: G435 G438 G455
+words:  本身 不成 得了 得以 凡是 方方面面 嘿 后者 加以 啦
+lesson: Espressioni (2) | Expressions (2) | grammar: G428 G429 G434
+words:  嘛 前者 上述 算了 哇 为何 也好 犹如 众所周知 足以
