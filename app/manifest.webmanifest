@@ -1,7 +1,7 @@
 {
-  "name": "墨 Mò · HSK 1",
+  "name": "墨 Mò · HSK",
   "short_name": "Mò",
-  "description": "Learn Chinese for the HSK 1 exam: words, tones, grammar and character writing.",
+  "description": "Learn Chinese for the HSK exams, levels 1 to 7-9: words, tones, grammar, dialogues and character writing.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
