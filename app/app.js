@@ -4,7 +4,7 @@
 (() => {
   'use strict';
 
-  const VERSION = '1.7.4';
+  const VERSION = '1.7.5';
   const Mo = window.Mo, t = Mo.t, tr = Mo.tr;
   const { shuffle, pick, dayKey } = Mo.util;
   const PY = Mo.pinyin, SRS = Mo.srs;
@@ -114,22 +114,43 @@
   const sizeBy = (w, a) => a[Math.min([...w].length, a.length) - 1];
 
   /* ================================================================ audio (system voice) */
-  const tts = { voice: null };
+  /* tts.ok: speech can be tried. Safari on iPhone/iPad often lists no voices at all (and never fires
+     voiceschanged), yet speaks Chinese when the utterance only says lang = zh-CN. So an empty voice list
+     still counts as ok; only a list without any Chinese voice means there is none. */
+  const tts = { voice: null, ok: false, u: null };
+  const hasTTS = 'speechSynthesis' in window;
+  function chooseVoice() {
+    if (!hasTTS) return;
+    const vs = speechSynthesis.getVoices();
+    tts.voice = vs.find(v => /zh[-_]CN/i.test(v.lang) && /xiaoxiao|natural|online/i.test(v.name))
+      || vs.find(v => /zh[-_]CN/i.test(v.lang)) || vs.find(v => /^zh/i.test(v.lang)) || null;
+    tts.ok = !!tts.voice || !vs.length;
+  }
   function initVoices() {
-    if (!('speechSynthesis' in window)) return;
-    const choose = () => {
-      const vs = speechSynthesis.getVoices();
-      tts.voice = vs.find(v => /zh[-_]CN/i.test(v.lang) && /xiaoxiao|natural|online/i.test(v.name))
-        || vs.find(v => /zh[-_]CN/i.test(v.lang)) || vs.find(v => /^zh/i.test(v.lang)) || null;
+    if (!hasTTS) return;
+    chooseVoice();
+    speechSynthesis.addEventListener('voiceschanged', chooseVoice);
+    /* iOS speaks only after a first utterance started by a tap: unlock it with a silent one */
+    const unlock = () => {
+      const u = new SpeechSynthesisUtterance(' ');
+      u.volume = 0; u.lang = 'zh-CN';
+      speechSynthesis.speak(u);
+      if (!tts.voice) chooseVoice();
     };
-    choose();
-    speechSynthesis.addEventListener('voiceschanged', choose);
+    addEventListener('pointerdown', unlock, { once: true, capture: true });
   }
   function say(text, btn) {
-    if (!('speechSynthesis' in window) || !tts.voice) return false;
-    speechSynthesis.cancel();
+    if (!hasTTS) return false;
+    if (!tts.voice) chooseVoice();
+    if (!tts.ok) return false;
+    /* play through the iOS silent switch (Safari 16.4+) */
+    try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; } catch (e) { /* not supported */ }
+    /* Safari drops an utterance queued right after cancel(): cancel only when something is playing */
+    if (speechSynthesis.speaking || speechSynthesis.pending) speechSynthesis.cancel();
     const u = new SpeechSynthesisUtterance(text);
-    u.lang = 'zh-CN'; u.voice = tts.voice; u.rate = S.rate;
+    u.lang = 'zh-CN'; u.rate = S.rate;
+    if (tts.voice) u.voice = tts.voice;
+    tts.u = u;   // keep a reference: Safari can garbage-collect it and skip onend
     if (btn) {
       btn.classList.add('playing');
       const off = () => btn.classList.remove('playing');
@@ -542,7 +563,7 @@
       answered++;
       S.stats.quiz[0]++;
       if (ok) S.stats.quiz[1]++;
-      if (s.k === 'listen' && tts.voice) { S.stats.listen[0]++; if (ok) S.stats.listen[1]++; }
+      if (s.k === 'listen' && tts.ok) { S.stats.listen[0]++; if (ok) S.stats.listen[1]++; }
       if (ok) {
         correct++; gained += 10;
         xpEl.textContent = `+${gained} XP`;
@@ -645,7 +666,7 @@
         return v;
       },
       listen(s) {
-        const voice = !!tts.voice;
+        const voice = tts.ok;
         const v = el(`<div class="step">
           <div class="prompt">${voice ? t('q_listen') : t('q_read')}</div>
           <div class="prompt-sub">${voice ? t('q_listen_sub') : t('q_read_sub')}</div>

@@ -1,6 +1,6 @@
 /* Mò service worker: offline app shell + runtime cache for the character data, the HSK 2+ courses and the dialogues.
    Bump VERSION whenever app files change (keep it in sync with app.js). */
-const VERSION = '1.7.4';
+const VERSION = '1.7.5';
 const SHELL = `mo-shell-${VERSION}`;
 const DATA = 'mo-data-v1';
 const SHELL_FILES = [
